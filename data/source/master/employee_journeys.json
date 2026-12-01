@@ -1,0 +1,38 @@
+[
+    {
+        "journey_id": "J001",
+        "employee_id": "EMP001",
+        "journey_type": "ONBOARDING",
+        "target_role_id": "ROLE_ANALYST",
+        "jd_version": "1.0",
+        "start_date": "2026-12-07",
+        "target_date": "2027-03-01"
+    },
+    {
+        "journey_id": "J002",
+        "employee_id": "EMP002",
+        "journey_type": "PROMOTION",
+        "target_role_id": "ROLE_PM",
+        "jd_version": "1.0",
+        "start_date": "2026-12-07",
+        "target_date": "2027-03-01"
+    },
+    {
+        "journey_id": "J003",
+        "employee_id": "EMP003",
+        "journey_type": "POC",
+        "target_role_id": "ROLE_AI_POC",
+        "jd_version": "1.0",
+        "start_date": "2026-12-07",
+        "target_date": "2027-01-18"
+    },
+    {
+        "journey_id": "J004",
+        "employee_id": "EMP004",
+        "journey_type": "ONBOARDING",
+        "target_role_id": "ROLE_ANALYST",
+        "jd_version": null,
+        "start_date": "2026-12-07",
+        "target_date": "2027-03-01"
+    }
+]

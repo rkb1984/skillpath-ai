@@ -1,0 +1,122 @@
+[
+    {
+        "source_id": "DOC001",
+        "employee_id": "EMP001",
+        "source_type": "RESUME",
+        "title": "New Hire Resume",
+        "effective_at": "2026-11-15T09:00:00+05:30",
+        "available_at": "2026-11-15T10:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC001.txt"
+    },
+    {
+        "source_id": "DOC002",
+        "employee_id": "EMP001",
+        "source_type": "INTERVIEW_FEEDBACK",
+        "title": "Technical Interview Feedback",
+        "effective_at": "2026-11-20T14:00:00+05:30",
+        "available_at": "2026-11-20T16:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC002.txt"
+    },
+    {
+        "source_id": "DOC003",
+        "employee_id": "EMP001",
+        "source_type": "WEEK1_NOTES",
+        "title": "First Week Manager Discussion",
+        "effective_at": "2026-12-04T10:00:00+05:30",
+        "available_at": "2026-12-04T12:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC003.txt"
+    },
+    {
+        "source_id": "DOC004",
+        "employee_id": "EMP002",
+        "source_type": "APPRAISAL",
+        "title": "Annual Performance Appraisal",
+        "effective_at": "2026-10-15T10:00:00+05:30",
+        "available_at": "2026-10-20T09:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC004.txt"
+    },
+    {
+        "source_id": "DOC005",
+        "employee_id": "EMP002",
+        "source_type": "FEEDBACK_360",
+        "title": "Peer and Mentor Feedback",
+        "effective_at": "2026-11-10T10:00:00+05:30",
+        "available_at": "2026-11-15T09:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC005.txt"
+    },
+    {
+        "source_id": "DOC006",
+        "employee_id": "EMP002",
+        "source_type": "PROJECT_HISTORY",
+        "title": "Implementation Project History",
+        "effective_at": "2026-09-30T10:00:00+05:30",
+        "available_at": "2026-10-01T09:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC006.txt"
+    },
+    {
+        "source_id": "DOC007",
+        "employee_id": "EMP003",
+        "source_type": "PROJECT_HISTORY",
+        "title": "Software Development Experience",
+        "effective_at": "2026-11-15T10:00:00+05:30",
+        "available_at": "2026-11-16T09:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC007.txt"
+    },
+    {
+        "source_id": "DOC008",
+        "employee_id": "EMP003",
+        "source_type": "POC_BRIEF",
+        "title": "Agentic AI Proof of Concept",
+        "effective_at": "2026-12-01T09:00:00+05:30",
+        "available_at": "2026-12-01T10:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC008.txt"
+    },
+    {
+        "source_id": "DOC009",
+        "employee_id": "EMP003",
+        "source_type": "BASELINE_ASSESSMENT",
+        "title": "Agentic AI Technical Baseline",
+        "effective_at": "2026-12-02T10:00:00+05:30",
+        "available_at": "2026-12-02T12:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC009.txt"
+    },
+    {
+        "source_id": "DOC010",
+        "employee_id": "EMP003",
+        "source_type": "KT_DOCUMENT",
+        "title": "Agentic AI Knowledge Transfer",
+        "effective_at": "2026-12-03T10:00:00+05:30",
+        "available_at": "2026-12-03T12:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC010.txt"
+    },
+    {
+        "source_id": "DOC011",
+        "employee_id": "EMP004",
+        "source_type": "INTERVIEW_FEEDBACK",
+        "title": "Intentionally Malformed Record",
+        "effective_at": "2026-11-25T10:00:00+05:30",
+        "available_at": "2026-11-25T12:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC011.txt"
+    },
+    {
+        "source_id": "DOC012",
+        "employee_id": "EMP003",
+        "source_type": "POST_TRAINING_ASSESSMENT",
+        "title": "Future MCP Assessment",
+        "effective_at": "2027-01-15T10:00:00+05:30",
+        "available_at": "2027-01-15T12:00:00+05:30",
+        "record_version": "1.0.0",
+        "file_path": "documents/DOC012.txt"
+    }
+]

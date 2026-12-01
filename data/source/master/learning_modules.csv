@@ -1,0 +1,26 @@
+module_id,module_name,duration_hours,module_version,rubric_id,status
+M001,Python Foundations,4,1.0,R_M001,ACTIVE
+M002,Applied Python,6,1.0,R_M002,ACTIVE
+M003,SQL Foundations,4,1.0,R_M003,ACTIVE
+M004,Advanced Enterprise SQL,6,1.0,R_M004,ACTIVE
+M005,REST API Development,6,1.0,R_M005,ACTIVE
+M006,Git for Development Teams,3,1.0,R_M006,ACTIVE
+M007,Data Pipeline Engineering,6,1.0,R_M007,ACTIVE
+M008,Automated Software Testing,4,1.0,R_M008,ACTIVE
+M009,Machine Learning Foundations,5,1.0,R_M009,ACTIVE
+M010,LLM Fundamentals,4,1.0,R_M010,ACTIVE
+M011,RAG Fundamentals,4,1.0,R_M011,ACTIVE
+M012,Applied RAG Engineering,6,1.0,R_M012,ACTIVE
+M013,LangGraph Foundations,4,1.0,R_M013,ACTIVE
+M014,Applied Agent Workflows,6,1.0,R_M014,ACTIVE
+M015,MCP Fundamentals,4,1.0,R_M015,ACTIVE
+M016,MCP Tool Integration,4,1.0,R_M016,ACTIVE
+M017,Agent Evaluation and Tracing,4,1.0,R_M017,ACTIVE
+M018,Advanced Supply Planning,6,1.0,R_M018,ACTIVE
+M019,Demand Planning Applications,5,1.0,R_M019,ACTIVE
+M020,ERP Interface Troubleshooting,4,1.0,R_M020,ACTIVE
+M021,Batch Monitoring Operations,4,1.0,R_M021,ACTIVE
+M022,Product Strategy and Roadmaps,6,1.0,R_M022,ACTIVE
+M023,Stakeholder Management,4,1.0,R_M023,ACTIVE
+M024,Enterprise AI Architecture,6,1.0,R_M024,ACTIVE
+M025,Responsible AI Governance,4,1.0,R_M025,ACTIVE

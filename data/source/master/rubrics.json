@@ -1,0 +1,727 @@
+[
+    {
+        "rubric_id": "R_M001",
+        "module_id": "M001",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Python Foundations using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M002",
+        "module_id": "M002",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Applied Python using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M003",
+        "module_id": "M003",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate SQL Foundations using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M004",
+        "module_id": "M004",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Advanced Enterprise SQL using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M005",
+        "module_id": "M005",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate REST API Development using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M006",
+        "module_id": "M006",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Git for Development Teams using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M007",
+        "module_id": "M007",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Data Pipeline Engineering using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M008",
+        "module_id": "M008",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Automated Software Testing using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M009",
+        "module_id": "M009",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Machine Learning Foundations using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M010",
+        "module_id": "M010",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate LLM Fundamentals using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M011",
+        "module_id": "M011",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate RAG Fundamentals using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M012",
+        "module_id": "M012",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Applied RAG Engineering using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M013",
+        "module_id": "M013",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate LangGraph Foundations using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M014",
+        "module_id": "M014",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Applied Agent Workflows using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M015",
+        "module_id": "M015",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate MCP Fundamentals using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M016",
+        "module_id": "M016",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate MCP Tool Integration using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M017",
+        "module_id": "M017",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Agent Evaluation and Tracing using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "TECHNICAL_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M018",
+        "module_id": "M018",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Advanced Supply Planning using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M019",
+        "module_id": "M019",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Demand Planning Applications using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M020",
+        "module_id": "M020",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate ERP Interface Troubleshooting using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M021",
+        "module_id": "M021",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Batch Monitoring Operations using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M022",
+        "module_id": "M022",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Product Strategy and Roadmaps using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M023",
+        "module_id": "M023",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Stakeholder Management using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M024",
+        "module_id": "M024",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Enterprise AI Architecture using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    },
+    {
+        "rubric_id": "R_M025",
+        "module_id": "M025",
+        "rubric_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "practical_task": "Demonstrate Responsible AI Governance using a synthetic enterprise case.",
+        "criteria": [
+            {
+                "criterion": "Functional correctness",
+                "maximum_score": 40
+            },
+            {
+                "criterion": "Application of concepts",
+                "maximum_score": 30
+            },
+            {
+                "criterion": "Quality and validation",
+                "maximum_score": 20
+            },
+            {
+                "criterion": "Documentation",
+                "maximum_score": 10
+            }
+        ],
+        "pass_threshold": 80,
+        "reviewer_role": "DOMAIN_SME",
+        "human_signoff_required": true
+    }
+]

@@ -51,3 +51,26 @@ This project uses entirely synthetic employee, competency, training and workload
 Under development.
 
 Session 1: Development environment setup completed.
+- Session 2: Synthetic data generation and enterprise data
+  modeling completed.
+
+### Synthetic Dataset
+
+- 4 employee journeys
+- 20 competencies
+- 5 enterprise roles
+- 25 learning modules
+- 25 evaluation rubric templates
+- 16 prerequisite relationships
+- 12 source documents
+- 22 competency evidence records
+- 48 weekly availability records
+- 3 schedule disruption events
+
+### Generate Synthetic Data
+
+    python -m src.data_generation.generate_all
+
+### Execute Integration Tests
+
+    python -m pytest tests/test_data_generation_integration.py -v

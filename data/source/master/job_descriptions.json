@@ -1,0 +1,207 @@
+[
+    {
+        "jd_id": "JD_ROLE_ANALYST",
+        "role_id": "ROLE_ANALYST",
+        "role_name": "Supply Chain Planning Analyst",
+        "jd_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "available_at": "2026-11-01T09:00:00Z",
+        "requirements": [
+            {
+                "skill_id": "SK001",
+                "skill_name": "Python",
+                "target_level": 3,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK002",
+                "skill_name": "SQL",
+                "target_level": 4,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK005",
+                "skill_name": "Data Engineering",
+                "target_level": 3,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK013",
+                "skill_name": "Supply Planning",
+                "target_level": 4,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK015",
+                "skill_name": "ERP Integration",
+                "target_level": 3,
+                "weight": 2
+            }
+        ]
+    },
+    {
+        "jd_id": "JD_ROLE_SENIOR",
+        "role_id": "ROLE_SENIOR",
+        "role_name": "Senior Supply Chain Analyst",
+        "jd_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "available_at": "2026-11-01T09:00:00Z",
+        "requirements": [
+            {
+                "skill_id": "SK013",
+                "skill_name": "Supply Planning",
+                "target_level": 4,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK014",
+                "skill_name": "Demand Planning",
+                "target_level": 3,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK018",
+                "skill_name": "Stakeholder Management",
+                "target_level": 3,
+                "weight": 2
+            }
+        ]
+    },
+    {
+        "jd_id": "JD_ROLE_PM",
+        "role_id": "ROLE_PM",
+        "role_name": "Digital Product Manager",
+        "jd_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "available_at": "2026-11-01T09:00:00Z",
+        "requirements": [
+            {
+                "skill_id": "SK013",
+                "skill_name": "Supply Planning",
+                "target_level": 4,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK014",
+                "skill_name": "Demand Planning",
+                "target_level": 3,
+                "weight": 1
+            },
+            {
+                "skill_id": "SK017",
+                "skill_name": "Product Strategy",
+                "target_level": 4,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK018",
+                "skill_name": "Stakeholder Management",
+                "target_level": 4,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK019",
+                "skill_name": "AI System Architecture",
+                "target_level": 3,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK020",
+                "skill_name": "AI Governance",
+                "target_level": 3,
+                "weight": 2
+            }
+        ]
+    },
+    {
+        "jd_id": "JD_ROLE_DEVELOPER",
+        "role_id": "ROLE_DEVELOPER",
+        "role_name": "Python Developer",
+        "jd_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "available_at": "2026-11-01T09:00:00Z",
+        "requirements": [
+            {
+                "skill_id": "SK001",
+                "skill_name": "Python",
+                "target_level": 4,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK003",
+                "skill_name": "REST API Development",
+                "target_level": 3,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK004",
+                "skill_name": "Git and Version Control",
+                "target_level": 3,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK006",
+                "skill_name": "Software Testing",
+                "target_level": 3,
+                "weight": 2
+            }
+        ]
+    },
+    {
+        "jd_id": "JD_ROLE_AI_POC",
+        "role_id": "ROLE_AI_POC",
+        "role_name": "Agentic AI PoC Engineer",
+        "jd_version": "1.0",
+        "status": "APPROVED",
+        "effective_from": "2026-11-01",
+        "available_at": "2026-11-01T09:00:00Z",
+        "requirements": [
+            {
+                "skill_id": "SK001",
+                "skill_name": "Python",
+                "target_level": 4,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK003",
+                "skill_name": "REST API Development",
+                "target_level": 3,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK008",
+                "skill_name": "LLM Fundamentals",
+                "target_level": 3,
+                "weight": 2
+            },
+            {
+                "skill_id": "SK009",
+                "skill_name": "RAG Engineering",
+                "target_level": 3,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK010",
+                "skill_name": "LangGraph Workflows",
+                "target_level": 3,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK011",
+                "skill_name": "MCP Integration",
+                "target_level": 3,
+                "weight": 3
+            },
+            {
+                "skill_id": "SK012",
+                "skill_name": "AI Evaluation",
+                "target_level": 3,
+                "weight": 3
+            }
+        ]
+    }
+]

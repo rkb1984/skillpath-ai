@@ -1,0 +1,30 @@
+[
+    {
+        "requirement_id": "REQ001",
+        "employee_id": "EMP001",
+        "journey_id": "J001",
+        "skill_id": "SK015",
+        "skill_name": "ERP Integration",
+        "required_level": 3,
+        "source_id": "DOC003",
+        "requirement_type": "WEEK1_UNSAID",
+        "review_status": "PENDING",
+        "effective_at": "2026-12-04T10:00:00+05:30",
+        "available_at": "2026-12-04T12:00:00+05:30",
+        "record_version": "1.0.0"
+    },
+    {
+        "requirement_id": "REQ002",
+        "employee_id": "EMP001",
+        "journey_id": "J001",
+        "skill_id": "SK016",
+        "skill_name": "Batch Monitoring",
+        "required_level": 3,
+        "source_id": "DOC003",
+        "requirement_type": "WEEK1_UNSAID",
+        "review_status": "PENDING",
+        "effective_at": "2026-12-04T10:00:00+05:30",
+        "available_at": "2026-12-04T12:00:00+05:30",
+        "record_version": "1.0.0"
+    }
+]

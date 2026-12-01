@@ -1,0 +1,1 @@
+Develop an agentic AI prototype using LangGraph, RAG and MCP. Include evaluation and structured execution tracing. The delivery deadline is 2027-01-18.

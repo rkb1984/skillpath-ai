@@ -1,0 +1,21 @@
+skill_id,skill_name,category,taxonomy_version,minimum_level,maximum_level
+SK001,Python,SOFTWARE,1.0,0,5
+SK002,SQL,SOFTWARE,1.0,0,5
+SK003,REST API Development,SOFTWARE,1.0,0,5
+SK004,Git and Version Control,SOFTWARE,1.0,0,5
+SK005,Data Engineering,SOFTWARE,1.0,0,5
+SK006,Software Testing,SOFTWARE,1.0,0,5
+SK007,ML Fundamentals,AI,1.0,0,5
+SK008,LLM Fundamentals,AI,1.0,0,5
+SK009,RAG Engineering,AI,1.0,0,5
+SK010,LangGraph Workflows,AI,1.0,0,5
+SK011,MCP Integration,AI,1.0,0,5
+SK012,AI Evaluation,AI,1.0,0,5
+SK013,Supply Planning,SUPPLY_CHAIN,1.0,0,5
+SK014,Demand Planning,SUPPLY_CHAIN,1.0,0,5
+SK015,ERP Integration,SUPPLY_CHAIN,1.0,0,5
+SK016,Batch Monitoring,SUPPLY_CHAIN,1.0,0,5
+SK017,Product Strategy,PRODUCT,1.0,0,5
+SK018,Stakeholder Management,PRODUCT,1.0,0,5
+SK019,AI System Architecture,PRODUCT,1.0,0,5
+SK020,AI Governance,PRODUCT,1.0,0,5

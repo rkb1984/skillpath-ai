@@ -1,0 +1,1 @@
+The project uses Python, REST APIs, LangGraph and MCP. Developers must validate tool inputs, record execution traces and evaluate responses.

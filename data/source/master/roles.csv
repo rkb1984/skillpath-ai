@@ -1,0 +1,6 @@
+role_id,role_name
+ROLE_ANALYST,Supply Chain Planning Analyst
+ROLE_SENIOR,Senior Supply Chain Analyst
+ROLE_PM,Digital Product Manager
+ROLE_DEVELOPER,Python Developer
+ROLE_AI_POC,Agentic AI PoC Engineer
