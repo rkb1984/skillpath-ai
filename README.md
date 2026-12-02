@@ -2,12 +2,6 @@
 
 ## Enterprise Competency and Learning Planning Platform
 
-### Academic Project
-
-- Institution: BITS Pilani WILP
-- Course: AIML ZG509 – Architecting AI Systems
-- Assignment: 1
-
 ### Project Objective
 
 Design and develop an end-to-end AI-enabled data and feature pipeline for enterprise learning, competency development, onboarding and career progression.
