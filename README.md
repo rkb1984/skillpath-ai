@@ -101,3 +101,54 @@ See docs/architecture/bronze_ingestion.md.
 
 Bronze snapshots, ingestion run records and runtime logs
 are generated locally and excluded from Git version control.
+
+## Session 4 – Data Quality and Silver Transformation
+
+The quality layer validates complete Bronze snapshots
+using executable schema contracts and cross-dataset
+business rules.
+
+### Capabilities
+
+- Pydantic schema validation
+- Referential and semantic integrity checks
+- Duplicate and contradictory evidence detection
+- Supported PII redaction
+- Temporal evidence and document filtering
+- Record-level lineage
+- Privacy-aware quarantine
+- Planning eligibility assessment
+- Quality monitoring and reconciliation
+
+### Execute integration tests
+
+    python -m pytest tests/test_quality_integration.py -v
+
+### Execute complete regression suite
+
+    python -m pytest -v
+
+### Quality monitoring
+
+Set QUALITY_RUN_ID to an existing successful
+quality execution identifier.
+
+    python -m src.quality.monitor --run-id "$QUALITY_RUN_ID"
+
+### Generated artifacts
+
+- data/silver/runs/
+- data/quarantine/runs/
+- outputs/quality/
+
+Generated artifacts are excluded from Git version control.
+
+### Architecture documentation
+
+See docs/architecture/data_quality_and_privacy.md.
+
+### Known limitations
+
+Privacy controls, role-based access control, temporal
+conflict handling and distributed publication require
+further production-hardening.
