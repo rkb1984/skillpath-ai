@@ -74,3 +74,36 @@ Session 1: Development environment setup completed.
 ### Execute Integration Tests
 
     python -m pytest tests/test_data_generation_integration.py -v
+
+## Session 3 – Bronze Data Ingestion
+
+### Batch ingestion
+
+    python -m src.ingestion.cli batch
+
+### On-demand ingestion
+
+    python -m src.ingestion.cli on-demand --groups master
+
+### Simulated event ingestion
+
+    python -m src.ingestion.cli event --event-id EVT003
+
+### Ingestion monitoring
+
+    python -m src.ingestion.monitor
+
+### Ingestion integration tests
+
+    python -m pytest tests/test_ingestion_integration.py -v
+
+### Complete regression test suite
+
+    python -m pytest -v
+
+### Architecture documentation
+
+See docs/architecture/bronze_ingestion.md.
+
+Bronze snapshots, ingestion run records and runtime logs
+are generated locally and excluded from Git version control.

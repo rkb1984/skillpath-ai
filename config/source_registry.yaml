@@ -1,0 +1,59 @@
+
+registry_version: "1.0.0"
+
+dataset_version: "1.0.0"
+
+source_groups:
+
+  master:
+    source_system: ENTERPRISE_MASTER
+    required_files:
+      - master/employees.csv
+      - master/skills.csv
+      - master/roles.csv
+      - master/employee_journeys.json
+      - master/job_descriptions.json
+      - master/role_skills.csv
+      - master/learning_modules.csv
+      - master/module_skills.csv
+      - master/module_prerequisites.csv
+      - master/rubrics.json
+
+  evidence:
+    source_system: HR_AND_PERFORMANCE
+    required_files:
+      - evidence/source_documents.json
+      - evidence/skill_evidence.json
+      - evidence/additional_requirements.json
+
+  documents:
+    source_system: ENTERPRISE_DOCUMENTS
+    required_files:
+      - documents/DOC001.txt
+      - documents/DOC002.txt
+      - documents/DOC003.txt
+      - documents/DOC004.txt
+      - documents/DOC005.txt
+      - documents/DOC006.txt
+      - documents/DOC007.txt
+      - documents/DOC008.txt
+      - documents/DOC009.txt
+      - documents/DOC010.txt
+      - documents/DOC011.txt
+      - documents/DOC012.txt
+
+  schedules:
+    source_system: WORKFORCE_SCHEDULING
+    required_files:
+      - schedules/availability.csv
+      - schedules/schedule_events.json
+
+allowed_extensions:
+  - ".csv"
+  - ".json"
+  - ".txt"
+
+ingestion:
+  maximum_file_size_bytes: 10485760
+  maximum_read_attempts: 3
+  retry_delay_seconds: 0.2
