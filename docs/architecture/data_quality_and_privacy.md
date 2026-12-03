@@ -173,7 +173,7 @@ Authentication, authorization enforcement, retention policies, encryption and fo
 ## 15. Known limitations and improvement backlog
 
 - Privacy detection is limited to supported patterns and designated text fields.
-- Same-effective-time conflict detection must be made explicitly point-in-time aware before feature-store consumption.
+- Same-effective-time conflict detection is cutoff-aware as of quality rules 1.0.1. Duplicate-ID detection still operates across the entire raw snapshot. Historical replay must use the matching Bronze snapshot and cutoff.
 - Historical JD and rubric records require controlled version selection by downstream consumers.
 - Rubrics currently rely on effective dates rather than independently recorded availability timestamps.
 - The current rule for schedule events primarily supports reductions in learning capacity.
@@ -188,3 +188,10 @@ Authentication, authorization enforcement, retention policies, encryption and fo
 Session 5 will consume a successful Silver quality run to establish analytical storage, transactional metadata and retrieval-ready document storage.
 
 Downstream consumers must use the quality run identifier, decision cutoff and successful completion report to select a consistent input dataset.
+## Session 6.1 — Temporal conflict detection
+
+DQ008 groups numerical observations by employee, skill and effective instant only when both effective and availability timestamps are timezone-aware and no later than the decision cutoff, and availability is not earlier than effectiveness. The cutoff is inclusive. Malformed timestamps remain subject to schema and temporal validation. The conservative policy still includes visible malformed numerical observations (e.g. proficiency 9) and does not resolve conflicting feedback automatically.
+
+Quality rules version 1.0.1 changes decision semantics, not dataset schemas. The storage loader accepts both 1.0.0 and 1.0.1 for historical compatibility; new feature work should use a rebuilt 1.0.1 release. Never overwrite older releases.
+
+This fix does not establish full bitemporal history: approval status lacks a separate approval timestamp, duplicate-ID checks are snapshot-wide, and source document visibility must be considered when extending the quality contract.

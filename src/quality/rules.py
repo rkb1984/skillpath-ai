@@ -591,7 +591,7 @@ def provenance_issues(row, documents):
     return []
 
 
-def conflicting_evidence_indices(raw_records):
+def conflicting_evidence_indices(raw_records, cutoff):
 
     """
     Detect contradictory numerical observations for
@@ -600,8 +600,13 @@ def conflicting_evidence_indices(raw_records):
     Include malformed numerical observations so that
     contradictory source data is not silently ignored.
 
-    This is a conservative prototype conflict rule.
+    Only observations effective and available by the cutoff
+    may participate. Malformed timestamps are left to schema
+    validation. This is a conservative prototype conflict rule.
     """
+
+    if cutoff.tzinfo is None or cutoff.utcoffset() is None:
+        raise ValueError("Decision cutoff must include a timezone")
 
     grouped = defaultdict(list)
 
@@ -625,6 +630,17 @@ def conflicting_evidence_indices(raw_records):
             effective = timestamp(
                 row["effective_at"]
             )
+
+            available = timestamp(row["available_at"])
+
+            if (
+                effective.utcoffset() is None
+                or available.utcoffset() is None
+                or available < effective
+                or effective > cutoff
+                or available > cutoff
+            ):
+                continue
 
             key = (
 
