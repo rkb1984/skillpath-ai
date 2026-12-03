@@ -10,3 +10,5 @@ data/silver/
 data/quarantine/
 data/vector_store/
 outputs/
+# Generated Session 5 storage artifacts
+data/storage/
