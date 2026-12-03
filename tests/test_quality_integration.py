@@ -247,7 +247,7 @@ def test_quality_pipeline_success(baseline):
         "SNAP_"
     )
 
-    assert baseline["quality_version"] == "1.0.0"
+    assert baseline["quality_version"] == "1.0.1"
 
 
 def test_baseline_record_reconciliation(baseline):
@@ -1448,3 +1448,82 @@ def test_partial_bronze_snapshot_rejected(
         )
 
     assert_no_silver_publication(environment)
+
+# Session 6.1: point-in-time conflict regression.
+@pytest.mark.parametrize("available_at, expected_conflict", [
+    ("2026-12-07T09:00:01+05:30", False),
+    ("2026-12-07T03:30:00+00:00", True),
+    ("2026-12-07T08:59:59+05:30", True),
+])
+def test_late_arriving_conflicting_evidence(
+    environment, available_at, expected_conflict
+):
+    path = environment["source"] / "evidence/skill_evidence.json"
+    rows = read_json(path)
+    original = next(r for r in rows if r["evidence_id"] == "EV002")
+    late = next(r for r in rows if r["evidence_id"] == "EV001")
+    late.update(proficiency_level=4, effective_at=original["effective_at"],
+                available_at=available_at, review_status="APPROVED")
+    save_json(path, rows)
+    # Preserve the existing strict evidence/document provenance contract.
+    documents_path = environment["source"] / "evidence/source_documents.json"
+    documents = read_json(documents_path)
+    document = next(d for d in documents if d["source_id"] == late["source_id"])
+    document.update(effective_at=late["effective_at"], available_at=available_at)
+    save_json(documents_path, documents)
+    result = run_quality(environment)
+    directory = silver_path(environment, result)
+    accepted = {r["evidence_id"] for r in read_json(
+        directory / "evidence/skill_evidence.json")}
+    rejected = {r["record_id"]: r["rule_ids"] for r in
+                rejected_records(environment, result)}
+    deferred = {r["record_id"] for r in read_json(
+        directory / "deferred_records.json")}
+    if expected_conflict:
+        assert "DQ008" in rejected["EV002"]
+        assert "DQ008" in rejected["EV001"]
+        assert not {"EV002", "EV001"} & accepted
+        assert "EV001" not in deferred
+    else:
+        assert "EV002" in accepted
+        assert "EV002" not in rejected
+        assert "EV001" in deferred
+        assert "EV001" not in rejected
+    assert result["input_structured_records"] == 241
+    assert result["accepted_records"] + result["quarantined_records"] + result["deferred_records"] == 241
+
+
+@pytest.mark.parametrize("effective_at, available_at", [
+    ("2026-12-08T09:00:00+05:30", "2026-12-08T10:00:00+05:30"),
+    ("2026-11-20T14:00:00+05:30", "invalid"),
+    ("2026-11-20T14:00:00+05:30", "2026-11-20T16:00:00"),
+    ("2026-11-20T14:00:00+05:30", "2026-11-20T13:00:00+05:30"),
+])
+def test_temporally_ineligible_conflict_candidates(effective_at, available_at):
+    from src.quality.rules import conflicting_evidence_indices
+    first = dict(employee_id="EMP001", skill_id="SK001",
+                 effective_at=effective_at, available_at=available_at,
+                 proficiency_level=2)
+    second = dict(first, proficiency_level=4)
+    cutoff = datetime.fromisoformat("2026-12-07T09:00:00+05:30")
+    assert conflicting_evidence_indices([first, second], cutoff) == set()
+
+
+@pytest.mark.parametrize("version, supported", [
+    ("1.0.0", True), ("1.0.1", True), ("9.0.0", False),
+])
+def test_storage_loader_quality_version_compatibility(environment, baseline, version, supported):
+    from src.storage.silver_loader import SilverLoader
+    run_id = baseline["quality_run_id"]
+    report_path = environment["reports"] / f"{run_id}.json"
+    report = read_json(report_path)
+    report["quality_version"] = version
+    save_json(report_path, report)
+    loader = SilverLoader(environment["silver"], environment["reports"])
+    if supported:
+        bundle = loader.load(run_id)
+        assert bundle["report"]["quality_version"] == version
+        assert len(bundle["datasets"]["skill_evidence"]) == 18
+    else:
+        with pytest.raises(ValueError, match="Unsupported quality contract version"):
+            loader.load(run_id)

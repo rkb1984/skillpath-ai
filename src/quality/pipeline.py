@@ -56,7 +56,7 @@ from .rules import (
 )
 
 
-QUALITY_VERSION = "1.0.0"
+QUALITY_VERSION = "1.0.1"
 
 
 # ============================================================
@@ -351,7 +351,7 @@ class QualityPipeline:
 
         conflicts = (
 
-            conflicting_evidence_indices(raw)
+            conflicting_evidence_indices(raw, self.cutoff)
 
             if detect_conflicts
 

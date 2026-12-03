@@ -80,7 +80,7 @@ def load_silver_run(
             "Quality run identity mismatch"
         )
 
-    if report["quality_version"] != "1.0.0":
+    if report["quality_version"] not in {"1.0.0", "1.0.1"}:
 
         raise ValueError(
             "Unsupported quality contract version"
