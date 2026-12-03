@@ -152,3 +152,43 @@ See docs/architecture/data_quality_and_privacy.md.
 Privacy controls, role-based access control, temporal
 conflict handling and distributed publication require
 further production-hardening.
+
+## Session 5 – Multi-Layer Data Storage
+
+SkillPath AI uses specialized storage technologies
+for different application workloads.
+
+### Storage technologies
+
+- Apache Parquet: columnar analytical datasets
+- DuckDB: analytical SQL and data aggregation
+- SQLite: transactional application storage
+- ChromaDB: persistent evidence vector retrieval
+- TF-IDF: local lexical vector representation
+
+### Storage integration tests
+
+Generate a successful quality run and storage
+release using the Session 5 materialization steps.
+
+Set QUALITY_RUN_ID and STORAGE_RELEASE_ID to
+the corresponding successful local identifiers.
+
+    python -m pytest tests/test_storage_integration.py -v
+
+### Storage reconciliation
+
+    python -m src.storage.monitor \
+        --release-id "$STORAGE_RELEASE_ID" \
+        --quality-run-id "$QUALITY_RUN_ID"
+
+### Cumulative regression tests
+
+    python -m pytest -v
+
+### Architecture documentation
+
+See docs/architecture/storage_architecture.md.
+
+Generated storage releases are excluded from
+Git version control and must be reproduced locally.
