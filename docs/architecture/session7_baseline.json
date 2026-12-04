@@ -1,0 +1,132 @@
+{
+  "activated_at": "2026-12-04T16:05:45.768872+00:00",
+  "decision_cutoff": "2026-12-07T09:00:00+05:30",
+  "families": {
+    "actions": {
+      "fields": 11,
+      "records": 14,
+      "status": "PASS"
+    },
+    "blocked": {
+      "fields": 3,
+      "records": 1,
+      "status": "PASS"
+    },
+    "capacity": {
+      "fields": 14,
+      "records": 3,
+      "status": "PASS"
+    },
+    "competency": {
+      "fields": 10,
+      "records": 80,
+      "status": "PASS"
+    },
+    "journey_contexts": {
+      "fields": 15,
+      "records": 3,
+      "status": "PASS"
+    },
+    "journey_features": {
+      "fields": 19,
+      "records": 20,
+      "status": "PASS"
+    },
+    "modules": {
+      "fields": 14,
+      "records": 25,
+      "status": "PASS"
+    },
+    "pending": {
+      "fields": 14,
+      "records": 2,
+      "status": "PASS"
+    },
+    "target_summaries": {
+      "fields": 13,
+      "records": 3,
+      "status": "PASS"
+    },
+    "targets": {
+      "fields": 18,
+      "records": 18,
+      "status": "PASS"
+    },
+    "weekly_capacity": {
+      "fields": 9,
+      "records": 30,
+      "status": "PASS"
+    },
+    "workloads": {
+      "fields": 11,
+      "records": 3,
+      "status": "PASS"
+    }
+  },
+  "feature_release_id": "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d",
+  "fingerprints": {
+    "activation": {
+      "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d.json": "7430697b669c8ef3da0c39893877e5a1bd63a889d90ae7b4cbaae7a43f8e6691"
+    },
+    "offline": {
+      "actions.parquet": "6f0329bc6c6b8cda48d2905f7b998f6154704ddf3e3aa8b715bde50ffa5f3488",
+      "blocked.parquet": "aae7123b9fb48110871dd6abbf67127ad3e099a2558f8a36fa757227c4e7baf7",
+      "capacity.parquet": "721c93965c01088b5216b495283d75d4f14c34f4a0c2350abf681f387593d1d7",
+      "catalog.duckdb": "0ada19c53ac777122d6f1fc6437e9c3dda0b67ce3e36c784ba29bac239291b31",
+      "competency.parquet": "59bf1221fbdf600a63874c17e63a8ee62e8f585f74375f90ab97e9b6e7822f81",
+      "journey_contexts.parquet": "b431de14a186de6148a89493a62b6053675312afd7dcabf7c9cf82456ef0284b",
+      "journey_features.parquet": "164b6085b689dc7275e0171d498ee8c91cbeb87cf7cd6cb7d98504f845bac9e6",
+      "materialization.json": "07bfd535f6baa147ef62cc7b412d5e75049d9e4f8b2f8394f8aecde763ac9fb2",
+      "modules.parquet": "264c7fc2dfc990477037558d9dca45c2b08c3315f9baa6504205ee825b322735",
+      "pending.parquet": "d232fd7ebac24998e4190672c6b57a4dde5048aa10e5b9228f8dc946ef5698ea",
+      "registry.json": "ffcf29b79eaefd2264e8775f2bc4a3296d9ba893883609abb18114bfda6bda6d",
+      "source_manifest.json": "33a38f0bc38f2d7b14fd4a29f27cfa9135a421d9a291b1b2dcd7e27da9256707",
+      "target_summaries.parquet": "a8df98cd3a9009d26c8c481de1679cba532cfb1a8389c0ee1d899fa1fb8d2a64",
+      "targets.parquet": "5a9cd0e52e3cf0301d4e83026fa8bb1d90d3c56f6f3071eaa7e829d32788148a",
+      "weekly_capacity.parquet": "860bfdc1b46d15e13c67cb4e97874cd4af2ff318f5f4a7d846a8429f6b40dde0",
+      "workloads.parquet": "ed6f50b55ab71561dfdde9681153136b8640f003fd31d0cc54b0b5d89c49b638"
+    },
+    "online": {
+      "features.sqlite": "f599545f7b8d255e88535d00b8b3cc36b2dde1d54919666c64c40d528cf2287a",
+      "materialization.json": "26421b185432ae97e1efe1d3109f7469ae9a30fcf632eb5151572ac9e5d67cb8"
+    },
+    "source": {
+      "actions.json": "2fa5fc0e0319c5888517ee14f31575a2b63b5907d307826732bed96c03f2a293",
+      "blocked.json": "224a1bc5dbd2ca3e3b899d62b731c81eb009efb32841bf59efab834fc29b89bd",
+      "capacity.json": "14a543852d0d5e38bb89d4ca4ac67002885c27a525456b8af0e48743f59b7e45",
+      "competency.json": "d2bb1136ade8741a19f312d9132d948bee984ff5f566b9de6e410c0aeeae3322",
+      "journey_contexts.json": "50ab1123d237dd2d9d2870a26c380d2687621af8bcfa6a0eab1ff484c0c0e5e3",
+      "journey_features.json": "ebd9b7e8114c89f17b5de5f2bed4ab0e83e96920e8e2a19c86118104c9363ad8",
+      "manifest.json": "33a38f0bc38f2d7b14fd4a29f27cfa9135a421d9a291b1b2dcd7e27da9256707",
+      "modules.json": "18b161cb0a35203455875b06db2cae8d766f6961fb538ed2a917191f036f3d07",
+      "pending.json": "918fe88bf65cb903a69bfc362cc19dd804b840825d3e06ca03383faafcdb7c45",
+      "registry.json": "ffcf29b79eaefd2264e8775f2bc4a3296d9ba893883609abb18114bfda6bda6d",
+      "target_summaries.json": "f1a4571e38eae9ec9b2e1dc8f7f3d49a9a3f2c431e47dd961e43a9dbbf298454",
+      "targets.json": "26bd3d27f3ccddc6a0b66f18f713d0ff5ba591caf55d9b487a590634c1a75e91",
+      "validation.json": "96612900e2c2b5eb42ae7336564d064d41998448348433287754ac8d8926a3c2",
+      "weekly_capacity.json": "52579e04a4748733ffed0e6064e7cc2e5591a4c5d89acbacb01877158df643f5",
+      "workloads.json": "60ac655281608dfdd4b8800baf900a997c55ac0b683cf183bf0a6ffc3212c7a3"
+    }
+  },
+  "lineage": {
+    "bronze_snapshot_id": "SNAP_cc3805bc7fdb8e71cf1ddab5f6281ef6e90b1c23e76d32dddc3a3a736663cad8",
+    "dataset_version": "1.0.0",
+    "decision_cutoff": "2026-12-07T09:00:00+05:30",
+    "quality_run_id": "QUALITY_2188e053951d4ee789ff70c5f833b8e7",
+    "quality_version": "1.0.1",
+    "silver_content_sha256": "48726b4fda11b465c6762e6bd04e7a4ffb5b5813142e202e0b4d64d518b9d794",
+    "storage_release_id": "STORE_a453331d11764925875a739924825ab0",
+    "storage_version": "1.0.0"
+  },
+  "protected_files": 34,
+  "registered_fields": 151,
+  "status": "PASS",
+  "total_records": 202,
+  "versions": {
+    "competency": "1.0.0",
+    "journey": "1.0.0",
+    "planning": "1.0.0",
+    "publication": "1.0.0",
+    "target": "1.0.0"
+  }
+}

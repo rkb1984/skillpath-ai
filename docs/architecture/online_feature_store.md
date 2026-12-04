@@ -1,0 +1,15 @@
+# Session 7.3 — Online feature store (contract 1.0.0)
+
+Implements ADR-7-03 and the online portion of ADR-7-04. Input is the same pinned verified Session 6 release as offline, not the offline output or a fresh transformation. Reuses offline.load_source and publisher_lock without importing DuckDB at runtime. No existing code or dependencies changed.
+
+## Physical design
+
+`outputs/feature_store/online/<feature_release_id>/features.sqlite` contains `records(family, key_json, row_json)` with composite PRIMARY KEY (family,key_json) and WITHOUT ROWID, and `metadata(name,payload)` containing the complete source manifest, registry, and online contract version. A canonical ordered JSON key array prevents delimiter collisions; current registered key types are strings and other types fail closed. Canonical JSON preserves every field, nested structure, null, zero, and numeric representation. Empty families remain represented in the registry and counts. A separate `materialization.json` stores counts, release identity, contract version and DB checksum. No writes to existing offline or Session 5 operational DB in the default layout.
+
+## Publication and retrieval
+
+One explicit SQLite transaction covers schema creation and inserts; rollback removes partial tables and rows on exceptions. DELETE journal mode avoids persistent WAL sidecars for this immutable snapshot. Close connections, verify inventory, checksum, SQLite integrity, exact schema, metadata and exhaustive source record parity, reverify upstream and rename same-filesystem staging. Cooperating publishers use the existing Linux advisory directory lock. Existing snapshots are verified and reused without writes; corruption is rejected, not repaired. No distributed transaction or crash durability guarantee; sudden termination may leave staging. Custom output roots must be dedicated to online snapshots and must not overlap source or other stores. Read-only URI connections prevent SQL writes, not external filesystem modification. Internal read_point is a parameterized primary-key lookup, returns a full row or None for missing key; a found row may contain null fields. It requires prior verification and trusted caller; no purpose checks, complete-pair activation, historical selection, or public serving API until later checkpoints. Pending and blocked rows are controls, never approved decision inputs. No change to competency or capacity logic.
+
+## Verification
+
+`python -m src.feature_store.online_cli build --feature-release-id "$FEATURE_RELEASE_ID"` and the corresponding `verify` command. Global --source-root and --root flags support isolated roots. Local acceptance: 23 new tests, 256 total (233 + 23), no skips. Tests exercise SQLite with temporary fixture publications; baseline integration reads the existing release into a temporary output root. Direct offline-online parity and activation are deferred to 7.4–7.5. No measured latency SLA. Huyen ch. 3 (transactional/analytical processing), ch. 10 (feature store); BITS M2 shared computation; Avila & Ahmad ch. 5–6 requirements and verification. This implementation is a local prototype, not production RBAC or cryptographic signing.
