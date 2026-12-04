@@ -192,3 +192,26 @@ See docs/architecture/storage_architecture.md.
 
 Generated storage releases are excluded from
 Git version control and must be reproduced locally.
+
+## Sessions 6–7 – Feature Engineering and Unified Feature Store
+
+Session 6 publishes verified, versioned feature records; Session 7
+materializes the same release into DuckDB/Parquet and SQLite, adds
+release-pinned retrieval, activation and a read-only three-way audit.
+The submitted 7.5 local evidence reports 304 tests passed, 12 families,
+202 records, 151 registered definitions and 34 unchanged protected
+artifacts. Final 7.6 local verification and merge are pending.
+
+- [Release architecture and traceability](docs/architecture/session7_release.md)
+- [Feature registry reference](docs/architecture/session7_registry.md)
+- [Reproducibility and closure runbook](docs/architecture/session7_runbook.md)
+- [Accepted baseline audit metadata](docs/architecture/session7_baseline.json)
+
+With the existing activated release and environment from the runbook:
+
+    python -m src.feature_store.audit --feature-release-id "$FEATURE_RELEASE_ID"
+    python -m pytest -q
+
+Runtime artifacts are excluded from Git. Do not regenerate the accepted
+release or activation marker to close Session 7. Purpose checks are not
+production RBAC; feature parity is not a trained-model accuracy claim.
