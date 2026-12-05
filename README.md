@@ -220,4 +220,6 @@ production RBAC; feature parity is not a trained-model accuracy claim.
 
 Checkpoint 8.1: [architecture and decision contracts](docs/architecture/learning_plan_engine.md), locally accepted at `4275845fdc9168890d84328d3e49aa40593044a1` (304 tests, 34 protected fingerprints unchanged).
 
-Checkpoint 8.2: [governed planning input integration](docs/architecture/planning_inputs.md). Read-only adapter; local acceptance pending. Recommendation and scheduling are not yet implemented.
+Checkpoint 8.2: [governed planning input integration](docs/architecture/planning_inputs.md), locally accepted at `48251d139c1cbe69cc9144f0b8ba6e3e3f9115f7` (341 tests; 34 authoritative and five supplemental fingerprints unchanged; five input fingerprints recorded).
+
+Checkpoint 8.3: [deterministic personalized learning recommendation](docs/architecture/learning_recommender.md). Local acceptance pending. No evaluation mapping or scheduling yet.

@@ -1,0 +1,140 @@
+[
+  {
+    "backend_parity": true,
+    "family_counts": {
+      "actions": 4,
+      "capacity": 1,
+      "competency": 20,
+      "journey_contexts": 1,
+      "journey_features": 5,
+      "modules": 25,
+      "target_summaries": 1,
+      "targets": 5,
+      "weekly_capacity": 12,
+      "workloads": 1
+    },
+    "feature_release_id": "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d",
+    "journey_id": "J001",
+    "lineage": {
+      "bronze_snapshot_id": "SNAP_cc3805bc7fdb8e71cf1ddab5f6281ef6e90b1c23e76d32dddc3a3a736663cad8",
+      "dataset_version": "1.0.0",
+      "decision_cutoff": "2026-12-07T09:00:00+05:30",
+      "quality_run_id": "QUALITY_2188e053951d4ee789ff70c5f833b8e7",
+      "quality_version": "1.0.1",
+      "silver_content_sha256": "48726b4fda11b465c6762e6bd04e7a4ffb5b5813142e202e0b4d64d518b9d794",
+      "storage_release_id": "STORE_a453331d11764925875a739924825ab0",
+      "storage_version": "1.0.0"
+    },
+    "planning_input_sha256": "5849c67ed6aabc261a8a8694e5c37d0475bd19f25b78392bc031df1b7480ca46",
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "rubric_count": 25,
+    "selection_mode": "SNAPSHOT_REPLAY",
+    "status": "OK"
+  },
+  {
+    "backend_parity": true,
+    "family_counts": {
+      "actions": 5,
+      "capacity": 1,
+      "competency": 20,
+      "journey_contexts": 1,
+      "journey_features": 6,
+      "modules": 25,
+      "target_summaries": 1,
+      "targets": 6,
+      "weekly_capacity": 12,
+      "workloads": 1
+    },
+    "feature_release_id": "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d",
+    "journey_id": "J002",
+    "lineage": {
+      "bronze_snapshot_id": "SNAP_cc3805bc7fdb8e71cf1ddab5f6281ef6e90b1c23e76d32dddc3a3a736663cad8",
+      "dataset_version": "1.0.0",
+      "decision_cutoff": "2026-12-07T09:00:00+05:30",
+      "quality_run_id": "QUALITY_2188e053951d4ee789ff70c5f833b8e7",
+      "quality_version": "1.0.1",
+      "silver_content_sha256": "48726b4fda11b465c6762e6bd04e7a4ffb5b5813142e202e0b4d64d518b9d794",
+      "storage_release_id": "STORE_a453331d11764925875a739924825ab0",
+      "storage_version": "1.0.0"
+    },
+    "planning_input_sha256": "81755f619e9bb5f7560e66fbb3c5138ee29c2051e43ad5a1a04985fbfb3a9f11",
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "rubric_count": 25,
+    "selection_mode": "SNAPSHOT_REPLAY",
+    "status": "OK"
+  },
+  {
+    "backend_parity": true,
+    "family_counts": {
+      "actions": 5,
+      "capacity": 1,
+      "competency": 20,
+      "journey_contexts": 1,
+      "journey_features": 9,
+      "modules": 25,
+      "target_summaries": 1,
+      "targets": 7,
+      "weekly_capacity": 6,
+      "workloads": 1
+    },
+    "feature_release_id": "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d",
+    "journey_id": "J003",
+    "lineage": {
+      "bronze_snapshot_id": "SNAP_cc3805bc7fdb8e71cf1ddab5f6281ef6e90b1c23e76d32dddc3a3a736663cad8",
+      "dataset_version": "1.0.0",
+      "decision_cutoff": "2026-12-07T09:00:00+05:30",
+      "quality_run_id": "QUALITY_2188e053951d4ee789ff70c5f833b8e7",
+      "quality_version": "1.0.1",
+      "silver_content_sha256": "48726b4fda11b465c6762e6bd04e7a4ffb5b5813142e202e0b4d64d518b9d794",
+      "storage_release_id": "STORE_a453331d11764925875a739924825ab0",
+      "storage_version": "1.0.0"
+    },
+    "planning_input_sha256": "769d6ddfa95c29427bed3e55edfaf13f497a01d12111a1043393a61720f331c8",
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "rubric_count": 25,
+    "selection_mode": "SNAPSHOT_REPLAY",
+    "status": "OK"
+  },
+  {
+    "backend_parity": true,
+    "family_counts": {},
+    "feature_release_id": "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d",
+    "journey_id": "J004",
+    "lineage": {
+      "bronze_snapshot_id": "SNAP_cc3805bc7fdb8e71cf1ddab5f6281ef6e90b1c23e76d32dddc3a3a736663cad8",
+      "dataset_version": "1.0.0",
+      "decision_cutoff": "2026-12-07T09:00:00+05:30",
+      "quality_run_id": "QUALITY_2188e053951d4ee789ff70c5f833b8e7",
+      "quality_version": "1.0.1",
+      "silver_content_sha256": "48726b4fda11b465c6762e6bd04e7a4ffb5b5813142e202e0b4d64d518b9d794",
+      "storage_release_id": "STORE_a453331d11764925875a739924825ab0",
+      "storage_version": "1.0.0"
+    },
+    "planning_input_sha256": "cb4f3e328578920158fb698acc0d02d09b4f75d1248b335a0e7d2f8e3f48888e",
+    "rubric_content_sha256": null,
+    "rubric_count": 0,
+    "selection_mode": "SNAPSHOT_REPLAY",
+    "status": "BLOCKED"
+  },
+  {
+    "backend_parity": true,
+    "family_counts": {},
+    "feature_release_id": "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d",
+    "journey_id": "J999",
+    "lineage": {
+      "bronze_snapshot_id": "SNAP_cc3805bc7fdb8e71cf1ddab5f6281ef6e90b1c23e76d32dddc3a3a736663cad8",
+      "dataset_version": "1.0.0",
+      "decision_cutoff": "2026-12-07T09:00:00+05:30",
+      "quality_run_id": "QUALITY_2188e053951d4ee789ff70c5f833b8e7",
+      "quality_version": "1.0.1",
+      "silver_content_sha256": "48726b4fda11b465c6762e6bd04e7a4ffb5b5813142e202e0b4d64d518b9d794",
+      "storage_release_id": "STORE_a453331d11764925875a739924825ab0",
+      "storage_version": "1.0.0"
+    },
+    "planning_input_sha256": "1e59b83ca1a08e471aecadc44cae02db6c3295c1f33262454e59b1f0772a813a",
+    "rubric_content_sha256": null,
+    "rubric_count": 0,
+    "selection_mode": "SNAPSHOT_REPLAY",
+    "status": "NOT_FOUND"
+  }
+]

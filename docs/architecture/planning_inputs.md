@@ -1,6 +1,9 @@
 # Session 8.2 — Governed planning input integration
 
-Status: implementation checkpoint; local acceptance pending. Accepted 8.1 base:
+Status: locally accepted at `48251d139c1cbe69cc9144f0b8ba6e3e3f9115f7`
+(341 tests, all 39 monitored artifact fingerprints unchanged). See
+[accepted input fingerprints](session8_input_baseline.json) and
+[accepted catalog hashes](session8_catalog_baseline.sha256). Accepted 8.1 base:
 `4275845fdc9168890d84328d3e49aa40593044a1`. No authoritative release rebuild,
 materialization, activation, catalog migration or new external dependencies.
 
