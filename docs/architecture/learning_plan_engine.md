@@ -4,7 +4,7 @@ Status: 8.1 locally accepted at `4275845fdc9168890d84328d3e49aa40593044a1`
 (304 tests, 34 fingerprints unchanged). This design checkpoint changed
 documentation only. Assignment Task 5 (20%) and partial Task 6. See
 [Session 7 baseline](session7_baseline.json), [8.2 adapter](planning_inputs.md)
-[8.3 recommendation policy](learning_recommender.md) and [8.4 evaluation policy](evaluation.md).
+[8.3 recommendation policy](learning_recommender.md) and [8.4 evaluation policy](evaluation.md) and [8.5 scheduler](learning_scheduler.md).
 
 ## CONOPS and boundaries
 

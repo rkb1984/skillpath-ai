@@ -224,4 +224,6 @@ Checkpoint 8.2: [governed planning input integration](docs/architecture/planning
 
 Checkpoint 8.3: [deterministic personalized learning recommendation](docs/architecture/learning_recommender.md). Locally accepted at `ec05d1b4233e5a21796d654db602ee088735dfb4` (384 tests; 19 module selections, 3 assessment requests).
 
-Checkpoint 8.4: [governed evaluation specification](docs/architecture/evaluation.md). Local acceptance pending; no executable schedule or assessment results yet.
+Checkpoint 8.4: [governed evaluation specification](docs/architecture/evaluation.md). Locally accepted at `7f2578a00ab78799bbc354d9c753f101c4fc8bb8` (417 tests; 19 module evaluations and three diagnostic requests).
+
+Checkpoint 8.5: [conditional finite-capacity learning scheduling](docs/architecture/learning_scheduler.md). Implementation; local acceptance pending. No capacity reservation or assessment results.

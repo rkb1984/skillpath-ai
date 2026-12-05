@@ -1,6 +1,6 @@
 # Session 8.4 — Governed evaluation and assessment specification
 
-Status: implementation; local acceptance pending. Accepted base: 8.3 commit
+Status: locally accepted at `7f2578a00ab78799bbc354d9c753f101c4fc8bb8` (417 tests). Accepted base: 8.3 commit
 `ec05d1b4233e5a21796d654db602ee088735dfb4` (384 tests). Task 5, evaluation
 criteria and schedule prerequisites. No actual scoring, sign-off, approval,
 competency update, scheduling, release publication or dependency installation.
