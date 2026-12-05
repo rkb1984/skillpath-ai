@@ -1,8 +1,9 @@
 # Session 8.1 — Learning plan and schedule engine
 
-Status: approved roadmap, design contract proposed v1; implementation and local
-acceptance pending. Assignment Task 5 (20%) and partial Task 6. This checkpoint
-changes documentation only. See [Session 7 baseline](session7_baseline.json).
+Status: 8.1 locally accepted at `4275845fdc9168890d84328d3e49aa40593044a1`
+(304 tests, 34 fingerprints unchanged). This design checkpoint changed
+documentation only. Assignment Task 5 (20%) and partial Task 6. See
+[Session 7 baseline](session7_baseline.json) and [8.2 adapter](planning_inputs.md).
 
 ## CONOPS and boundaries
 

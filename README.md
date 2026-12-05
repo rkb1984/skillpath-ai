@@ -218,4 +218,6 @@ production RBAC; feature parity is not a trained-model accuracy claim.
 
 ## Session 8 – Learning Plan and Schedule Engine
 
-Design checkpoint 8.1: [architecture and decision contracts](docs/architecture/learning_plan_engine.md). Runtime implementation is pending.
+Checkpoint 8.1: [architecture and decision contracts](docs/architecture/learning_plan_engine.md), locally accepted at `4275845fdc9168890d84328d3e49aa40593044a1` (304 tests, 34 protected fingerprints unchanged).
+
+Checkpoint 8.2: [governed planning input integration](docs/architecture/planning_inputs.md). Read-only adapter; local acceptance pending. Recommendation and scheduling are not yet implemented.
