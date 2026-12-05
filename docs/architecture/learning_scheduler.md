@@ -99,3 +99,12 @@ scheduling; T1 chapter 5 pp99–112 pipeline requirements and verification; R1
 chapter 2 pp25–46 design objectives/requirements. Serial integer-minute allocation
 and human gate semantics are project-specific OR/engineering adaptations.
 Supply chain analogy: finite-capacity MPS with quality release constraints.
+
+## Remaining-work replanning
+
+The original finite-capacity scheduling contract remains
+unchanged. Operational replanning uses explicit work
+evidence, capacity overlays and a conservative weekly
+time fence.
+
+See [Event-driven replanning](event_driven_replanning.md).

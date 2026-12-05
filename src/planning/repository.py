@@ -150,7 +150,20 @@ class PlanRepository:
         require(d['input_sha256']==digest(canonical(p)) and d['recommendation_sha256']==digest(canonical(r))
                 and d['evaluation_spec_sha256']==digest(canonical(e)) and d['schedule_sha256']==digest(canonical(s))
                 and d['batch_scope_sha256']==digest(canonical(value['batch_scope'])), 'Revision provenance mismatch')
+        if 'replanning' in value:
+            from .event_repository import verify_operational_bundle
+            verify_operational_bundle(value)
         return value
+
+    def consume_event(self, draft, overlay, work, candidate, *,
+                      expected_parent, actor, reason, role='PLANNER'):
+        """Consume a validated operational event atomically."""
+        from .event_repository import consume_schedule_event
+        return consume_schedule_event(
+            self, draft, overlay, work, candidate,
+            expected_parent=expected_parent,
+            actor=actor, reason=reason, role=role,
+        )
 
     def save_batch(self, items, drafts, *, request_id, expected_parents, actor, reason, role='PLANNER'):
         """Validate all drafts; persist eligible ones atomically, no rows for blocked/missing."""
@@ -181,9 +194,39 @@ class PlanRepository:
                 parent=latest['revision_id'] if latest else None
                 require(expected_parents[j]==parent,'Stale expected parent')
                 if latest:
-                    self._content(latest)
+                    require(
+                        'replanning' not in self._content(latest),
+                        'Event-revised plans require event-aware replacement'
+                    )
                     require(latest['employee_id']==s['employee_id'],'Journey employee changed')
                     require(latest['status'] in ('APPROVED','REJECTED'),'Resolve latest draft/review before replacement')
+                consumed_event = db.execute("""
+                    SELECT 1 FROM requests
+                    WHERE json_extract(
+                        CAST(request_content AS TEXT),
+                        '$.operation'
+                    )='EVENT_REPLAN'
+                    AND json_extract(
+                        CAST(request_content AS TEXT),
+                        '$.event.employee_id'
+                    )=?
+                    AND json_extract(
+                        CAST(request_content AS TEXT),
+                        '$.event.effective_from'
+                    )<?
+                    AND json_extract(
+                        CAST(request_content AS TEXT),
+                        '$.event.effective_to'
+                    )>=?
+                """, (
+                    s['employee_id'],
+                    s['deadline_exclusive'],
+                    s['window_start'],
+                )).fetchone()
+                require(
+                    not consumed_event,
+                    'Event-aware planning required for employee window'
+                )
                 overlap=db.execute('''SELECT 1 FROM plan_revisions r JOIN plan_state st USING(revision_id)
                     WHERE r.employee_id=? AND r.journey_id<>? AND st.status IN ('DRAFT','PENDING_REVIEW','APPROVED')
                       AND r.window_start<r.deadline_exclusive AND ?<? AND r.window_start<? AND ?<r.deadline_exclusive''',
@@ -218,7 +261,11 @@ class PlanRepository:
             if action!='SUBMIT':
                 require(actor!=row['creator'],'Creator cannot review own plan')
             if action=='APPROVE':
-                s=value['schedule']['schedule']
+                s=(
+                    value['replanning']['replan']
+                    if 'replanning' in value
+                    else value['schedule']['schedule']
+                )
                 require(s['full_feasibility']!='INFEASIBLE','Infeasible plan cannot be approved')
                 require(s['full_feasibility']!='UNKNOWN' or acknowledge_unknown,'Unknown feasibility acknowledgement required')
                 approved=db.execute('SELECT r.revision_id FROM plan_revisions r JOIN plan_state s USING(revision_id) WHERE journey_id=? AND status=\'APPROVED\'',(row['journey_id'],)).fetchall()

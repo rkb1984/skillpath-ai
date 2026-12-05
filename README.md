@@ -229,3 +229,21 @@ Checkpoint 8.4: [governed evaluation specification](docs/architecture/evaluation
 Checkpoint 8.5: [conditional finite-capacity learning scheduling](docs/architecture/learning_scheduler.md). Locally accepted at `d15edf304cf843de15b92ebe0e1a58000e9afda6` (482 tests; 90 required, 80 allocated and 10 unallocated hours). No capacity reservation or assessment results.
 
 Checkpoint 8.6: [operational plan persistence](docs/architecture/plan_repository.md). Implementation; local acceptance pending.
+
+### Event-driven learning schedule replanning
+
+Checkpoint 8.7 implements validated schedule events,
+employee-specific capacity overlays, explicit work evidence,
+remaining-work scheduling, independent validation,
+TimelineDiff and governed operational revisions.
+
+See [Event-driven replanning architecture](docs/architecture/event_driven_replanning.md).
+
+The integrated demonstration is available through:
+
+    python -m scripts.demo_replanning_e2e
+
+The demonstration requires prepared local acceptance
+evidence through the EVIDENCE_DIR environment variable.
+
+The local regression inventory is 851 tests.

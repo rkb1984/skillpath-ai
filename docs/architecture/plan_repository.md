@@ -98,3 +98,17 @@ runs, business content fingerprints do not. No production employee-data exports.
 Academic mapping: R1 ch6 pp162–168 experiment tracking/versioning; T3 ch7
 sections 7.2/7.3/7.5 consistency; T1 ch5 pp102–103,108–113 data stores and pipeline
 operations. SQLite schema and review policy are our project-specific designs.
+
+## Operational event consumption
+
+Checkpoint 8.7 extends the repository using its existing
+immutable request ledger and transactional primitives.
+
+Event-revised plans preserve baseline provenance and
+store separately validated operational replans.
+
+Operational clients must use the application projection
+instead of interpreting baseline SQL views as revised
+allocations.
+
+See [Event-driven replanning](event_driven_replanning.md).

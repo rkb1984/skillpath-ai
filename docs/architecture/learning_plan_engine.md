@@ -213,3 +213,12 @@ rebuild or reactivate the retained release. Commit/push only after acceptance;
 submit persistent evidence before 8.2. See Session 7 runbook for environment.
 
 Checkpoint 8.6 implementation: [operational plan repository](plan_repository.md). The original ADRs remain design history; the detailed repository contract governs the implemented persistence and review policies.
+
+## Event-driven operational extension
+
+Checkpoint 8.7 extends the immutable learning-plan
+contracts with operational capacity overlays and
+remaining-work replanning.
+
+See [Event-driven replanning](event_driven_replanning.md)
+for the complete design.
