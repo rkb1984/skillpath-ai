@@ -1,0 +1,298 @@
+[
+  {
+    "allocated_minutes": 1440,
+    "allocations": [
+      {
+        "minutes": 240,
+        "module_id": "M001",
+        "week_start": "2026-12-07",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 240,
+        "module_id": "M003",
+        "week_start": "2026-12-07",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 240,
+        "module_id": "M020",
+        "week_start": "2026-12-14",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 240,
+        "module_id": "M002",
+        "week_start": "2026-12-14",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 120,
+        "module_id": "M002",
+        "week_start": "2026-12-21",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 360,
+        "module_id": "M004",
+        "week_start": "2026-12-21",
+        "within_week_sequence": 2
+      }
+    ],
+    "assessment_duration_hours": null,
+    "backend_parity": true,
+    "batch_scope_sha256": "5cf565a9b8d0b8b23b3dde9a44f590d15d14648769816f335096379a1ca16963",
+    "decision_sha256": "11fd2d1f2f25d8a76d29b3e40603d45b7a9e16980056b60ff632da92fc2ff19c",
+    "evaluation_sha256": "d6a5d9cebdb09d6f5cb35e1c1699a91dce40186eb0fca7dec2a02b07a283695e",
+    "evaluation_spec_sha256": "2a4bd530323d59d110bc9beaca8eec23583bc30d9f906f56d6b9d23e6f7fa953",
+    "exceptions": [
+      "UNKNOWN_ASSESSMENT_EFFORT",
+      "DIAGNOSTIC_DESIGN_REQUIRED"
+    ],
+    "full_feasibility": "UNKNOWN",
+    "independent_assessments": 1,
+    "independent_validation": true,
+    "input_sha256": "5849c67ed6aabc261a8a8694e5c37d0475bd19f25b78392bc031df1b7480ca46",
+    "journey_id": "J001",
+    "known_capacity_minutes": 5760,
+    "learning_allocation_status": "ALLOCATED",
+    "module_milestones": 5,
+    "prerequisite_signoff_references": 2,
+    "recommendation_sha256": "a932ab88faadb3b580d106c4f908c29447a5a4992ecc58a4e24ae1058870cc31",
+    "repeatability": true,
+    "required_minutes": 1440,
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "schedule_draft_sha256": "4572ec51e3c56e0b2a3ad649da9bb0994b23ad3f47648981ce9b3f8c237c4c07",
+    "schedule_sha256": "7672d10fc65233c007b48fd6df7b41e77c3d0ac37738ed22202792e9bc75cc4e",
+    "status": "OK",
+    "unallocated_minutes": 0,
+    "unknown_effort_count": 6
+  },
+  {
+    "allocated_minutes": 1200,
+    "allocations": [
+      {
+        "minutes": 360,
+        "module_id": "M022",
+        "week_start": "2026-12-07",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 240,
+        "module_id": "M023",
+        "week_start": "2026-12-14",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 120,
+        "module_id": "M024",
+        "week_start": "2026-12-14",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 240,
+        "module_id": "M024",
+        "week_start": "2026-12-21",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 120,
+        "module_id": "M025",
+        "week_start": "2026-12-21",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 120,
+        "module_id": "M025",
+        "week_start": "2026-12-28",
+        "within_week_sequence": 1
+      }
+    ],
+    "assessment_duration_hours": null,
+    "backend_parity": true,
+    "batch_scope_sha256": "5cf565a9b8d0b8b23b3dde9a44f590d15d14648769816f335096379a1ca16963",
+    "decision_sha256": "7447679571fd82b51fc28c32146a65c17220f7e7704a5c044bd2cb144cb347ed",
+    "evaluation_sha256": "26b6ef0552d934eb02dd544475d314d82010e52afaac17e7241400a7c7199c57",
+    "evaluation_spec_sha256": "5cb3aec626bd93b3ddd5c61fe376fe2a6cfb039ae5b0cb4e07a859992e8903b0",
+    "exceptions": [
+      "UNKNOWN_ASSESSMENT_EFFORT",
+      "DIAGNOSTIC_DESIGN_REQUIRED"
+    ],
+    "full_feasibility": "UNKNOWN",
+    "independent_assessments": 1,
+    "independent_validation": true,
+    "input_sha256": "81755f619e9bb5f7560e66fbb3c5138ee29c2051e43ad5a1a04985fbfb3a9f11",
+    "journey_id": "J002",
+    "known_capacity_minutes": 4320,
+    "learning_allocation_status": "ALLOCATED",
+    "module_milestones": 4,
+    "prerequisite_signoff_references": 0,
+    "recommendation_sha256": "8e9587b5b54e14d2f0b54b16cd70edb000650ab5c21b5785b1746b4e5296a454",
+    "repeatability": true,
+    "required_minutes": 1200,
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "schedule_draft_sha256": "74f37cea0813ac168feba3d48a47ddd62670bc8961478ca3812fb2b00dacb975",
+    "schedule_sha256": "8c928b5946a15f754a65808d6a1ddc726af277e607dea412724a22f6d11e3489",
+    "status": "OK",
+    "unallocated_minutes": 0,
+    "unknown_effort_count": 5
+  },
+  {
+    "allocated_minutes": 2160,
+    "allocations": [
+      {
+        "minutes": 240,
+        "module_id": "M001",
+        "week_start": "2026-12-07",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 120,
+        "module_id": "M010",
+        "week_start": "2026-12-07",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 120,
+        "module_id": "M010",
+        "week_start": "2026-12-14",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 240,
+        "module_id": "M005",
+        "week_start": "2026-12-14",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 120,
+        "module_id": "M005",
+        "week_start": "2026-12-21",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 240,
+        "module_id": "M011",
+        "week_start": "2026-12-21",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 360,
+        "module_id": "M012",
+        "week_start": "2026-12-28",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 240,
+        "module_id": "M013",
+        "week_start": "2027-01-04",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 120,
+        "module_id": "M015",
+        "week_start": "2027-01-04",
+        "within_week_sequence": 2
+      },
+      {
+        "minutes": 120,
+        "module_id": "M015",
+        "week_start": "2027-01-11",
+        "within_week_sequence": 1
+      },
+      {
+        "minutes": 240,
+        "module_id": "M014",
+        "week_start": "2027-01-11",
+        "within_week_sequence": 2
+      }
+    ],
+    "assessment_duration_hours": null,
+    "backend_parity": true,
+    "batch_scope_sha256": "5cf565a9b8d0b8b23b3dde9a44f590d15d14648769816f335096379a1ca16963",
+    "decision_sha256": "3f59bb2dc98636fa6f5f38a474f1a237a21f738ef9db3a590a27321ce1da559f",
+    "evaluation_sha256": "c7674450bcd927e80aa69a537759fa9681790b23e8b8563cecea2428e72124fe",
+    "evaluation_spec_sha256": "8d8e70006c42e56e6ed4c399b7f28478c8fe8802ea4e4d843dad107c1cac40c8",
+    "exceptions": [
+      "UNALLOCATED_LEARNING",
+      "UNKNOWN_ASSESSMENT_EFFORT",
+      "DIAGNOSTIC_DESIGN_REQUIRED"
+    ],
+    "full_feasibility": "INFEASIBLE",
+    "independent_assessments": 1,
+    "independent_validation": true,
+    "input_sha256": "769d6ddfa95c29427bed3e55edfaf13f497a01d12111a1043393a61720f331c8",
+    "journey_id": "J003",
+    "known_capacity_minutes": 2160,
+    "learning_allocation_status": "SHORTAGE",
+    "module_milestones": 10,
+    "prerequisite_signoff_references": 10,
+    "recommendation_sha256": "e4cf41b726adac116d653534a814c7b41ef707c7af0db700ae236a729c1f86a2",
+    "repeatability": true,
+    "required_minutes": 2760,
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "schedule_draft_sha256": "aa08629aeb73b33bb3960279c5032cfb33b62c9425f169b093f22769b655efc7",
+    "schedule_sha256": "cefa1439db3c24757afa1d931c71ba94f6cde2359a52c4f9ddfcc040e0681edb",
+    "status": "OK",
+    "unallocated_minutes": 600,
+    "unknown_effort_count": 11
+  },
+  {
+    "allocated_minutes": null,
+    "allocations": [],
+    "assessment_duration_hours": null,
+    "backend_parity": true,
+    "batch_scope_sha256": "5cf565a9b8d0b8b23b3dde9a44f590d15d14648769816f335096379a1ca16963",
+    "decision_sha256": "0b2af0817efada295bc4d41403ba54c109fa9e7b31bf4a2eb6dd7fb7c7153f2f",
+    "evaluation_sha256": "fe7733d27b992926556e9415077eab43f28393e7d58b77a3683132c9dc7c657d",
+    "evaluation_spec_sha256": "4695e31f02a40f3b426f4f27848dc581a5fee2735cf5bd2a062aff74c75509bd",
+    "exceptions": [],
+    "full_feasibility": "NOT_APPLICABLE",
+    "independent_assessments": 0,
+    "independent_validation": true,
+    "input_sha256": "cb4f3e328578920158fb698acc0d02d09b4f75d1248b335a0e7d2f8e3f48888e",
+    "journey_id": "J004",
+    "known_capacity_minutes": null,
+    "learning_allocation_status": "NOT_APPLICABLE",
+    "module_milestones": 0,
+    "prerequisite_signoff_references": 0,
+    "recommendation_sha256": "4b04a05a7ab75270cfc25f11a8f4de7e8d0ea90f7f117d8b4bfc09ad591a5f20",
+    "repeatability": true,
+    "required_minutes": null,
+    "rubric_content_sha256": null,
+    "schedule_draft_sha256": "3b1847eb2e905930e141e8494fa4ece315b5bb36e7ed7e63be9a222cc0f6e835",
+    "schedule_sha256": "d5f03524796a7346b33a91bc6f72c77e2223adc3540c5357f7598dab41fed311",
+    "status": "BLOCKED",
+    "unallocated_minutes": null,
+    "unknown_effort_count": 0
+  },
+  {
+    "allocated_minutes": null,
+    "allocations": [],
+    "assessment_duration_hours": null,
+    "backend_parity": true,
+    "batch_scope_sha256": "5cf565a9b8d0b8b23b3dde9a44f590d15d14648769816f335096379a1ca16963",
+    "decision_sha256": "20b2851329f47fd5d3fb46b75dfbd0103e5426c2b1e6672ca901d7c09d5fede8",
+    "evaluation_sha256": "b0c51ce6f3aeb3085df4f778496351deabbe88b5f6f8b8962d63226e02262014",
+    "evaluation_spec_sha256": "f4c781c0acdec6e68c55d8db6baddec975655e7e7f83b68ee36f8ddf6f4a2596",
+    "exceptions": [],
+    "full_feasibility": "NOT_APPLICABLE",
+    "independent_assessments": 0,
+    "independent_validation": true,
+    "input_sha256": "1e59b83ca1a08e471aecadc44cae02db6c3295c1f33262454e59b1f0772a813a",
+    "journey_id": "J999",
+    "known_capacity_minutes": null,
+    "learning_allocation_status": "NOT_APPLICABLE",
+    "module_milestones": 0,
+    "prerequisite_signoff_references": 0,
+    "recommendation_sha256": "a62bb848ea83d9302c818e4d8774dfd83b842391176031a63c7053b824155259",
+    "repeatability": true,
+    "required_minutes": null,
+    "rubric_content_sha256": null,
+    "schedule_draft_sha256": "afcb23369929c043b9842bbb5ef429feec49cd867e7d0cc1a498576755a28742",
+    "schedule_sha256": "a5967dae5d8ae69fbfba622289aa59821c57eb14b28ebfeda29a58a4f36e99cc",
+    "status": "NOT_FOUND",
+    "unallocated_minutes": null,
+    "unknown_effort_count": 0
+  }
+]

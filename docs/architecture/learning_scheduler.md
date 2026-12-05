@@ -1,8 +1,8 @@
 # Session 8.5 — Conditional finite-capacity learning scheduling
 
-Status: implementation; local acceptance pending. Accepted 8.4 baseline
+Status: locally accepted at `d15edf304cf843de15b92ebe0e1a58000e9afda6` (482 tests). Accepted 8.4 baseline
 `7f2578a00ab78799bbc354d9c753f101c4fc8bb8` (417 tests). Task 5 scheduling.
-No operational persistence, capacity reservation, actual review or release mutation.
+This scheduler performs no operational persistence, capacity reservation, actual review or release mutation; see [8.6 repository](plan_repository.md).
 
 ## Interface and trust boundary
 

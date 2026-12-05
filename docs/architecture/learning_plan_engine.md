@@ -211,3 +211,5 @@ compile and run all 304 existing tests with zero skips, compare audit exactly
 again including activation and 34 fingerprints. Stop on discrepancy; never
 rebuild or reactivate the retained release. Commit/push only after acceptance;
 submit persistent evidence before 8.2. See Session 7 runbook for environment.
+
+Checkpoint 8.6 implementation: [operational plan repository](plan_repository.md). The original ADRs remain design history; the detailed repository contract governs the implemented persistence and review policies.
