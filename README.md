@@ -198,9 +198,9 @@ Git version control and must be reproduced locally.
 Session 6 publishes verified, versioned feature records; Session 7
 materializes the same release into DuckDB/Parquet and SQLite, adds
 release-pinned retrieval, activation and a read-only three-way audit.
-The submitted 7.5 local evidence reports 304 tests passed, 12 families,
-202 records, 151 registered definitions and 34 unchanged protected
-artifacts. Final 7.6 local verification and merge are pending.
+The submitted Session 7 final local evidence records 304 tests passed
+before and after PR #5 merged into main, 12 families, 202 records,
+151 registered definitions and 34 unchanged protected artifacts.
 
 - [Release architecture and traceability](docs/architecture/session7_release.md)
 - [Feature registry reference](docs/architecture/session7_registry.md)
@@ -215,3 +215,76 @@ With the existing activated release and environment from the runbook:
 Runtime artifacts are excluded from Git. Do not regenerate the accepted
 release or activation marker to close Session 7. Purpose checks are not
 production RBAC; feature parity is not a trained-model accuracy claim.
+
+## Session 8 – Learning Plan and Schedule Engine
+
+Checkpoint 8.1: [architecture and decision contracts](docs/architecture/learning_plan_engine.md), locally accepted at `4275845fdc9168890d84328d3e49aa40593044a1` (304 tests, 34 protected fingerprints unchanged).
+
+Checkpoint 8.2: [governed planning input integration](docs/architecture/planning_inputs.md), locally accepted at `48251d139c1cbe69cc9144f0b8ba6e3e3f9115f7` (341 tests; 34 authoritative and five supplemental fingerprints unchanged; five input fingerprints recorded).
+
+Checkpoint 8.3: [deterministic personalized learning recommendation](docs/architecture/learning_recommender.md). Locally accepted at `ec05d1b4233e5a21796d654db602ee088735dfb4` (384 tests; 19 module selections, 3 assessment requests).
+
+Checkpoint 8.4: [governed evaluation specification](docs/architecture/evaluation.md). Locally accepted at `7f2578a00ab78799bbc354d9c753f101c4fc8bb8` (417 tests; 19 module evaluations and three diagnostic requests).
+
+Checkpoint 8.5: [conditional finite-capacity learning scheduling](docs/architecture/learning_scheduler.md). Locally accepted at `d15edf304cf843de15b92ebe0e1a58000e9afda6` (482 tests; 90 required, 80 allocated and 10 unallocated hours). No capacity reservation or assessment results.
+
+Checkpoint 8.6: [operational plan persistence](docs/architecture/plan_repository.md). Implementation; local acceptance pending.
+
+### Event-driven learning schedule replanning
+
+Checkpoint 8.7 implements validated schedule events,
+employee-specific capacity overlays, explicit work evidence,
+remaining-work scheduling, independent validation,
+TimelineDiff and governed operational revisions.
+
+See [Event-driven replanning architecture](docs/architecture/event_driven_replanning.md).
+
+The integrated demonstration is available through:
+
+    python -m scripts.demo_replanning_e2e
+
+The demonstration requires prepared local acceptance
+evidence through the EVIDENCE_DIR environment variable.
+
+The local regression inventory is 851 tests.
+
+## Session 8 release acceptance and measured performance
+
+The deterministic learning-plan engine provides governed
+planning inputs, personalized competency recommendations,
+evaluation specifications, finite-capacity scheduling,
+event-driven replanning, independent validation and
+transactional approval governance.
+
+The accepted implementation baseline contains 851 regression
+tests, including 323 Checkpoint 8.7 operational tests.
+
+Local performance benchmarking measured 52 workloads and
+1520 observations on the synthetic academic dataset.
+
+Observed median latency:
+
+- Integrated online five-journey planning: 1.832 seconds.
+- Integrated offline five-journey planning: 2.840 seconds.
+- Integrated operational recalculation: 4.767-6.230 milliseconds.
+- Initial event persistence: 20.828-22.016 milliseconds.
+- Idempotent event replay: approximately 0.207 milliseconds.
+
+These are sequential local measurements, not production SLAs.
+
+Documentation:
+
+- [Session 8 release acceptance](docs/architecture/session8_release_acceptance.md)
+- [Measured learning-engine performance](docs/architecture/learning_engine_performance.md)
+- [Learning-engine operational runbook](docs/architecture/learning_engine_runbook.md)
+- [Event-driven replanning](docs/architecture/event_driven_replanning.md)
+
+The benchmark utility is available as:
+
+    python -u -m scripts.benchmark_learning_engine
+
+The utility requires a prepared local evidence workspace.
+Consult the operational runbook before executing it.
+
+The versioned external acceptance matrix records actual
+release-integration and academic-closure status.

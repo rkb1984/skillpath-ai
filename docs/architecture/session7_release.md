@@ -1,6 +1,6 @@
 # Session 7 — Unified feature store release review
 
-Status: checkpoints 7.1–7.5 accepted on submitted local evidence (304 tests, commit b872efa). 7.6 final local verification and PR merge pending. The earlier checkpoint documents record historical design-time status, superseded by this review. No changes to application code or generated artifacts.
+Status: checkpoints 7.1–7.6 accepted on submitted final local evidence (304 tests before and after merge; PR #5, merge eb94331df75b53d6f44f6dd3ee95c0687c6be8f8). The earlier checkpoint documents record historical design-time status, superseded by this review. No changes to application code or generated artifacts.
 
 ## Architecture and boundaries
 
