@@ -247,3 +247,44 @@ The demonstration requires prepared local acceptance
 evidence through the EVIDENCE_DIR environment variable.
 
 The local regression inventory is 851 tests.
+
+## Session 8 release acceptance and measured performance
+
+The deterministic learning-plan engine provides governed
+planning inputs, personalized competency recommendations,
+evaluation specifications, finite-capacity scheduling,
+event-driven replanning, independent validation and
+transactional approval governance.
+
+The accepted implementation baseline contains 851 regression
+tests, including 323 Checkpoint 8.7 operational tests.
+
+Local performance benchmarking measured 52 workloads and
+1520 observations on the synthetic academic dataset.
+
+Observed median latency:
+
+- Integrated online five-journey planning: 1.832 seconds.
+- Integrated offline five-journey planning: 2.840 seconds.
+- Integrated operational recalculation: 4.767-6.230 milliseconds.
+- Initial event persistence: 20.828-22.016 milliseconds.
+- Idempotent event replay: approximately 0.207 milliseconds.
+
+These are sequential local measurements, not production SLAs.
+
+Documentation:
+
+- [Session 8 release acceptance](docs/architecture/session8_release_acceptance.md)
+- [Measured learning-engine performance](docs/architecture/learning_engine_performance.md)
+- [Learning-engine operational runbook](docs/architecture/learning_engine_runbook.md)
+- [Event-driven replanning](docs/architecture/event_driven_replanning.md)
+
+The benchmark utility is available as:
+
+    python -u -m scripts.benchmark_learning_engine
+
+The utility requires a prepared local evidence workspace.
+Consult the operational runbook before executing it.
+
+The versioned external acceptance matrix records actual
+release-integration and academic-closure status.
