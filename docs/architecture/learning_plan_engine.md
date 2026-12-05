@@ -4,7 +4,7 @@ Status: 8.1 locally accepted at `4275845fdc9168890d84328d3e49aa40593044a1`
 (304 tests, 34 fingerprints unchanged). This design checkpoint changed
 documentation only. Assignment Task 5 (20%) and partial Task 6. See
 [Session 7 baseline](session7_baseline.json), [8.2 adapter](planning_inputs.md)
-and [8.3 recommendation policy](learning_recommender.md).
+[8.3 recommendation policy](learning_recommender.md) and [8.4 evaluation policy](evaluation.md).
 
 ## CONOPS and boundaries
 
@@ -94,10 +94,9 @@ is a comparison baseline only; no claim of optimality or guaranteed skill lift.
 EvaluationSpec pins module/rubric IDs and versions, practical task, criteria,
 threshold, reviewer role and human signoff. Role is not a named reviewer or
 proof of authorization; reviewer assignment requires trusted human input.
-No automatic pass. Module evaluation and independent ASSESS duration absent
-from authoritative features: 8.4 must agree a separate versioned duration
-policy before claiming full feasibility. Otherwise assessment dates provisional,
-assessment effort unknown and overall feasibility UNKNOWN, not zero hours.
+No automatic pass. 8.4 policy UNKNOWN_UNTIL_APPROVED preserves null effort,
+provisional evaluation timing and unknown full feasibility unless known shortage
+proves infeasibility. Independent ASSESS requests require approved design.
 
 ScheduleDraft contains ordered weekly allocations, within-week sequence,
 required/scheduled/unallocated hours per activity, evaluation checkpoints,
@@ -106,10 +105,10 @@ only, window [max(journey start, cutoff local date), target date), no prorating
 partial weeks. Missing capacity is unknown, observed zero is zero. Use integer
 minutes only if all input hours convert exactly; otherwise reject or adopt an
 explicit tested precision policy before allocation. No silent rounding.
-Learning work may span weeks, dependents start only after prerequisite work
-completes; same-week order explicitly represented. Assessment gate semantics
-(final learning completion versus human signoff as prerequisite) must be
-settled in 8.4 before 8.5. No assumed pass. Known capacity is not a reservation;
+Learning work may span weeks; conditional planned learning precedence requires
+prerequisite learning completion first, with same-week order explicit. 8.4
+requires actual human-signed prerequisite PASS before dependent learning starts.
+No assumed pass or exact signoff date. Known capacity is not a reservation;
 reject overlapping active employee journeys unless shared capacity is enforced.
 
 For every activity: required = scheduled + unallocated; per employee/week,

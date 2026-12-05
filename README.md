@@ -222,4 +222,6 @@ Checkpoint 8.1: [architecture and decision contracts](docs/architecture/learning
 
 Checkpoint 8.2: [governed planning input integration](docs/architecture/planning_inputs.md), locally accepted at `48251d139c1cbe69cc9144f0b8ba6e3e3f9115f7` (341 tests; 34 authoritative and five supplemental fingerprints unchanged; five input fingerprints recorded).
 
-Checkpoint 8.3: [deterministic personalized learning recommendation](docs/architecture/learning_recommender.md). Local acceptance pending. No evaluation mapping or scheduling yet.
+Checkpoint 8.3: [deterministic personalized learning recommendation](docs/architecture/learning_recommender.md). Locally accepted at `ec05d1b4233e5a21796d654db602ee088735dfb4` (384 tests; 19 module selections, 3 assessment requests).
+
+Checkpoint 8.4: [governed evaluation specification](docs/architecture/evaluation.md). Local acceptance pending; no executable schedule or assessment results yet.

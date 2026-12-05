@@ -1,0 +1,182 @@
+[
+  {
+    "assessment_hours_included": false,
+    "assessment_skill_ids": [
+      "SK005"
+    ],
+    "backend_parity": true,
+    "capacity_noninterference": true,
+    "counterfactual_decision_sha256": "11fd2d1f2f25d8a76d29b3e40603d45b7a9e16980056b60ff632da92fc2ff19c",
+    "counterfactual_input_sha256": "f1770bd17e477d6818d3840db088f4f5696ad432e0290c5e2a045e622fef3492",
+    "counterfactual_is_authoritative": false,
+    "coverage_ratio": 1.0,
+    "coverage_status": "COMPLETE",
+    "covered_skill_ids": [
+      "SK001",
+      "SK002",
+      "SK015"
+    ],
+    "decision_sha256": "11fd2d1f2f25d8a76d29b3e40603d45b7a9e16980056b60ff632da92fc2ff19c",
+    "delta_vs_reference_hours": 0.0,
+    "development_skill_ids": [
+      "SK001",
+      "SK002",
+      "SK015"
+    ],
+    "input_sha256": "5849c67ed6aabc261a8a8694e5c37d0475bd19f25b78392bc031df1b7480ca46",
+    "journey_id": "J001",
+    "learning_hours": 24.0,
+    "recommendation_sha256": "a932ab88faadb3b580d106c4f908c29447a5a4992ecc58a4e24ae1058870cc31",
+    "reference_workload_hours": 24.0,
+    "repeatability": true,
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "schedule_feasibility": "NOT_EVALUATED",
+    "selected_module_order": [
+      "M001",
+      "M003",
+      "M020",
+      "M002",
+      "M004"
+    ],
+    "status": "OK",
+    "uncovered_skill_ids": []
+  },
+  {
+    "assessment_hours_included": false,
+    "assessment_skill_ids": [
+      "SK014"
+    ],
+    "backend_parity": true,
+    "capacity_noninterference": true,
+    "counterfactual_decision_sha256": "7447679571fd82b51fc28c32146a65c17220f7e7704a5c044bd2cb144cb347ed",
+    "counterfactual_input_sha256": "6d7b6b8934125a5c0b7b87a05b05fa3947bf5f95cac2fae0a88b8c8a6da9d6aa",
+    "counterfactual_is_authoritative": false,
+    "coverage_ratio": 1.0,
+    "coverage_status": "COMPLETE",
+    "covered_skill_ids": [
+      "SK017",
+      "SK018",
+      "SK019",
+      "SK020"
+    ],
+    "decision_sha256": "7447679571fd82b51fc28c32146a65c17220f7e7704a5c044bd2cb144cb347ed",
+    "delta_vs_reference_hours": 0.0,
+    "development_skill_ids": [
+      "SK017",
+      "SK018",
+      "SK019",
+      "SK020"
+    ],
+    "input_sha256": "81755f619e9bb5f7560e66fbb3c5138ee29c2051e43ad5a1a04985fbfb3a9f11",
+    "journey_id": "J002",
+    "learning_hours": 20.0,
+    "recommendation_sha256": "8e9587b5b54e14d2f0b54b16cd70edb000650ab5c21b5785b1746b4e5296a454",
+    "reference_workload_hours": 20.0,
+    "repeatability": true,
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "schedule_feasibility": "NOT_EVALUATED",
+    "selected_module_order": [
+      "M022",
+      "M023",
+      "M024",
+      "M025"
+    ],
+    "status": "OK",
+    "uncovered_skill_ids": []
+  },
+  {
+    "assessment_hours_included": false,
+    "assessment_skill_ids": [
+      "SK008"
+    ],
+    "backend_parity": true,
+    "capacity_noninterference": true,
+    "counterfactual_decision_sha256": "3f59bb2dc98636fa6f5f38a474f1a237a21f738ef9db3a590a27321ce1da559f",
+    "counterfactual_input_sha256": "ff1e9bc9a174c54bfe429fcd01a672a5268fcdefee8e29ee920ae98779d2d366",
+    "counterfactual_is_authoritative": false,
+    "coverage_ratio": 1.0,
+    "coverage_status": "COMPLETE",
+    "covered_skill_ids": [
+      "SK009",
+      "SK010",
+      "SK011",
+      "SK012"
+    ],
+    "decision_sha256": "3f59bb2dc98636fa6f5f38a474f1a237a21f738ef9db3a590a27321ce1da559f",
+    "delta_vs_reference_hours": 0.0,
+    "development_skill_ids": [
+      "SK009",
+      "SK010",
+      "SK011",
+      "SK012"
+    ],
+    "input_sha256": "769d6ddfa95c29427bed3e55edfaf13f497a01d12111a1043393a61720f331c8",
+    "journey_id": "J003",
+    "learning_hours": 46.0,
+    "recommendation_sha256": "e4cf41b726adac116d653534a814c7b41ef707c7af0db700ae236a729c1f86a2",
+    "reference_workload_hours": 46.0,
+    "repeatability": true,
+    "rubric_content_sha256": "c326b34164ee62df55adcfc002c492f45245983d1bb593223cbb10a91c0b1be6",
+    "schedule_feasibility": "NOT_EVALUATED",
+    "selected_module_order": [
+      "M001",
+      "M010",
+      "M005",
+      "M011",
+      "M012",
+      "M013",
+      "M015",
+      "M014",
+      "M016",
+      "M017"
+    ],
+    "status": "OK",
+    "uncovered_skill_ids": []
+  },
+  {
+    "assessment_hours_included": false,
+    "assessment_skill_ids": [],
+    "backend_parity": true,
+    "capacity_noninterference": null,
+    "coverage_ratio": null,
+    "coverage_status": "NOT_APPLICABLE",
+    "covered_skill_ids": [],
+    "decision_sha256": "0b2af0817efada295bc4d41403ba54c109fa9e7b31bf4a2eb6dd7fb7c7153f2f",
+    "delta_vs_reference_hours": null,
+    "development_skill_ids": [],
+    "input_sha256": "cb4f3e328578920158fb698acc0d02d09b4f75d1248b335a0e7d2f8e3f48888e",
+    "journey_id": "J004",
+    "learning_hours": null,
+    "recommendation_sha256": "4b04a05a7ab75270cfc25f11a8f4de7e8d0ea90f7f117d8b4bfc09ad591a5f20",
+    "reference_workload_hours": null,
+    "repeatability": true,
+    "rubric_content_sha256": null,
+    "schedule_feasibility": "NOT_EVALUATED",
+    "selected_module_order": [],
+    "status": "BLOCKED",
+    "uncovered_skill_ids": []
+  },
+  {
+    "assessment_hours_included": false,
+    "assessment_skill_ids": [],
+    "backend_parity": true,
+    "capacity_noninterference": null,
+    "coverage_ratio": null,
+    "coverage_status": "NOT_APPLICABLE",
+    "covered_skill_ids": [],
+    "decision_sha256": "20b2851329f47fd5d3fb46b75dfbd0103e5426c2b1e6672ca901d7c09d5fede8",
+    "delta_vs_reference_hours": null,
+    "development_skill_ids": [],
+    "input_sha256": "1e59b83ca1a08e471aecadc44cae02db6c3295c1f33262454e59b1f0772a813a",
+    "journey_id": "J999",
+    "learning_hours": null,
+    "recommendation_sha256": "a62bb848ea83d9302c818e4d8774dfd83b842391176031a63c7053b824155259",
+    "reference_workload_hours": null,
+    "repeatability": true,
+    "rubric_content_sha256": null,
+    "schedule_feasibility": "NOT_EVALUATED",
+    "selected_module_order": [],
+    "status": "NOT_FOUND",
+    "uncovered_skill_ids": []
+  }
+]

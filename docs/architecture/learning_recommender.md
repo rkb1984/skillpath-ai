@@ -1,6 +1,7 @@
 # Session 8.3 — Deterministic personalized learning recommendation
 
-Status: implementation; local acceptance pending. Accepted 8.2 base:
+Status: locally accepted at `ec05d1b4233e5a21796d654db602ee088735dfb4` (384 tests).
+Accepted 8.2 base:
 `48251d139c1cbe69cc9144f0b8ba6e3e3f9115f7` (341 tests). Task 5 development
 recommendation only. No schedule, assessment pass, plan approval, employment
 decision, model training, raw-source reload or upstream release mutation.
