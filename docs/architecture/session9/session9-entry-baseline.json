@@ -1,0 +1,95 @@
+{
+  "accepted_evidence_manifests": {
+    "9.1.3.3-C": {
+      "manifest_sha256": "ee4d3163778852e9b63c5a1f6930723effee28a98f62655faed9ba1640615d34",
+      "payload_count": 5
+    },
+    "9.1.3.4": {
+      "manifest_sha256": "b5bdfa2bb7fab7c7dba71e476a9b5113d761f4b31730aaf76e1cf4817e3b1aa5",
+      "payload_count": 8
+    },
+    "9.1.3.5-B": {
+      "manifest_sha256": "173609189a29109da74dba2300ea500dec2653cc92bf42825debd7749300c617",
+      "payload_count": 12
+    },
+    "9.1.3.6-B-attempt2": {
+      "manifest_sha256": "96b79fd6af6c4ffd6e77e399ebe896ddf4dd39e4098dcbe4b2c24879838e2de5",
+      "payload_count": 12
+    },
+    "9.1.3.6-C2": {
+      "manifest_sha256": "84961ef3690efa1ec334225b414a6bbf64ee63b2c1d59a37c3a1e485ce6b978c",
+      "payload_count": 45
+    },
+    "9.1.3.6-C3": {
+      "manifest_sha256": "925706e37d47f1167b4aa8ffffe8b5f88cce1bf9a15f1d5ae64c77ef9291aa0f",
+      "payload_count": 57
+    },
+    "9.1.3.7": {
+      "manifest_sha256": "445157c050ca33c70c944bf4f5530565bcb4b3353d82e34088d76a0e219c3b4a",
+      "payload_count": 15
+    }
+  },
+  "accepted_git_commit": "bf9c6d283b074fa9fe10a26d87e0908726bf03d0",
+  "accepted_git_tree": "7091bcd0de171530ec3bd32e29ce07c877d79066",
+  "accepted_logical_reference_count": 41,
+  "accepted_session9_payload_count": 154,
+  "accepted_test_count": 851,
+  "assessment_execution_authorized": false,
+  "bronze_snapshot_id": "SNAP_cc3805bc7fdb8e71cf1ddab5f6281ef6e90b1c23e76d32dddc3a3a736663cad8",
+  "checkpoint": "9.1.3",
+  "contract_version": "1.0.0",
+  "decision_cutoff": "2026-12-07T09:00:00+05:30",
+  "feature_release_id": "FEAT_698ac7f04f6d5f3d8c79f2cdd737194a2aa9490daef23fcb0c2a2c38acf1d05d",
+  "feature_store_audit_sha256": "5228d5bbabd4f4c07576bffaf1eccf920ae9b5574051c26943b14cee52b71bd0",
+  "historical_archive_count": 4,
+  "historical_database_count": 15,
+  "historical_database_integrity_previously_verified": true,
+  "historical_database_integrity_rerun_in_this_gate": false,
+  "integrated_summary_sha256": "b7715a5c2ba3c5e8966d7f155634d072c35c86ab2df03fb62f9f898a55c8d035",
+  "logical_reconstruction_previously_verified": true,
+  "logical_reconstruction_rerun_in_this_gate": false,
+  "logical_reference_sha256": "01fec2c97e8d818fe3454a18a7906e7f9d697dcb1a0ae1d1f7c0a212066bbf3e",
+  "new_agentic_implementation_started": false,
+  "operational_reference_count": 33,
+  "operational_reference_manifest_sha256": "bdb0032582e6cbe00d4f6d8d1ccc0b28658bd62a0c70ecc6ff937c320890b65d",
+  "passed_test_count": 851,
+  "physical_reference_count": 39,
+  "quality_run_id": "QUALITY_2188e053951d4ee789ff70c5f833b8e7",
+  "regression_junit_time_seconds": "42.107",
+  "regression_rerun_in_this_gate": false,
+  "status": "PASS",
+  "storage_release_id": "STORE_a453331d11764925875a739924825ab0",
+  "test_inventory_sha256": "14cfe50db489b1a46c022b16582a115b00f99899d992a9631cef70a8614d7b84",
+  "test_module_count": 27,
+  "test_module_counts": {
+    "tests/test_capacity_overlay.py": 30,
+    "tests/test_competency_features.py": 15,
+    "tests/test_data_generation_integration.py": 19,
+    "tests/test_evaluation.py": 33,
+    "tests/test_event_governance.py": 22,
+    "tests/test_event_repository.py": 23,
+    "tests/test_feature_store_audit.py": 29,
+    "tests/test_ingestion_integration.py": 18,
+    "tests/test_journey_features.py": 20,
+    "tests/test_journey_projection.py": 24,
+    "tests/test_learning_recommender.py": 43,
+    "tests/test_offline_store.py": 26,
+    "tests/test_online_store.py": 23,
+    "tests/test_plan_repository.py": 46,
+    "tests/test_planning_features.py": 21,
+    "tests/test_planning_inputs.py": 37,
+    "tests/test_publication.py": 20,
+    "tests/test_quality_integration.py": 42,
+    "tests/test_replan_validation.py": 75,
+    "tests/test_replanner.py": 26,
+    "tests/test_schedule_events.py": 45,
+    "tests/test_scheduler.py": 65,
+    "tests/test_storage_integration.py": 32,
+    "tests/test_target_features.py": 20,
+    "tests/test_timeline_diff.py": 33,
+    "tests/test_unified_store.py": 19,
+    "tests/test_work_evidence.py": 45
+  },
+  "verification_timestamp_utc": "2026-12-06T07:44:51.895298+00:00",
+  "working_tree_clean": true
+}

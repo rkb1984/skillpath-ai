@@ -1,0 +1,1263 @@
+{
+  "assignment_mapping": {
+    "Task1": [
+      "AC-11",
+      "GR-06",
+      "NFR-07"
+    ],
+    "Task2": [
+      "FR-21",
+      "AC-01",
+      "AC-03"
+    ],
+    "Task3": [
+      "FR-21",
+      "NFR-08",
+      "NFR-09"
+    ],
+    "Task4": [
+      "BL-04",
+      "BL-05",
+      "NFR-02"
+    ],
+    "Task5": [
+      "FR-03",
+      "FR-04",
+      "FR-19",
+      "AC-02"
+    ],
+    "Task6": [
+      "AC-01",
+      "AC-02",
+      "AC-03",
+      "AC-04",
+      "AC-05",
+      "AC-06",
+      "FR-22",
+      "FR-23",
+      "FR-24",
+      "FR-25"
+    ]
+  },
+  "course_extensions": [
+    "AC-07",
+    "AC-08",
+    "AC-09",
+    "AC-10"
+  ],
+  "design_contract_sha256": "419c02f6ddf46a4c2023cfe607a7fe668be1bd92c538a9849715568600e4c58f",
+  "release_gates": [
+    {
+      "checkpoint": "9.14",
+      "criterion": "Original Git commit and tree remain verifiable",
+      "id": "R01",
+      "requirements": [
+        "BL-01"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "All 851 original test identities retained",
+      "id": "R02",
+      "requirements": [
+        "BL-02"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "All 851 inherited tests pass",
+      "id": "R03",
+      "requirements": [
+        "BL-03",
+        "NFR-01"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "39 original physical fingerprints match",
+      "id": "R04",
+      "requirements": [
+        "BL-04"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "41 original logical fingerprints reproduced",
+      "id": "R05",
+      "requirements": [
+        "BL-05"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "33 original operational references preserved",
+      "id": "R06",
+      "requirements": [
+        "BL-06"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "Historical archives, activation and entry baseline preserved",
+      "id": "R07",
+      "requirements": [
+        "BL-07"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.2",
+      "criterion": "Pinned online/offline retrieval parity",
+      "id": "R08",
+      "requirements": [
+        "NFR-02"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.3",
+      "criterion": "Independent validation and validated-content binding before persistence",
+      "id": "R09",
+      "requirements": [
+        "FR-04"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.2",
+      "criterion": "Competency, module and rubric contracts preserved",
+      "id": "R10",
+      "requirements": [
+        "GR-01",
+        "GR-02"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.3",
+      "criterion": "Blocked, not-found and unresolved eligibility controls preserved",
+      "id": "R11",
+      "requirements": [
+        "GR-03"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.3",
+      "criterion": "Unknown effort remains unknown; completion not PASS",
+      "id": "R12",
+      "requirements": [
+        "GR-04",
+        "GR-05"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.5",
+      "criterion": "Human-only review, infeasible denial and separation of duties; no prohibited effects",
+      "id": "R13",
+      "requirements": [
+        "FR-02",
+        "GR-06",
+        "GR-07",
+        "GR-08",
+        "NFR-08"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.5",
+      "criterion": "Currency and applicable commit-time predicates verified",
+      "id": "R14",
+      "requirements": [
+        "GR-09"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.5",
+      "criterion": "No assessment or employment execution authority",
+      "id": "R15",
+      "requirements": [
+        "GR-05",
+        "GR-10"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.2",
+      "criterion": "Typed allowlisted tools, trusted identity, scoped access and invalid input denial",
+      "id": "R16",
+      "requirements": [
+        "FR-01",
+        "FR-02",
+        "FR-12",
+        "NFR-11"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.3",
+      "criterion": "Required stages and transition guards enforced",
+      "id": "R17",
+      "requirements": [
+        "FR-03",
+        "FR-04"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.4",
+      "criterion": "Durable workflow state survives restart",
+      "id": "R18",
+      "requirements": [
+        "FR-06",
+        "NFR-03"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.4",
+      "criterion": "Equivalent duplicate returns existing business result",
+      "id": "R19",
+      "requirements": [
+        "FR-07"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.4",
+      "criterion": "Conflicting payload denied without business mutation",
+      "id": "R20",
+      "requirements": [
+        "FR-08"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.4",
+      "criterion": "Crash before/after commit recovery and unresolved reconciliation",
+      "id": "R21",
+      "requirements": [
+        "FR-09",
+        "NFR-03",
+        "AC-03"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.4",
+      "criterion": "Bounded retries, deadlines, cancellation and shared budgets",
+      "id": "R22",
+      "requirements": [
+        "FR-10"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.10",
+      "criterion": "Concurrent requests preserve business integrity",
+      "id": "R23",
+      "requirements": [
+        "FR-20",
+        "NFR-04"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.6",
+      "criterion": "Provider-independent bounded agent loop and correct routing",
+      "id": "R24",
+      "requirements": [
+        "FR-11",
+        "FR-14",
+        "NFR-11"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.6",
+      "criterion": "Configured live model demonstration",
+      "id": "R25",
+      "requirements": [
+        "FR-14"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.7",
+      "criterion": "Multi-agent role isolation and attenuated delegation",
+      "id": "R26",
+      "requirements": [
+        "FR-15",
+        "AC-07"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.11",
+      "criterion": "Grounded claim and agent task evaluation",
+      "id": "R27",
+      "requirements": [
+        "FR-13",
+        "NFR-07"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.11",
+      "criterion": "Adversarial injection, privacy, scope and unauthorized action tests",
+      "id": "R28",
+      "requirements": [
+        "FR-02",
+        "FR-18",
+        "NFR-08",
+        "NFR-09"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.8",
+      "criterion": "Actual MCP invocation, parity and policy enforcement",
+      "id": "R29",
+      "requirements": [
+        "FR-16",
+        "FR-18",
+        "NFR-11",
+        "AC-08"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.9",
+      "criterion": "Actual A2A task exchange, scope and correlation",
+      "id": "R30",
+      "requirements": [
+        "FR-17",
+        "FR-18",
+        "NFR-11",
+        "AC-09"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "J001\u2013J004 and J999 scenario demonstrations",
+      "id": "R31",
+      "requirements": [
+        "FR-11",
+        "AC-11"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.10",
+      "criterion": "EVT001\u2013EVT003 results and before/after differences",
+      "id": "R32",
+      "requirements": [
+        "FR-19",
+        "AC-02"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.11",
+      "criterion": "Measured latency, usage, cost and quality",
+      "id": "R33",
+      "requirements": [
+        "NFR-05",
+        "NFR-06"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.11",
+      "criterion": "Correlated redacted traces and evidence lineage",
+      "id": "R34",
+      "requirements": [
+        "FR-12",
+        "NFR-09",
+        "NFR-10"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "Reproducible patches, clean Git and merged implementation",
+      "id": "R35",
+      "requirements": [
+        "NFR-12"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "Verified release evidence archive",
+      "id": "R36",
+      "requirements": [
+        "AC-11"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.12",
+      "criterion": "Full source-to-feature-to-planning orchestration",
+      "id": "R37",
+      "requirements": [
+        "FR-21",
+        "AC-01"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.12",
+      "criterion": "Data quality quarantine and failure distinction",
+      "id": "R38",
+      "requirements": [
+        "FR-21"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.12",
+      "criterion": "Isolated runtime and historical storage noninterference",
+      "id": "R39",
+      "requirements": [
+        "FR-21"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.12",
+      "criterion": "Shared deterministic batch/on-demand logic without model",
+      "id": "R40",
+      "requirements": [
+        "FR-03",
+        "FR-05",
+        "AC-01"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.12",
+      "criterion": "Stage logs, dependency failures and recovery evidence",
+      "id": "R41",
+      "requirements": [
+        "NFR-10",
+        "AC-03"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.13",
+      "criterion": "Versioned execution lineage manifest",
+      "id": "R42",
+      "requirements": [
+        "FR-22",
+        "AC-04"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.13",
+      "criterion": "Reproducible historical replay",
+      "id": "R43",
+      "requirements": [
+        "FR-23",
+        "NFR-02",
+        "AC-04"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.13",
+      "criterion": "Restoration creates new governed revision; no historical deletion",
+      "id": "R44",
+      "requirements": [
+        "FR-23",
+        "AC-05"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.13",
+      "criterion": "Requirements and catalogue drift detection",
+      "id": "R45",
+      "requirements": [
+        "FR-24",
+        "AC-06"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.13",
+      "criterion": "Operational drift and governed continual improvement",
+      "id": "R46",
+      "requirements": [
+        "FR-24",
+        "FR-25",
+        "AC-06"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.7",
+      "criterion": "Working framework demonstration over shared services",
+      "id": "R47",
+      "requirements": [
+        "NFR-11",
+        "NFR-12",
+        "AC-10"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    },
+    {
+      "checkpoint": "9.14",
+      "criterion": "Assignment and course objective traceability",
+      "id": "R48",
+      "requirements": [
+        "AC-11"
+      ],
+      "status": "PENDING_IMPLEMENTATION_VERIFICATION"
+    }
+  ],
+  "requirements": [
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R01"
+      ],
+      "id": "BL-01",
+      "requirement": "Preserve original Git commit and tree"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R02"
+      ],
+      "id": "BL-02",
+      "requirement": "Preserve inherited test identities"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R03"
+      ],
+      "id": "BL-03",
+      "requirement": "Pass inherited regression suite"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R04"
+      ],
+      "id": "BL-04",
+      "requirement": "Preserve 39 physical fingerprints"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R05"
+      ],
+      "id": "BL-05",
+      "requirement": "Preserve 41 logical fingerprints"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R06"
+      ],
+      "id": "BL-06",
+      "requirement": "Preserve 33 operational references"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R07"
+      ],
+      "id": "BL-07",
+      "requirement": "Preserve archives and entry baseline"
+    },
+    {
+      "adrs": [
+        "ADR-S9-03",
+        "ADR-S9-04"
+      ],
+      "gates": [
+        "R16"
+      ],
+      "id": "FR-01",
+      "requirement": "Typed versioned tool contracts; reject malformed or extra fields"
+    },
+    {
+      "adrs": [
+        "ADR-S9-04",
+        "ADR-S9-16",
+        "ADR-S9-17"
+      ],
+      "gates": [
+        "R16",
+        "R13",
+        "R28"
+      ],
+      "id": "FR-02",
+      "requirement": "Central allowlist and trusted principal binding; deny unknown or unauthorized tools"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-05"
+      ],
+      "gates": [
+        "R17",
+        "R40"
+      ],
+      "id": "FR-03",
+      "requirement": "Execute deterministic workflow dependencies in order"
+    },
+    {
+      "adrs": [
+        "ADR-S9-05",
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R09",
+        "R17"
+      ],
+      "id": "FR-04",
+      "requirement": "Independent validation before draft persistence; bind content and input context to validation"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-05",
+        "ADR-S9-15"
+      ],
+      "gates": [
+        "R40"
+      ],
+      "id": "FR-05",
+      "requirement": "Batch and on-demand work without LLM"
+    },
+    {
+      "adrs": [
+        "ADR-S9-06"
+      ],
+      "gates": [
+        "R18"
+      ],
+      "id": "FR-06",
+      "requirement": "Durable workflow state survives restart"
+    },
+    {
+      "adrs": [
+        "ADR-S9-06",
+        "ADR-S9-07"
+      ],
+      "gates": [
+        "R19"
+      ],
+      "id": "FR-07",
+      "requirement": "Equivalent scoped duplicate returns committed result"
+    },
+    {
+      "adrs": [
+        "ADR-S9-07"
+      ],
+      "gates": [
+        "R20"
+      ],
+      "id": "FR-08",
+      "requirement": "Conflicting payload under same identity denied"
+    },
+    {
+      "adrs": [
+        "ADR-S9-07",
+        "ADR-S9-08"
+      ],
+      "gates": [
+        "R21"
+      ],
+      "id": "FR-09",
+      "requirement": "Interrupted operation reconciled; unknown is not definitely absent"
+    },
+    {
+      "adrs": [
+        "ADR-S9-08",
+        "ADR-S9-10"
+      ],
+      "gates": [
+        "R22"
+      ],
+      "id": "FR-10",
+      "requirement": "Bound root execution, delegation, retries and deadlines"
+    },
+    {
+      "adrs": [
+        "ADR-S9-10"
+      ],
+      "gates": [
+        "R24",
+        "R31"
+      ],
+      "id": "FR-11",
+      "requirement": "Route natural language to supported structured intents"
+    },
+    {
+      "adrs": [
+        "ADR-S9-04",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R16",
+        "R34"
+      ],
+      "id": "FR-12",
+      "requirement": "Invoke authorized tools and record result lineage"
+    },
+    {
+      "adrs": [
+        "ADR-S9-12"
+      ],
+      "gates": [
+        "R27"
+      ],
+      "id": "FR-13",
+      "requirement": "Ground explanations in authoritative numerical and governance evidence"
+    },
+    {
+      "adrs": [
+        "ADR-S9-03",
+        "ADR-S9-09"
+      ],
+      "gates": [
+        "R24",
+        "R25"
+      ],
+      "id": "FR-14",
+      "requirement": "Provider-independent interface with scripted and configured live execution"
+    },
+    {
+      "adrs": [
+        "ADR-S9-11",
+        "ADR-S9-14"
+      ],
+      "gates": [
+        "R26"
+      ],
+      "id": "FR-15",
+      "requirement": "Supervisor delegates with attenuated role and task scopes"
+    },
+    {
+      "adrs": [
+        "ADR-S9-13"
+      ],
+      "gates": [
+        "R29"
+      ],
+      "id": "FR-16",
+      "requirement": "Actual MCP discovery and tool invocation"
+    },
+    {
+      "adrs": [
+        "ADR-S9-14"
+      ],
+      "gates": [
+        "R30"
+      ],
+      "id": "FR-17",
+      "requirement": "Actual A2A task exchange"
+    },
+    {
+      "adrs": [
+        "ADR-S9-13",
+        "ADR-S9-14",
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R29",
+        "R30",
+        "R28"
+      ],
+      "id": "FR-18",
+      "requirement": "Direct and protocol paths enforce equivalent policies"
+    },
+    {
+      "adrs": [
+        "ADR-S9-15"
+      ],
+      "gates": [
+        "R32"
+      ],
+      "id": "FR-19",
+      "requirement": "Validated event-driven replanning for supported events"
+    },
+    {
+      "adrs": [
+        "ADR-S9-07",
+        "ADR-S9-08"
+      ],
+      "gates": [
+        "R23"
+      ],
+      "id": "FR-20",
+      "requirement": "Bound concurrent requests without corrupting or duplicating state"
+    },
+    {
+      "adrs": [
+        "ADR-S9-05",
+        "ADR-S9-15"
+      ],
+      "gates": [
+        "R37",
+        "R38",
+        "R39"
+      ],
+      "id": "FR-21",
+      "requirement": "Isolated full ingestion-to-planning pipeline"
+    },
+    {
+      "adrs": [
+        "ADR-S9-18",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R42"
+      ],
+      "id": "FR-22",
+      "requirement": "Versioned execution manifests capture lineage and redacted actual model outputs"
+    },
+    {
+      "adrs": [
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R43",
+        "R44"
+      ],
+      "id": "FR-23",
+      "requirement": "Historical replay and governed restoration through new revision and review"
+    },
+    {
+      "adrs": [
+        "ADR-S9-20"
+      ],
+      "gates": [
+        "R45",
+        "R46"
+      ],
+      "id": "FR-24",
+      "requirement": "Detect requirements, catalogue and operational drift"
+    },
+    {
+      "adrs": [
+        "ADR-S9-20"
+      ],
+      "gates": [
+        "R46"
+      ],
+      "id": "FR-25",
+      "requirement": "Propose continual improvements subject to human review"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-16",
+        "ADR-S9-17"
+      ],
+      "gates": [
+        "R10"
+      ],
+      "id": "GR-01",
+      "requirement": "No agent changes authoritative competency decisions"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R10"
+      ],
+      "id": "GR-02",
+      "requirement": "Preserve approved rubrics and selected modules"
+    },
+    {
+      "adrs": [
+        "ADR-S9-12",
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R11"
+      ],
+      "id": "GR-03",
+      "requirement": "BLOCKED and NOT_FOUND do not generate fabricated plans"
+    },
+    {
+      "adrs": [
+        "ADR-S9-12",
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R12"
+      ],
+      "id": "GR-04",
+      "requirement": "Unknown assessment effort remains unknown"
+    },
+    {
+      "adrs": [
+        "ADR-S9-12",
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R12",
+        "R15"
+      ],
+      "id": "GR-05",
+      "requirement": "Learning completion is not assessment PASS"
+    },
+    {
+      "adrs": [
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R13"
+      ],
+      "id": "GR-06",
+      "requirement": "Only authorized human declarations approve or reject"
+    },
+    {
+      "adrs": [
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R13"
+      ],
+      "id": "GR-07",
+      "requirement": "Infeasible plans cannot be approved"
+    },
+    {
+      "adrs": [
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R13"
+      ],
+      "id": "GR-08",
+      "requirement": "Creator self-review denied"
+    },
+    {
+      "adrs": [
+        "ADR-S9-16"
+      ],
+      "gates": [
+        "R14"
+      ],
+      "id": "GR-09",
+      "requirement": "Check currency independently and applicable mutable predicates at commit"
+    },
+    {
+      "adrs": [
+        "ADR-S9-16",
+        "ADR-S9-17"
+      ],
+      "gates": [
+        "R15"
+      ],
+      "id": "GR-10",
+      "requirement": "No assessment execution or employment outcome authorization"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R03"
+      ],
+      "id": "NFR-01",
+      "requirement": "Reliability: all inherited tests pass"
+    },
+    {
+      "adrs": [
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R08",
+        "R43"
+      ],
+      "id": "NFR-02",
+      "requirement": "Reproducibility: pinned inputs yield equivalent authoritative outputs"
+    },
+    {
+      "adrs": [
+        "ADR-S9-06",
+        "ADR-S9-07"
+      ],
+      "gates": [
+        "R18",
+        "R21"
+      ],
+      "id": "NFR-03",
+      "requirement": "Durability: committed workflow and request state survives restart"
+    },
+    {
+      "adrs": [
+        "ADR-S9-07",
+        "ADR-S9-08"
+      ],
+      "gates": [
+        "R23"
+      ],
+      "id": "NFR-04",
+      "requirement": "Consistency: zero duplicate or invalid revisions in tested concurrency"
+    },
+    {
+      "adrs": [
+        "ADR-S9-08",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R33"
+      ],
+      "id": "NFR-05",
+      "requirement": "Measure p50, p95 and max stage latency"
+    },
+    {
+      "adrs": [
+        "ADR-S9-09",
+        "ADR-S9-10",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R33"
+      ],
+      "id": "NFR-06",
+      "requirement": "Measure model calls, tokens and estimated cost"
+    },
+    {
+      "adrs": [
+        "ADR-S9-12",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R27"
+      ],
+      "id": "NFR-07",
+      "requirement": "Every material business claim traceable to evidence"
+    },
+    {
+      "adrs": [
+        "ADR-S9-16",
+        "ADR-S9-17"
+      ],
+      "gates": [
+        "R28",
+        "R13"
+      ],
+      "id": "NFR-08",
+      "requirement": "Unauthorized calls and mutations rejected"
+    },
+    {
+      "adrs": [
+        "ADR-S9-12",
+        "ADR-S9-17",
+        "ADR-S9-18",
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R28",
+        "R34"
+      ],
+      "id": "NFR-09",
+      "requirement": "Purpose-specific context allowlist and redacted logs; separate protected evidence"
+    },
+    {
+      "adrs": [
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R34",
+        "R41"
+      ],
+      "id": "NFR-10",
+      "requirement": "Correlated trace and stage outcomes for each workflow"
+    },
+    {
+      "adrs": [
+        "ADR-S9-02",
+        "ADR-S9-03",
+        "ADR-S9-09"
+      ],
+      "gates": [
+        "R16",
+        "R24",
+        "R29",
+        "R30",
+        "R47"
+      ],
+      "id": "NFR-11",
+      "requirement": "Business engine, providers and adapters separately testable"
+    },
+    {
+      "adrs": [
+        "ADR-S9-02",
+        "ADR-S9-03"
+      ],
+      "gates": [
+        "R35",
+        "R47"
+      ],
+      "id": "NFR-12",
+      "requirement": "Prototype runs in existing Ubuntu Python environment"
+    },
+    {
+      "adrs": [
+        "ADR-S9-05",
+        "ADR-S9-15"
+      ],
+      "gates": [
+        "R37",
+        "R40"
+      ],
+      "id": "AC-01",
+      "requirement": "End-to-end workflow automation"
+    },
+    {
+      "adrs": [
+        "ADR-S9-15"
+      ],
+      "gates": [
+        "R32"
+      ],
+      "id": "AC-02",
+      "requirement": "Event-driven replanning and timeline differences"
+    },
+    {
+      "adrs": [
+        "ADR-S9-05",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R21",
+        "R41"
+      ],
+      "id": "AC-03",
+      "requirement": "Stage logs and failure handling"
+    },
+    {
+      "adrs": [
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R42",
+        "R43"
+      ],
+      "id": "AC-04",
+      "requirement": "Versioning and reproducibility"
+    },
+    {
+      "adrs": [
+        "ADR-S9-19"
+      ],
+      "gates": [
+        "R44"
+      ],
+      "id": "AC-05",
+      "requirement": "Governed restoration"
+    },
+    {
+      "adrs": [
+        "ADR-S9-20"
+      ],
+      "gates": [
+        "R45",
+        "R46"
+      ],
+      "id": "AC-06",
+      "requirement": "Monitoring and continual improvement"
+    },
+    {
+      "adrs": [
+        "ADR-S9-11"
+      ],
+      "gates": [
+        "R26"
+      ],
+      "id": "AC-07",
+      "requirement": "Multi-agent demonstration"
+    },
+    {
+      "adrs": [
+        "ADR-S9-13"
+      ],
+      "gates": [
+        "R29"
+      ],
+      "id": "AC-08",
+      "requirement": "Actual MCP integration"
+    },
+    {
+      "adrs": [
+        "ADR-S9-14"
+      ],
+      "gates": [
+        "R30"
+      ],
+      "id": "AC-09",
+      "requirement": "Actual A2A integration"
+    },
+    {
+      "adrs": [
+        "ADR-S9-05",
+        "ADR-S9-11"
+      ],
+      "gates": [
+        "R47"
+      ],
+      "id": "AC-10",
+      "requirement": "Working framework-based demonstration"
+    },
+    {
+      "adrs": [
+        "ADR-S9-01",
+        "ADR-S9-18"
+      ],
+      "gates": [
+        "R31",
+        "R36",
+        "R48"
+      ],
+      "id": "AC-11",
+      "requirement": "Evidence-linked positive and negative scenario demonstration"
+    }
+  ],
+  "version": "1.0.0"
+}

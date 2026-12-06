@@ -1,0 +1,9 @@
+{
+  "assessment_execution_authorized": false,
+  "baseline_sha256": "747c1e798b7bec306f944be6adc84d50783e13ad1a1c03279cc05e47f93b0b78",
+  "checkpoint": "9.1.4-E",
+  "design_contract_sha256": "419c02f6ddf46a4c2023cfe607a7fe668be1bd92c538a9849715568600e4c58f",
+  "implementation_verified": false,
+  "inherited_regression_tests": 851,
+  "status": "DESIGN_ACCEPTED"
+}
