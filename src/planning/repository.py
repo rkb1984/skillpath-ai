@@ -242,16 +242,53 @@ class PlanRepository:
             self._remember(db,request_id,payload,result)
             return result
 
-    def transition(self, revision_id, *, action, request_id, actor, role, reason, acknowledge_unknown=False):
+    def transition(self, revision_id, *, action, request_id, actor, role, reason, acknowledge_unknown=False, _review_guard=None, _command_sha256=None):
         """Human-declared review workflow; roles are trusted labels, not authentication."""
         require(action in ('SUBMIT','APPROVE','REJECT'),'Unsupported review action')
         self._actor(actor,role,reason,('PLANNER','MANAGER','L_AND_D') if action=='SUBMIT' else ('MANAGER','L_AND_D'))
         require(type(acknowledge_unknown) is bool and (action=='APPROVE' or not acknowledge_unknown),'Invalid acknowledgement')
         payload=dict(operation=action,revision_id=revision_id,actor=actor,role=role,reason=reason,acknowledge_unknown=acknowledge_unknown)
+        require(
+            (_review_guard is None) == (_command_sha256 is None),
+            'Incomplete governed review binding'
+        )
+        if _review_guard is not None:
+            require(callable(_review_guard), 'Invalid review guard')
+            payload['command_sha256'] = _command_sha256
         with self._transaction() as db:
+            if _review_guard is not None:
+                bound=db.execute(
+                    'SELECT r.*,s.status FROM plan_revisions r '
+                    'JOIN plan_state s USING(revision_id) '
+                    'WHERE revision_id=?', (revision_id,)
+                ).fetchone()
+                require(bound is not None, 'Unknown revision')
+                self._content(bound)
+                _review_guard(dict(bound), True)
+                history=db.execute(
+                    'SELECT * FROM review_history WHERE revision_id=? ORDER BY history_id',
+                    (revision_id,)
+                ).fetchall()
+                previous=None
+                for h in history:
+                    require(h['from_status']==previous and (previous,h['to_status']) in (
+                        (None,'DRAFT'),('DRAFT','PENDING_REVIEW'),('PENDING_REVIEW','APPROVED'),
+                        ('PENDING_REVIEW','REJECTED'),('APPROVED','SUPERSEDED')), 'Review history mismatch')
+                    previous=h['to_status']
+                require(previous==bound['status'], 'Review state mismatch')
             old=self._request(db,request_id,payload)
             if old is not None:
+                if _review_guard is not None:
+                    target={'SUBMIT':'PENDING_REVIEW','APPROVE':'APPROVED','REJECT':'REJECTED'}[action]
+                    origin='DRAFT' if action=='SUBMIT' else 'PENDING_REVIEW'
+                    require(old==dict(revision_id=revision_id,status=target), 'Review receipt mismatch')
+                    matched=[h for h in history if h['request_id']==request_id]
+                    require(len(matched)==1 and all(matched[0][k]==v for k,v in dict(
+                        from_status=origin,to_status=target,actor=actor,role=role,reason=reason,
+                        acknowledges_unknown=int(acknowledge_unknown)).items()), 'Review receipt history mismatch')
                 return old
+            if _review_guard is not None:
+                _review_guard(dict(bound), False)
             row=db.execute('SELECT r.*,s.status FROM plan_revisions r JOIN plan_state s USING(revision_id) WHERE revision_id=?',(revision_id,)).fetchone()
             require(row is not None,'Unknown revision')
             value=self._content(row)
@@ -261,6 +298,29 @@ class PlanRepository:
             if action!='SUBMIT':
                 require(actor!=row['creator'],'Creator cannot review own plan')
             if action=='APPROVE':
+                # Check currency against the same transactional
+                # snapshot used for approval and supersession.
+                from src.governance.plan_currency import project_in_transaction
+
+                projection = project_in_transaction(
+                    self, db, row['journey_id']
+                ).as_dict()
+
+                latest = projection['latest_revision']
+
+                require(
+                    latest['revision_id'] == revision_id
+                    and latest['revision_content_sha256'] == row['content_sha256']
+                    and latest['review_status'] == 'PENDING_REVIEW',
+                    'Approval candidate binding mismatch'
+                )
+
+                require(
+                    set(latest['event_ids']) ==
+                    set(projection['consumed_event_ids']),
+                    'Approval candidate is event outdated'
+                )
+
                 s=(
                     value['replanning']['replan']
                     if 'replanning' in value
