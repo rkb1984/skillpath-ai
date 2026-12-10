@@ -1,0 +1,2252 @@
+[
+  {
+    "journey_id": "SJ00001",
+    "employee_id": "SYN00001",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-02-01"
+  },
+  {
+    "journey_id": "SJ00002",
+    "employee_id": "SYN00002",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-02-05"
+  },
+  {
+    "journey_id": "SJ00003",
+    "employee_id": "SYN00003",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-03-17"
+  },
+  {
+    "journey_id": "SJ00004",
+    "employee_id": "SYN00004",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-04",
+    "target_date": "2027-03-03"
+  },
+  {
+    "journey_id": "SJ00005",
+    "employee_id": "SYN00005",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-02-02"
+  },
+  {
+    "journey_id": "SJ00006",
+    "employee_id": "SYN00006",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-02-19"
+  },
+  {
+    "journey_id": "SJ00007",
+    "employee_id": "SYN00007",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-03-23"
+  },
+  {
+    "journey_id": "SJ00008",
+    "employee_id": "SYN00008",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-14",
+    "target_date": "2027-02-26"
+  },
+  {
+    "journey_id": "SJ00009",
+    "employee_id": "SYN00009",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-04-07"
+  },
+  {
+    "journey_id": "SJ00010",
+    "employee_id": "SYN00010",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-04-10"
+  },
+  {
+    "journey_id": "SJ00011",
+    "employee_id": "SYN00011",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-03-23"
+  },
+  {
+    "journey_id": "SJ00012",
+    "employee_id": "SYN00012",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-03-26"
+  },
+  {
+    "journey_id": "SJ00013",
+    "employee_id": "SYN00013",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-01-08"
+  },
+  {
+    "journey_id": "SJ00014",
+    "employee_id": "SYN00014",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-10",
+    "target_date": "2027-02-01"
+  },
+  {
+    "journey_id": "SJ00015",
+    "employee_id": "SYN00015",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-01-28"
+  },
+  {
+    "journey_id": "SJ00016",
+    "employee_id": "SYN00016",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-03-15"
+  },
+  {
+    "journey_id": "SJ00017",
+    "employee_id": "SYN00017",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-04-08"
+  },
+  {
+    "journey_id": "SJ00018",
+    "employee_id": "SYN00018",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-02"
+  },
+  {
+    "journey_id": "SJ00019",
+    "employee_id": "SYN00019",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-17",
+    "target_date": "2027-04-03"
+  },
+  {
+    "journey_id": "SJ00020",
+    "employee_id": "SYN00020",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-01",
+    "target_date": "2027-01-30"
+  },
+  {
+    "journey_id": "SJ00021",
+    "employee_id": "SYN00021",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-04-11"
+  },
+  {
+    "journey_id": "SJ00022",
+    "employee_id": "SYN00022",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-02-22"
+  },
+  {
+    "journey_id": "SJ00023",
+    "employee_id": "SYN00023",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-02-28"
+  },
+  {
+    "journey_id": "SJ00024",
+    "employee_id": "SYN00024",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-01",
+    "target_date": "2027-03-27"
+  },
+  {
+    "journey_id": "SJ00025",
+    "employee_id": "SYN00025",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-29",
+    "target_date": "2027-01-18"
+  },
+  {
+    "journey_id": "SJ00026",
+    "employee_id": "SYN00026",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-02-12"
+  },
+  {
+    "journey_id": "SJ00027",
+    "employee_id": "SYN00027",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-02-17"
+  },
+  {
+    "journey_id": "SJ00028",
+    "employee_id": "SYN00028",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-03-12"
+  },
+  {
+    "journey_id": "SJ00029",
+    "employee_id": "SYN00029",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-01-10"
+  },
+  {
+    "journey_id": "SJ00030",
+    "employee_id": "SYN00030",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-02-11"
+  },
+  {
+    "journey_id": "SJ00031",
+    "employee_id": "SYN00031",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-03-11"
+  },
+  {
+    "journey_id": "SJ00032",
+    "employee_id": "SYN00032",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-01-18"
+  },
+  {
+    "journey_id": "SJ00033",
+    "employee_id": "SYN00033",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-02-08"
+  },
+  {
+    "journey_id": "SJ00034",
+    "employee_id": "SYN00034",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2026-12-28"
+  },
+  {
+    "journey_id": "SJ00035",
+    "employee_id": "SYN00035",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-03-19"
+  },
+  {
+    "journey_id": "SJ00036",
+    "employee_id": "SYN00036",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-03-28"
+  },
+  {
+    "journey_id": "SJ00037",
+    "employee_id": "SYN00037",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-06"
+  },
+  {
+    "journey_id": "SJ00038",
+    "employee_id": "SYN00038",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-04",
+    "target_date": "2027-02-18"
+  },
+  {
+    "journey_id": "SJ00039",
+    "employee_id": "SYN00039",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-10",
+    "target_date": "2027-02-10"
+  },
+  {
+    "journey_id": "SJ00040",
+    "employee_id": "SYN00040",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-19",
+    "target_date": "2027-02-19"
+  },
+  {
+    "journey_id": "SJ00041",
+    "employee_id": "SYN00041",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-17",
+    "target_date": "2027-01-24"
+  },
+  {
+    "journey_id": "SJ00042",
+    "employee_id": "SYN00042",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-02"
+  },
+  {
+    "journey_id": "SJ00043",
+    "employee_id": "SYN00043",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-01-17"
+  },
+  {
+    "journey_id": "SJ00044",
+    "employee_id": "SYN00044",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-02-13"
+  },
+  {
+    "journey_id": "SJ00045",
+    "employee_id": "SYN00045",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-26",
+    "target_date": "2027-01-05"
+  },
+  {
+    "journey_id": "SJ00046",
+    "employee_id": "SYN00046",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-11",
+    "target_date": "2027-02-08"
+  },
+  {
+    "journey_id": "SJ00047",
+    "employee_id": "SYN00047",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "2.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-04-02"
+  },
+  {
+    "journey_id": "SJ00048",
+    "employee_id": "SYN00048",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-02-05"
+  },
+  {
+    "journey_id": "SJ00049",
+    "employee_id": "SYN00049",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-18",
+    "target_date": "2027-04-01"
+  },
+  {
+    "journey_id": "SJ00050",
+    "employee_id": "SYN00050",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-01",
+    "target_date": "2027-02-21"
+  },
+  {
+    "journey_id": "SJ00051",
+    "employee_id": "SYN00051",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-02-21"
+  },
+  {
+    "journey_id": "SJ00052",
+    "employee_id": "SYN00052",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-02-04"
+  },
+  {
+    "journey_id": "SJ00053",
+    "employee_id": "SYN00053",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2026-12-28"
+  },
+  {
+    "journey_id": "SJ00054",
+    "employee_id": "SYN00054",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-02-06"
+  },
+  {
+    "journey_id": "SJ00055",
+    "employee_id": "SYN00055",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-03-21"
+  },
+  {
+    "journey_id": "SJ00056",
+    "employee_id": "SYN00056",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-03-10"
+  },
+  {
+    "journey_id": "SJ00057",
+    "employee_id": "SYN00057",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-03-03"
+  },
+  {
+    "journey_id": "SJ00058",
+    "employee_id": "SYN00058",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-04-09"
+  },
+  {
+    "journey_id": "SJ00059",
+    "employee_id": "SYN00059",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-14",
+    "target_date": "2027-03-01"
+  },
+  {
+    "journey_id": "SJ00060",
+    "employee_id": "SYN00060",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-02-24"
+  },
+  {
+    "journey_id": "SJ00061",
+    "employee_id": "SYN00061",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-29",
+    "target_date": "2027-01-17"
+  },
+  {
+    "journey_id": "SJ00062",
+    "employee_id": "SYN00062",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-04-12"
+  },
+  {
+    "journey_id": "SJ00063",
+    "employee_id": "SYN00063",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-01-26"
+  },
+  {
+    "journey_id": "SJ00064",
+    "employee_id": "SYN00064",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-14",
+    "target_date": "2027-03-09"
+  },
+  {
+    "journey_id": "SJ00065",
+    "employee_id": "SYN00065",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-01",
+    "target_date": "2027-02-25"
+  },
+  {
+    "journey_id": "SJ00066",
+    "employee_id": "SYN00066",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-03-26"
+  },
+  {
+    "journey_id": "SJ00067",
+    "employee_id": "SYN00067",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-18",
+    "target_date": "2027-03-25"
+  },
+  {
+    "journey_id": "SJ00068",
+    "employee_id": "SYN00068",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-01-01"
+  },
+  {
+    "journey_id": "SJ00069",
+    "employee_id": "SYN00069",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-06",
+    "target_date": "2027-02-03"
+  },
+  {
+    "journey_id": "SJ00070",
+    "employee_id": "SYN00070",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-26",
+    "target_date": "2027-01-30"
+  },
+  {
+    "journey_id": "SJ00071",
+    "employee_id": "SYN00071",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-07"
+  },
+  {
+    "journey_id": "SJ00072",
+    "employee_id": "SYN00072",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-19",
+    "target_date": "2027-03-11"
+  },
+  {
+    "journey_id": "SJ00073",
+    "employee_id": "SYN00073",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-04-09"
+  },
+  {
+    "journey_id": "SJ00074",
+    "employee_id": "SYN00074",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-17",
+    "target_date": "2027-03-01"
+  },
+  {
+    "journey_id": "SJ00075",
+    "employee_id": "SYN00075",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-02-18"
+  },
+  {
+    "journey_id": "SJ00076",
+    "employee_id": "SYN00076",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-17",
+    "target_date": "2027-04-09"
+  },
+  {
+    "journey_id": "SJ00077",
+    "employee_id": "SYN00077",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-01-26"
+  },
+  {
+    "journey_id": "SJ00078",
+    "employee_id": "SYN00078",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-03-17"
+  },
+  {
+    "journey_id": "SJ00079",
+    "employee_id": "SYN00079",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-03-26"
+  },
+  {
+    "journey_id": "SJ00080",
+    "employee_id": "SYN00080",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-04-03"
+  },
+  {
+    "journey_id": "SJ00081",
+    "employee_id": "SYN00081",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-03-15"
+  },
+  {
+    "journey_id": "SJ00082",
+    "employee_id": "SYN00082",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-01-18"
+  },
+  {
+    "journey_id": "SJ00083",
+    "employee_id": "SYN00083",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-01-17"
+  },
+  {
+    "journey_id": "SJ00084",
+    "employee_id": "SYN00084",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-04-04"
+  },
+  {
+    "journey_id": "SJ00085",
+    "employee_id": "SYN00085",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-01-29"
+  },
+  {
+    "journey_id": "SJ00086",
+    "employee_id": "SYN00086",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-02-07"
+  },
+  {
+    "journey_id": "SJ00087",
+    "employee_id": "SYN00087",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-18"
+  },
+  {
+    "journey_id": "SJ00088",
+    "employee_id": "SYN00088",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-02-06"
+  },
+  {
+    "journey_id": "SJ00089",
+    "employee_id": "SYN00089",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": null,
+    "start_date": "2026-12-03",
+    "target_date": "2027-01-12"
+  },
+  {
+    "journey_id": "SJ00090",
+    "employee_id": "SYN00090",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-03-23"
+  },
+  {
+    "journey_id": "SJ00091",
+    "employee_id": "SYN00091",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-01-18"
+  },
+  {
+    "journey_id": "SJ00092",
+    "employee_id": "SYN00092",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-29",
+    "target_date": "2027-01-19"
+  },
+  {
+    "journey_id": "SJ00093",
+    "employee_id": "SYN00093",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-01-09"
+  },
+  {
+    "journey_id": "SJ00094",
+    "employee_id": "SYN00094",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "2.0",
+    "start_date": "2026-11-26",
+    "target_date": "2027-01-05"
+  },
+  {
+    "journey_id": "SJ00095",
+    "employee_id": "SYN00095",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-25"
+  },
+  {
+    "journey_id": "SJ00096",
+    "employee_id": "SYN00096",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-03-03"
+  },
+  {
+    "journey_id": "SJ00097",
+    "employee_id": "SYN00097",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-01-12"
+  },
+  {
+    "journey_id": "SJ00098",
+    "employee_id": "SYN00098",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-14",
+    "target_date": "2027-03-15"
+  },
+  {
+    "journey_id": "SJ00099",
+    "employee_id": "SYN00099",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-27",
+    "target_date": "2027-02-08"
+  },
+  {
+    "journey_id": "SJ00100",
+    "employee_id": "SYN00100",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-21"
+  },
+  {
+    "journey_id": "SJ00101",
+    "employee_id": "SYN00101",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-11",
+    "target_date": "2027-04-05"
+  },
+  {
+    "journey_id": "SJ00102",
+    "employee_id": "SYN00102",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-01",
+    "target_date": "2027-03-21"
+  },
+  {
+    "journey_id": "SJ00103",
+    "employee_id": "SYN00103",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-01-14"
+  },
+  {
+    "journey_id": "SJ00104",
+    "employee_id": "SYN00104",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-02-20"
+  },
+  {
+    "journey_id": "SJ00105",
+    "employee_id": "SYN00105",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-03-01"
+  },
+  {
+    "journey_id": "SJ00106",
+    "employee_id": "SYN00106",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-17",
+    "target_date": "2027-03-16"
+  },
+  {
+    "journey_id": "SJ00107",
+    "employee_id": "SYN00107",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-27",
+    "target_date": "2027-01-02"
+  },
+  {
+    "journey_id": "SJ00108",
+    "employee_id": "SYN00108",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-04-10"
+  },
+  {
+    "journey_id": "SJ00109",
+    "employee_id": "SYN00109",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-03-05"
+  },
+  {
+    "journey_id": "SJ00110",
+    "employee_id": "SYN00110",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-04-04"
+  },
+  {
+    "journey_id": "SJ00111",
+    "employee_id": "SYN00111",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-03-08"
+  },
+  {
+    "journey_id": "SJ00112",
+    "employee_id": "SYN00112",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-03-09"
+  },
+  {
+    "journey_id": "SJ00113",
+    "employee_id": "SYN00113",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-29",
+    "target_date": "2027-03-23"
+  },
+  {
+    "journey_id": "SJ00114",
+    "employee_id": "SYN00114",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-03-19"
+  },
+  {
+    "journey_id": "SJ00115",
+    "employee_id": "SYN00115",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-04-20"
+  },
+  {
+    "journey_id": "SJ00116",
+    "employee_id": "SYN00116",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-29",
+    "target_date": "2027-01-05"
+  },
+  {
+    "journey_id": "SJ00117",
+    "employee_id": "SYN00117",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-03-06"
+  },
+  {
+    "journey_id": "SJ00118",
+    "employee_id": "SYN00118",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-01-31"
+  },
+  {
+    "journey_id": "SJ00119",
+    "employee_id": "SYN00119",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-02-10"
+  },
+  {
+    "journey_id": "SJ00120",
+    "employee_id": "SYN00120",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-02-19"
+  },
+  {
+    "journey_id": "SJ00121",
+    "employee_id": "SYN00121",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-01-31"
+  },
+  {
+    "journey_id": "SJ00122",
+    "employee_id": "SYN00122",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-03-31"
+  },
+  {
+    "journey_id": "SJ00123",
+    "employee_id": "SYN00123",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-04-01"
+  },
+  {
+    "journey_id": "SJ00124",
+    "employee_id": "SYN00124",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-01-29"
+  },
+  {
+    "journey_id": "SJ00125",
+    "employee_id": "SYN00125",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-03-21"
+  },
+  {
+    "journey_id": "SJ00126",
+    "employee_id": "SYN00126",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-10",
+    "target_date": "2027-02-05"
+  },
+  {
+    "journey_id": "SJ00127",
+    "employee_id": "SYN00127",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-03-31"
+  },
+  {
+    "journey_id": "SJ00128",
+    "employee_id": "SYN00128",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-01-13"
+  },
+  {
+    "journey_id": "SJ00129",
+    "employee_id": "SYN00129",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-02-05"
+  },
+  {
+    "journey_id": "SJ00130",
+    "employee_id": "SYN00130",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-19",
+    "target_date": "2027-02-20"
+  },
+  {
+    "journey_id": "SJ00131",
+    "employee_id": "SYN00131",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-01-08"
+  },
+  {
+    "journey_id": "SJ00132",
+    "employee_id": "SYN00132",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-02-28"
+  },
+  {
+    "journey_id": "SJ00133",
+    "employee_id": "SYN00133",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-02-02"
+  },
+  {
+    "journey_id": "SJ00134",
+    "employee_id": "SYN00134",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-02-11"
+  },
+  {
+    "journey_id": "SJ00135",
+    "employee_id": "SYN00135",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-01-30"
+  },
+  {
+    "journey_id": "SJ00136",
+    "employee_id": "SYN00136",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-27",
+    "target_date": "2027-02-20"
+  },
+  {
+    "journey_id": "SJ00137",
+    "employee_id": "SYN00137",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-15",
+    "target_date": "2027-04-10"
+  },
+  {
+    "journey_id": "SJ00138",
+    "employee_id": "SYN00138",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-01-14"
+  },
+  {
+    "journey_id": "SJ00139",
+    "employee_id": "SYN00139",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-02-18"
+  },
+  {
+    "journey_id": "SJ00140",
+    "employee_id": "SYN00140",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-02-22"
+  },
+  {
+    "journey_id": "SJ00141",
+    "employee_id": "SYN00141",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "2.0",
+    "start_date": "2026-12-04",
+    "target_date": "2027-03-20"
+  },
+  {
+    "journey_id": "SJ00142",
+    "employee_id": "SYN00142",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-03-29"
+  },
+  {
+    "journey_id": "SJ00143",
+    "employee_id": "SYN00143",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-02-21"
+  },
+  {
+    "journey_id": "SJ00144",
+    "employee_id": "SYN00144",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-03-24"
+  },
+  {
+    "journey_id": "SJ00145",
+    "employee_id": "SYN00145",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-03-25"
+  },
+  {
+    "journey_id": "SJ00146",
+    "employee_id": "SYN00146",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-16",
+    "target_date": "2027-04-09"
+  },
+  {
+    "journey_id": "SJ00147",
+    "employee_id": "SYN00147",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-02-02"
+  },
+  {
+    "journey_id": "SJ00148",
+    "employee_id": "SYN00148",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-26",
+    "target_date": "2027-02-12"
+  },
+  {
+    "journey_id": "SJ00149",
+    "employee_id": "SYN00149",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-26",
+    "target_date": "2027-01-01"
+  },
+  {
+    "journey_id": "SJ00150",
+    "employee_id": "SYN00150",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-04-04"
+  },
+  {
+    "journey_id": "SJ00151",
+    "employee_id": "SYN00151",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-29",
+    "target_date": "2027-03-19"
+  },
+  {
+    "journey_id": "SJ00152",
+    "employee_id": "SYN00152",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-09",
+    "target_date": "2027-03-09"
+  },
+  {
+    "journey_id": "SJ00153",
+    "employee_id": "SYN00153",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-11",
+    "target_date": "2027-02-21"
+  },
+  {
+    "journey_id": "SJ00154",
+    "employee_id": "SYN00154",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-01-30"
+  },
+  {
+    "journey_id": "SJ00155",
+    "employee_id": "SYN00155",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-02-27"
+  },
+  {
+    "journey_id": "SJ00156",
+    "employee_id": "SYN00156",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-26",
+    "target_date": "2027-03-01"
+  },
+  {
+    "journey_id": "SJ00157",
+    "employee_id": "SYN00157",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-11",
+    "target_date": "2027-03-20"
+  },
+  {
+    "journey_id": "SJ00158",
+    "employee_id": "SYN00158",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-29",
+    "target_date": "2027-01-29"
+  },
+  {
+    "journey_id": "SJ00159",
+    "employee_id": "SYN00159",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-04-04"
+  },
+  {
+    "journey_id": "SJ00160",
+    "employee_id": "SYN00160",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-01-11"
+  },
+  {
+    "journey_id": "SJ00161",
+    "employee_id": "SYN00161",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-19",
+    "target_date": "2027-01-27"
+  },
+  {
+    "journey_id": "SJ00162",
+    "employee_id": "SYN00162",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-02-22"
+  },
+  {
+    "journey_id": "SJ00163",
+    "employee_id": "SYN00163",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-02-28"
+  },
+  {
+    "journey_id": "SJ00164",
+    "employee_id": "SYN00164",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-04",
+    "target_date": "2027-04-01"
+  },
+  {
+    "journey_id": "SJ00165",
+    "employee_id": "SYN00165",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-02-13"
+  },
+  {
+    "journey_id": "SJ00166",
+    "employee_id": "SYN00166",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-01",
+    "target_date": "2027-03-31"
+  },
+  {
+    "journey_id": "SJ00167",
+    "employee_id": "SYN00167",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-03-18"
+  },
+  {
+    "journey_id": "SJ00168",
+    "employee_id": "SYN00168",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-02-01"
+  },
+  {
+    "journey_id": "SJ00169",
+    "employee_id": "SYN00169",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-02-08"
+  },
+  {
+    "journey_id": "SJ00170",
+    "employee_id": "SYN00170",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-01-20"
+  },
+  {
+    "journey_id": "SJ00171",
+    "employee_id": "SYN00171",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-28",
+    "target_date": "2027-01-05"
+  },
+  {
+    "journey_id": "SJ00172",
+    "employee_id": "SYN00172",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-04-10"
+  },
+  {
+    "journey_id": "SJ00173",
+    "employee_id": "SYN00173",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-03-29"
+  },
+  {
+    "journey_id": "SJ00174",
+    "employee_id": "SYN00174",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-02-19"
+  },
+  {
+    "journey_id": "SJ00175",
+    "employee_id": "SYN00175",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-26",
+    "target_date": "2027-03-01"
+  },
+  {
+    "journey_id": "SJ00176",
+    "employee_id": "SYN00176",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-01-21"
+  },
+  {
+    "journey_id": "SJ00177",
+    "employee_id": "SYN00177",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-01-07"
+  },
+  {
+    "journey_id": "SJ00178",
+    "employee_id": "SYN00178",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": null,
+    "start_date": "2026-12-08",
+    "target_date": "2027-03-24"
+  },
+  {
+    "journey_id": "SJ00179",
+    "employee_id": "SYN00179",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-17",
+    "target_date": "2027-03-13"
+  },
+  {
+    "journey_id": "SJ00180",
+    "employee_id": "SYN00180",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-04",
+    "target_date": "2027-01-10"
+  },
+  {
+    "journey_id": "SJ00181",
+    "employee_id": "SYN00181",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-06",
+    "target_date": "2027-01-25"
+  },
+  {
+    "journey_id": "SJ00182",
+    "employee_id": "SYN00182",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-01-24"
+  },
+  {
+    "journey_id": "SJ00183",
+    "employee_id": "SYN00183",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-28",
+    "target_date": "2027-01-07"
+  },
+  {
+    "journey_id": "SJ00184",
+    "employee_id": "SYN00184",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-01-12"
+  },
+  {
+    "journey_id": "SJ00185",
+    "employee_id": "SYN00185",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-02-21"
+  },
+  {
+    "journey_id": "SJ00186",
+    "employee_id": "SYN00186",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-01",
+    "target_date": "2027-03-14"
+  },
+  {
+    "journey_id": "SJ00187",
+    "employee_id": "SYN00187",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-03-10"
+  },
+  {
+    "journey_id": "SJ00188",
+    "employee_id": "SYN00188",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.1",
+    "start_date": "2026-12-07",
+    "target_date": "2027-03-03"
+  },
+  {
+    "journey_id": "SJ00189",
+    "employee_id": "SYN00189",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-28",
+    "target_date": "2027-03-15"
+  },
+  {
+    "journey_id": "SJ00190",
+    "employee_id": "SYN00190",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-04-11"
+  },
+  {
+    "journey_id": "SJ00191",
+    "employee_id": "SYN00191",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-10",
+    "target_date": "2027-03-11"
+  },
+  {
+    "journey_id": "SJ00192",
+    "employee_id": "SYN00192",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-03-26"
+  },
+  {
+    "journey_id": "SJ00193",
+    "employee_id": "SYN00193",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-02-26"
+  },
+  {
+    "journey_id": "SJ00194",
+    "employee_id": "SYN00194",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-18",
+    "target_date": "2027-01-25"
+  },
+  {
+    "journey_id": "SJ00195",
+    "employee_id": "SYN00195",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-02-26"
+  },
+  {
+    "journey_id": "SJ00196",
+    "employee_id": "SYN00196",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-02-11"
+  },
+  {
+    "journey_id": "SJ00197",
+    "employee_id": "SYN00197",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-02-17"
+  },
+  {
+    "journey_id": "SJ00198",
+    "employee_id": "SYN00198",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-02-12"
+  },
+  {
+    "journey_id": "SJ00199",
+    "employee_id": "SYN00199",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-19",
+    "target_date": "2027-02-21"
+  },
+  {
+    "journey_id": "SJ00200",
+    "employee_id": "SYN00200",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-28",
+    "target_date": "2027-02-15"
+  },
+  {
+    "journey_id": "SJ00201",
+    "employee_id": "SYN00201",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-03-01"
+  },
+  {
+    "journey_id": "SJ00202",
+    "employee_id": "SYN00202",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-04",
+    "target_date": "2027-03-28"
+  },
+  {
+    "journey_id": "SJ00203",
+    "employee_id": "SYN00203",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-02-27"
+  },
+  {
+    "journey_id": "SJ00204",
+    "employee_id": "SYN00204",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-27",
+    "target_date": "2027-02-14"
+  },
+  {
+    "journey_id": "SJ00205",
+    "employee_id": "SYN00205",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-04-02"
+  },
+  {
+    "journey_id": "SJ00206",
+    "employee_id": "SYN00206",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-28",
+    "target_date": "2027-02-09"
+  },
+  {
+    "journey_id": "SJ00207",
+    "employee_id": "SYN00207",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-02-10"
+  },
+  {
+    "journey_id": "SJ00208",
+    "employee_id": "SYN00208",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-02-15"
+  },
+  {
+    "journey_id": "SJ00209",
+    "employee_id": "SYN00209",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-03-29"
+  },
+  {
+    "journey_id": "SJ00210",
+    "employee_id": "SYN00210",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-01-07"
+  },
+  {
+    "journey_id": "SJ00211",
+    "employee_id": "SYN00211",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-02-17"
+  },
+  {
+    "journey_id": "SJ00212",
+    "employee_id": "SYN00212",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-27",
+    "target_date": "2027-01-25"
+  },
+  {
+    "journey_id": "SJ00213",
+    "employee_id": "SYN00213",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-01-23"
+  },
+  {
+    "journey_id": "SJ00214",
+    "employee_id": "SYN00214",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-02-01"
+  },
+  {
+    "journey_id": "SJ00215",
+    "employee_id": "SYN00215",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-16",
+    "target_date": "2027-02-05"
+  },
+  {
+    "journey_id": "SJ00216",
+    "employee_id": "SYN00216",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-28",
+    "target_date": "2027-03-25"
+  },
+  {
+    "journey_id": "SJ00217",
+    "employee_id": "SYN00217",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-10",
+    "target_date": "2027-02-28"
+  },
+  {
+    "journey_id": "SJ00218",
+    "employee_id": "SYN00218",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-04",
+    "target_date": "2027-02-25"
+  },
+  {
+    "journey_id": "SJ00219",
+    "employee_id": "SYN00219",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-01-05"
+  },
+  {
+    "journey_id": "SJ00220",
+    "employee_id": "SYN00220",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-12",
+    "target_date": "2027-03-04"
+  },
+  {
+    "journey_id": "SJ00221",
+    "employee_id": "SYN00221",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-14",
+    "target_date": "2027-03-29"
+  },
+  {
+    "journey_id": "SJ00222",
+    "employee_id": "SYN00222",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-08",
+    "target_date": "2027-03-04"
+  },
+  {
+    "journey_id": "SJ00223",
+    "employee_id": "SYN00223",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-12-14",
+    "target_date": "2027-03-04"
+  },
+  {
+    "journey_id": "SJ00224",
+    "employee_id": "SYN00224",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-18",
+    "target_date": "2027-03-02"
+  },
+  {
+    "journey_id": "SJ00225",
+    "employee_id": "SYN00225",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_PM",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-01-18"
+  },
+  {
+    "journey_id": "SJ00226",
+    "employee_id": "SYN00226",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-17",
+    "target_date": "2027-04-07"
+  },
+  {
+    "journey_id": "SJ00227",
+    "employee_id": "SYN00227",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-02-09"
+  },
+  {
+    "journey_id": "SJ00228",
+    "employee_id": "SYN00228",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-01-30"
+  },
+  {
+    "journey_id": "SJ00229",
+    "employee_id": "SYN00229",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-03-04"
+  },
+  {
+    "journey_id": "SJ00230",
+    "employee_id": "SYN00230",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-06",
+    "target_date": "2027-01-16"
+  },
+  {
+    "journey_id": "SJ00231",
+    "employee_id": "SYN00231",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-30",
+    "target_date": "2027-02-09"
+  },
+  {
+    "journey_id": "SJ00232",
+    "employee_id": "SYN00232",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-19",
+    "target_date": "2027-03-26"
+  },
+  {
+    "journey_id": "SJ00233",
+    "employee_id": "SYN00233",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-19",
+    "target_date": "2027-02-12"
+  },
+  {
+    "journey_id": "SJ00234",
+    "employee_id": "SYN00234",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-18",
+    "target_date": "2027-02-07"
+  },
+  {
+    "journey_id": "SJ00235",
+    "employee_id": "SYN00235",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.1",
+    "start_date": "2026-12-19",
+    "target_date": "2027-02-28"
+  },
+  {
+    "journey_id": "SJ00236",
+    "employee_id": "SYN00236",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-21",
+    "target_date": "2027-03-19"
+  },
+  {
+    "journey_id": "SJ00237",
+    "employee_id": "SYN00237",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-01-24"
+  },
+  {
+    "journey_id": "SJ00238",
+    "employee_id": "SYN00238",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-03",
+    "target_date": "2027-03-01"
+  },
+  {
+    "journey_id": "SJ00239",
+    "employee_id": "SYN00239",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-12-14",
+    "target_date": "2027-03-17"
+  },
+  {
+    "journey_id": "SJ00240",
+    "employee_id": "SYN00240",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-20",
+    "target_date": "2027-04-18"
+  },
+  {
+    "journey_id": "SJ00241",
+    "employee_id": "SYN00241",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_SENIOR",
+    "jd_version": "1.0",
+    "start_date": "2026-11-25",
+    "target_date": "2027-03-10"
+  },
+  {
+    "journey_id": "SJ00242",
+    "employee_id": "SYN00242",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-03-17"
+  },
+  {
+    "journey_id": "SJ00243",
+    "employee_id": "SYN00243",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-23",
+    "target_date": "2027-02-16"
+  },
+  {
+    "journey_id": "SJ00244",
+    "employee_id": "SYN00244",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-06",
+    "target_date": "2027-02-14"
+  },
+  {
+    "journey_id": "SJ00245",
+    "employee_id": "SYN00245",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-07",
+    "target_date": "2027-03-13"
+  },
+  {
+    "journey_id": "SJ00246",
+    "employee_id": "SYN00246",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-12-02",
+    "target_date": "2027-02-19"
+  },
+  {
+    "journey_id": "SJ00247",
+    "employee_id": "SYN00247",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-11",
+    "target_date": "2027-01-19"
+  },
+  {
+    "journey_id": "SJ00248",
+    "employee_id": "SYN00248",
+    "journey_type": "PROMOTION",
+    "target_role_id": "ROLE_AI_POC",
+    "jd_version": "1.0",
+    "start_date": "2026-12-05",
+    "target_date": "2027-03-21"
+  },
+  {
+    "journey_id": "SJ00249",
+    "employee_id": "SYN00249",
+    "journey_type": "POC",
+    "target_role_id": "ROLE_ANALYST",
+    "jd_version": "1.0",
+    "start_date": "2026-11-24",
+    "target_date": "2027-02-12"
+  },
+  {
+    "journey_id": "SJ00250",
+    "employee_id": "SYN00250",
+    "journey_type": "ONBOARDING",
+    "target_role_id": "ROLE_DEVELOPER",
+    "jd_version": "1.0",
+    "start_date": "2026-12-13",
+    "target_date": "2027-04-08"
+  }
+]

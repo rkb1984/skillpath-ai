@@ -65,6 +65,21 @@ Session 1: Development environment setup completed.
 
     python -m src.data_generation.generate_all
 
+### Generate a Larger Messy Test Dataset
+
+The opt-in stress generator keeps the accepted demo inputs under `data/source`
+unchanged. It requires the master catalogue to have been generated first and
+writes a separate, reproducible dataset under `data/synthetic_scale`.
+
+    python -m src.data_generation.stress_data --employees 250 --seed 42
+
+The stress dataset includes all three journey types, linked synthetic documents
+and competency evidence, twelve weeks of employee capacity, schedule events,
+and a `quality_cases.json` ledger covering intentionally malformed records.
+Inspect `manifest.json` for counts. Increase `--employees` or change `--seed`
+to vary dataset size and contents. All identities and contact details are
+fictional; issue labels describe expected quality handling, not employee facts.
+
 ### Execute Integration Tests
 
     python -m pytest tests/test_data_generation_integration.py -v
