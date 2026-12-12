@@ -8,6 +8,7 @@ from dashboard.services.session_manager import (
 from dashboard.views import pipeline_control
 from dashboard.views import data_quality
 from dashboard.views import feature_store
+from dashboard.views import learning_planner
 
 
 # --------------------------------------------------
@@ -158,6 +159,10 @@ elif page == "Data Quality":
 elif page == "Feature Store Explorer":
 
     feature_store.render()
+
+elif page == "Employee Learning Planner":
+
+    learning_planner.render()
 
 else:
 
