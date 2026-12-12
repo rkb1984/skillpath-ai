@@ -7,6 +7,7 @@ from dashboard.services.session_manager import (
 
 from dashboard.views import pipeline_control
 from dashboard.views import data_quality
+from dashboard.views import feature_store
 
 
 # --------------------------------------------------
@@ -153,6 +154,10 @@ elif page == "Pipeline Control Center":
 elif page == "Data Quality":
 
     data_quality.render()
+
+elif page == "Feature Store Explorer":
+
+    feature_store.render()
 
 else:
 
