@@ -10,6 +10,7 @@ from dashboard.views import data_quality
 from dashboard.views import feature_store
 from dashboard.views import learning_planner
 from dashboard.views import learning_schedule
+from dashboard.views import dynamic_replanning
 
 
 # --------------------------------------------------
@@ -168,6 +169,11 @@ elif page == "Employee Learning Planner":
 elif page == "Learning Schedule":
 
     learning_schedule.render()
+
+elif page == "Dynamic Replanning":
+
+    dynamic_replanning.render()
+
 else:
 
     st.title(page)
