@@ -11,6 +11,7 @@ from dashboard.views import feature_store
 from dashboard.views import learning_planner
 from dashboard.views import learning_schedule
 from dashboard.views import dynamic_replanning
+from dashboard.views import assessment_governance
 
 
 # --------------------------------------------------
@@ -173,6 +174,10 @@ elif page == "Learning Schedule":
 elif page == "Dynamic Replanning":
 
     dynamic_replanning.render()
+
+elif page == "Assessment & Governance":
+
+    assessment_governance.render()
 
 else:
 
