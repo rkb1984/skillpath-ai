@@ -6,6 +6,7 @@ from dashboard.services.session_manager import (
 )
 
 from dashboard.views import pipeline_control
+from dashboard.views import data_quality
 
 
 # --------------------------------------------------
@@ -148,6 +149,10 @@ if page == "Executive Overview":
 elif page == "Pipeline Control Center":
 
     pipeline_control.render()
+
+elif page == "Data Quality":
+
+    data_quality.render()
 
 else:
 
