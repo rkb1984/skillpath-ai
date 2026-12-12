@@ -1495,4 +1495,3 @@ def load_executive_overview(context):
     }
 
     return model
-

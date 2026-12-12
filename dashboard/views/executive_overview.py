@@ -946,4 +946,3 @@ def render():
         with tab:
 
             renderer(model)
-

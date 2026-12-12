@@ -426,74 +426,6 @@ def render_capacity_overlay(case):
         "applies the operational planning time fence."
     )
 
-def render_schedule_comparison(case):
-
-    records = build_schedule_comparison(
-        case
-    )
-
-    st.subheader(
-        "Baseline and Revised Learning Schedules"
-    )
-
-    st.caption(
-        "All values are weekly allocated hours. "
-        "The baseline and revised heatmaps "
-        "use an identical quantity scale."
-    )
-
-    for mode in (
-        "before",
-        "after",
-        "delta",
-    ):
-
-        st.plotly_chart(
-            build_comparison_heatmap(
-                records,
-                mode,
-            ),
-
-            width="stretch",
-
-            key=f"replanning_heatmap_{mode}",
-        )
-
-    st.subheader(
-        "Time-phased Version Comparison"
-    )
-
-    changed_only = st.checkbox(
-        "Show changed allocations only",
-
-        key="replanning_changed_allocations",
-    )
-
-    filtered = [
-        row for row in records
-
-        if not changed_only
-        or row["delta_hours"] != 0
-    ]
-
-    render_table(filtered)
-
-    st.download_button(
-        "Download Schedule Comparison CSV",
-
-        data=pd.DataFrame(
-            filtered
-        ).to_csv(index=False),
-
-        file_name=(
-            f'{case["journey_id"]}'
-            "_schedule_comparison.csv"
-        ),
-
-        mime="text/csv",
-
-        key="replanning_download_comparison",
-    )
 
 def render_schedule_comparison(case):
 
@@ -1693,5 +1625,3 @@ def render():
         st.error(
             f"Dynamic Replanning unavailable: {exc}"
         )
-
-

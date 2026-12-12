@@ -12,3 +12,20 @@ data/vector_store/
 outputs/
 # Generated Session 5 storage artifacts
 data/storage/
+
+# Local runtime and release artifacts
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+*-journal
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv-*/
+.coverage
+.coverage.*
+htmlcov/
+*.log
+.ruff_cache/
+.mypy_cache/

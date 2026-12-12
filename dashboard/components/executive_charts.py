@@ -584,4 +584,3 @@ def build_pipeline_duration_chart(system):
         "Recorded Pipeline Stage Durations",
         height=480,
     )
-
