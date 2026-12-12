@@ -1,5 +1,12 @@
 import streamlit as st
 
+from dashboard.services.session_manager import (
+    initialize_session,
+    get_active_context,
+)
+
+from dashboard.views import pipeline_control
+
 
 # --------------------------------------------------
 # Application configuration
@@ -11,6 +18,8 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+initialize_session()
 
 
 # --------------------------------------------------
@@ -39,6 +48,41 @@ page = st.sidebar.radio(
 
 st.sidebar.divider()
 
+st.sidebar.subheader("Runtime Context")
+
+context = get_active_context()
+
+if context is None:
+
+    st.sidebar.warning(
+        "No active pipeline execution."
+    )
+
+else:
+
+    st.sidebar.success(
+        "Runtime context active."
+    )
+
+    st.sidebar.caption("Execution")
+
+    st.sidebar.write(
+        context.run_directory.name
+    )
+
+    st.sidebar.caption("Feature release")
+
+    st.sidebar.code(
+        context.feature_release_id[:20]
+        + "..."
+    )
+
+    st.sidebar.caption("Decision cutoff")
+
+    st.sidebar.write(
+        context.decision_cutoff
+    )
+
 st.sidebar.caption(
     "BITS Pilani WILP"
 )
@@ -46,7 +90,6 @@ st.sidebar.caption(
 st.sidebar.caption(
     "AIML ZG509 - Architecting AI Systems"
 )
-
 
 # --------------------------------------------------
 # Main application
@@ -101,6 +144,10 @@ if page == "Executive Overview":
         - Assessment and human approval
         """
     )
+
+elif page == "Pipeline Control Center":
+
+    pipeline_control.render()
 
 else:
 
