@@ -9,6 +9,7 @@ from dashboard.views import pipeline_control
 from dashboard.views import data_quality
 from dashboard.views import feature_store
 from dashboard.views import learning_planner
+from dashboard.views import learning_schedule
 
 
 # --------------------------------------------------
@@ -164,6 +165,9 @@ elif page == "Employee Learning Planner":
 
     learning_planner.render()
 
+elif page == "Learning Schedule":
+
+    learning_schedule.render()
 else:
 
     st.title(page)
