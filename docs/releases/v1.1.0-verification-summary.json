@@ -1,0 +1,108 @@
+{
+  "contract_version": "1.0.0",
+  "proposed_release_tag": "v1.1.0-skillpath-dashboard",
+  "tested_source_commit": "bc15f1d123ea029e3c0b50b8fd1017161ee7b3bf",
+  "original_assignment_commit": "2597710d7f11a2c251f296aa0c21c6c4f216fc32",
+  "clean_feature_release": "FEAT_90ab5f8059da6de4741fc4cf1e13d6d87d7334b7ea53d014a4bedbab06a3628c",
+  "historical_backend_tests_passed": 1567,
+  "dashboard_tests_passed": 212,
+  "unified_tests_passed": 1779,
+  "clean_installation_tests_passed": 212,
+  "semantic_reproducibility_domains": 10,
+  "detailed_revisions_reproduced": 6,
+  "runtime_switching_transitions": 5,
+  "portable_backend_regression": "HISTORICAL_ARTIFACTS_REQUIRED",
+  "production_certification": false,
+  "check_count": 22,
+  "checks": [
+    {
+      "control": "candidate_commit",
+      "status": "PASS"
+    },
+    {
+      "control": "original_assignment_tag",
+      "status": "PASS"
+    },
+    {
+      "control": "original_backend_and_config",
+      "status": "PASS"
+    },
+    {
+      "control": "original_backend_working_tree",
+      "status": "PASS"
+    },
+    {
+      "control": "historical_regression_certificate",
+      "status": "PASS"
+    },
+    {
+      "control": "backend_regression",
+      "status": "PASS"
+    },
+    {
+      "control": "dashboard_regression",
+      "status": "PASS"
+    },
+    {
+      "control": "unified_regression",
+      "status": "PASS"
+    },
+    {
+      "control": "clean_pipeline_success",
+      "status": "PASS"
+    },
+    {
+      "control": "clean_candidate_provenance",
+      "status": "PASS"
+    },
+    {
+      "control": "clean_runtime_binding",
+      "status": "PASS"
+    },
+    {
+      "control": "clean_feature_release_binding",
+      "status": "PASS"
+    },
+    {
+      "control": "clean_dashboard_regression",
+      "status": "PASS"
+    },
+    {
+      "control": "clean_junit_fingerprint",
+      "status": "PASS"
+    },
+    {
+      "control": "clean_pipeline_report_fingerprint",
+      "status": "PASS"
+    },
+    {
+      "control": "semantic_reproducibility",
+      "status": "PASS"
+    },
+    {
+      "control": "detailed_decision_reproducibility",
+      "status": "PASS"
+    },
+    {
+      "control": "historical_artifact_isolation",
+      "status": "PASS"
+    },
+    {
+      "control": "runtime_switching",
+      "status": "PASS"
+    },
+    {
+      "control": "event_replay_idempotency",
+      "status": "PASS"
+    },
+    {
+      "control": "counterfactual_isolation",
+      "status": "PASS"
+    },
+    {
+      "control": "human_governance_isolation",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}
