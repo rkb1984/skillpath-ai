@@ -926,4 +926,3 @@ def load_review_history(
         connection.rollback()
 
     return result
-

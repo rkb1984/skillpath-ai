@@ -1005,4 +1005,3 @@ def calculate_illustrative_score(
         "criteria":
             records,
     }
-

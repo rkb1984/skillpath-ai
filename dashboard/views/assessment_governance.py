@@ -1534,4 +1534,3 @@ def render():
             "unavailable: "
             + str(exc)
         )
-
