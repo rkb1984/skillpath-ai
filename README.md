@@ -288,3 +288,23 @@ Consult the operational runbook before executing it.
 
 The versioned external acceptance matrix records actual
 release-integration and academic-closure status.
+
+## Privacy, RBAC and DPDP controls
+
+The dashboard has a **Viewing as** selector (demo identities - no real
+login). Each role only gets its own pages, journeys in its scope and the
+data categories it is allowed to read:
+
+- interview notes: hiring manager and L&D partner only
+- promotion committee inputs (appraisal, 360): committee only
+- calendar details (why hours dropped): the employee only - others see hours
+
+Rules live in `config/privacy_policy.yaml` (including the DPDP processing
+register). The **Privacy & Access** page shows the access matrix, the
+records each role can open, the register, employee rights requests and
+the access audit log (privacy officer only). The quality gate now also
+masks Aadhaar and PAN alongside email and phone.
+
+    python -m pytest tests/test_access_policy.py tests/dashboard/test_privacy_access.py -q
+
+Details: [docs/architecture/privacy_rbac_dpdp.md](docs/architecture/privacy_rbac_dpdp.md)

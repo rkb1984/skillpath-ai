@@ -77,7 +77,9 @@ Downstream feature engineering must additionally enforce point-in-time selection
 
 The prototype uses synthetic employee identifiers.
 
-Pattern-based privacy scrubbing detects supported email addresses and common Indian mobile telephone number formats within designated narrative fields and unstructured text documents.
+Pattern-based privacy scrubbing detects supported email addresses, common Indian mobile telephone number formats, Aadhaar numbers and PAN within designated narrative fields and unstructured text documents.
+
+Role-based visibility (interview notes, promotion committee inputs, calendar details) and the DPDP Act mapping are described in [privacy_rbac_dpdp.md](privacy_rbac_dpdp.md).
 
 Redaction tokens replace detected values.
 

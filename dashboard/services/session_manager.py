@@ -4,6 +4,11 @@ import streamlit as st
 
 from dashboard.services.runtime_context import RuntimeContext
 
+from src.governance.access_policy import (
+    get_viewer as get_viewer_by_id,
+    list_viewers,
+)
+
 
 def initialize_session() -> None:
     """Initialize application state once per browser session."""
@@ -57,6 +62,23 @@ def get_active_report() -> dict | None:
     """Return the currently selected pipeline report."""
 
     return st.session_state.get("active_report")
+
+
+VIEWER_KEY = "viewer_id"
+
+
+def get_viewer():
+    """Who is looking at the dashboard right now (demo identity)."""
+
+    viewers = list_viewers()
+
+    user_id = st.session_state.get(VIEWER_KEY, viewers[0].user_id)
+
+    try:
+        return get_viewer_by_id(user_id)
+    except KeyError:
+        # Stale id from an older policy file - fall back to the default.
+        return viewers[0]
 
 
 def clear_active_context() -> None:

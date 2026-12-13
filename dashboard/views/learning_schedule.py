@@ -7,6 +7,11 @@ import streamlit as st
 
 from dashboard.services.session_manager import (
     get_active_context,
+    get_viewer,
+)
+
+from src.governance.access_policy import (
+    journey_in_scope,
 )
 
 from dashboard.services.learning_schedule_service import (
@@ -106,11 +111,20 @@ def render_controls(context):
         context
     )
 
+    # The batch is still scheduled as a whole (shared capacity), but the
+    # viewer can only open journeys that are in their scope.
+    viewer = get_viewer()
+
+    visible_journeys = [
+        journey for journey in journeys
+        if journey_in_scope(viewer, journey)
+    ]
+
     columns = st.columns([3, 1])
 
     selected_journey = columns[0].selectbox(
         "Employee Journey",
-        options=journeys,
+        options=visible_journeys,
         key="schedule_selected_journey",
     )
 
@@ -1184,6 +1198,15 @@ def render():
         journey_id, backend = render_controls(
             context
         )
+
+        if journey_id is None:
+
+            st.info(
+                "None of the scheduled journeys "
+                "are in your access scope."
+            )
+
+            return
 
         payload = st.session_state.get(
             PREVIEW_KEY

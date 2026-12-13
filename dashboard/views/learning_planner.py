@@ -7,6 +7,7 @@ import streamlit as st
 
 from dashboard.services.session_manager import (
     get_active_context,
+    get_viewer,
 )
 
 from dashboard.services.learning_planner_service import (
@@ -82,9 +83,13 @@ def synchronize_preview(identity):
 
 def render_journey_selector(context):
 
-    inventory = load_journey_inventory(
-        context
-    )
+    viewer = get_viewer()
+
+    # Employees only see their own journey, managers only their team's.
+    inventory = [
+        row for row in load_journey_inventory(context)
+        if viewer.covers(row["employee_id"])
+    ]
 
     if not inventory:
 

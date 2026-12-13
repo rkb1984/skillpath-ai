@@ -11,6 +11,7 @@ from dashboard.views import (
     learning_schedule,
     dynamic_replanning,
     assessment_governance,
+    privacy_access,
 )
 
 
@@ -38,6 +39,9 @@ PAGE_REGISTRY = MappingProxyType({
 
     "Assessment & Governance":
         assessment_governance.render,
+
+    "Privacy & Access":
+        privacy_access.render,
 })
 
 

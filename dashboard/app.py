@@ -12,8 +12,15 @@ if str(PROJECT_ROOT) not in sys.path:
 import streamlit as st
 
 from dashboard.services.session_manager import (
+    VIEWER_KEY,
     initialize_session,
     get_active_context,
+    get_viewer,
+)
+
+from src.governance.access_policy import (
+    allowed_pages,
+    list_viewers,
 )
 
 from dashboard.page_registry import (
@@ -44,9 +51,28 @@ st.sidebar.caption(
     "Enterprise Competency & Learning Planning"
 )
 
+# Pick a demo identity. There's no real login here - this just lets us
+# show how the same app looks to an employee, a manager, the committee...
+viewers = {viewer.user_id: viewer for viewer in list_viewers()}
+
+st.sidebar.selectbox(
+    "Viewing as",
+    options=list(viewers),
+    format_func=lambda user_id: viewers[user_id].label,
+    key=VIEWER_KEY,
+)
+
+viewer = get_viewer()
+
+st.sidebar.caption(
+    f"Role: {viewer.role} · Scope: "
+    + ("all employees" if viewer.employees is None
+       else ", ".join(sorted(viewer.employees)))
+)
+
 page = st.sidebar.radio(
     "Navigation",
-    get_page_names(),
+    allowed_pages(viewer, get_page_names()),
 )
 
 st.sidebar.divider()
