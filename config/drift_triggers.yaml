@@ -1,0 +1,42 @@
+# Continual-learning triggers (src/orchestration/drift_triggers.py).
+# A trigger never changes a plan by itself. It opens a review for the owner
+# named here, who decides whether to publish a new release and replan.
+
+feature_release:
+  # Share of feature records added, removed or changed between releases.
+  max_affected_record_pct: 5.0
+  owner: Data steward
+  action: Compare affected families, confirm the change is intended, then activate the new release and replay the cases.
+
+jd_change:
+  owner: L&D partner + SME
+  action: Rebuild target features on the new JD version and re-run recommendations for the affected journeys after SME approval.
+
+promotion_bar:
+  owner: Promotion committee
+  action: Re-confirm readiness gaps for nominees against the new bar; no nominee is re-ranked automatically.
+
+new_tech_stack:
+  # Terms that might show up in PoC briefs, KT documents or new JDs.
+  watchlist: [kubernetes, docker, terraform, kafka, spark, databricks, snowflake, airflow, dbt, azure openai, bedrock, vertex ai, autogen, crewai, a2a, vector database, fine-tuning, langgraph, rag, mcp, python, rest]
+  min_mentions: 1
+  owner: L&D partner
+  action: Add the skill to the taxonomy and commission or map a learning module before the next PoC plan is drafted.
+
+schedule_slippage:
+  # A journey "slips" if its completion anchor moves by at least this many
+  # days, or if any learning is left unallocated.
+  slip_days: 14
+  # Portfolio alert when this share of replanned journeys slips.
+  portfolio_rate_alert: 0.5
+  # One employee with this many capacity events is a recurring pattern.
+  recurring_events: 2
+  owner: L&D partner + manager
+  action: Review weekly capacity policy and module durations; agree protected learning time with the manager.
+
+evidence_freshness:
+  # freshness = 2^(-age/180); below 0.5 means evidence older than 180 days.
+  min_freshness: 0.5
+  max_stale_share: 0.3
+  owner: SME assessor
+  action: Request a fresh diagnostic assessment before the next plan revision.

@@ -33,6 +33,7 @@ from dashboard.views import (
     dynamic_replanning,
     assessment_governance,
     privacy_access,
+    fairness_drift,
 )
 
 
@@ -51,6 +52,7 @@ EXPECTED_PAGES = [
     "Dynamic Replanning",
     "Assessment & Governance",
     "Privacy & Access",
+    "Fairness & Drift",
 ]
 
 
@@ -64,6 +66,7 @@ EXPECTED_RENDERERS = [
     dynamic_replanning.render,
     assessment_governance.render,
     privacy_access.render,
+    fairness_drift.render,
 ]
 
 
@@ -96,11 +99,11 @@ def navigate(app, page_name):
 
 def test_registry_page_inventory():
 
-    assert len(PAGE_REGISTRY) == 9
+    assert len(PAGE_REGISTRY) == 10
 
     assert get_page_names() == EXPECTED_PAGES
 
-    assert len(set(get_page_names())) == 9
+    assert len(set(get_page_names())) == 10
 
 
 @pytest.mark.parametrize(
@@ -254,6 +257,15 @@ def test_page_navigation_with_runtime(
         ] == assessment_governance.TAB_NAMES
 
         assert len(app.tabs) == 8
+
+        assert not app.error
+
+    elif page_name == "Fairness & Drift":
+
+        assert [
+            row.label
+            for row in app.tabs
+        ] == fairness_drift.TAB_NAMES
 
         assert not app.error
 

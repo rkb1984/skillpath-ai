@@ -121,7 +121,7 @@ def test_viewing_as_narrows_access_and_is_logged():
 def test_default_viewer_sees_every_page():
     app = start()
     assert not app.exception
-    assert len(nav_options(app)) == 9
+    assert len(nav_options(app)) == 10
     assert "Privacy & Access" in nav_options(app)
 
 

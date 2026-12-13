@@ -48,7 +48,7 @@ roles:
     pages: [Executive Overview, Employee Learning Planner, Assessment & Governance, Privacy & Access]
   PRIVACY_OFFICER:
     categories: [ACCESS_AUDIT]
-    pages: [Pipeline Control Center, Data Quality, Privacy & Access]
+    pages: [Pipeline Control Center, Data Quality, Privacy & Access, Fairness & Drift]
 
 # Sign-in (src/governance/identity.py). Every user below gets an account in a
 # local SQLite file the first time anyone signs in, using this demo password.
