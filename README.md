@@ -291,9 +291,12 @@ release-integration and academic-closure status.
 
 ## Privacy, RBAC and DPDP controls
 
-The dashboard has a **Viewing as** selector (demo identities - no real
-login). Each role only gets its own pages, journeys in its scope and the
-data categories it is allowed to read:
+The dashboard opens on a **sign-in page**. Accounts sit in a local SQLite
+file as salted PBKDF2 hashes, with a lockout after 5 failed attempts. The demo
+password is `auth.demo_password` in `config/privacy_policy.yaml`. Once signed
+in, **Viewing as** lets you preview someone with *narrower* access (e.g. L&D
+partner as a manager), and every switch is logged. Each role only gets its
+own pages, journeys in its scope and the data categories it is allowed to read:
 
 - interview notes: hiring manager and L&D partner only
 - promotion committee inputs (appraisal, 360): committee only
@@ -305,6 +308,7 @@ records each role can open, the register, employee rights requests and
 the access audit log (privacy officer only). The quality gate now also
 masks Aadhaar and PAN alongside email and phone.
 
-    python -m pytest tests/test_access_policy.py tests/dashboard/test_privacy_access.py -q
+    python -m src.governance.identity seed          # optional: create accounts up front
+    python -m pytest tests/test_access_policy.py tests/test_identity.py tests/dashboard/test_privacy_access.py -q
 
 Details: [docs/architecture/privacy_rbac_dpdp.md](docs/architecture/privacy_rbac_dpdp.md)

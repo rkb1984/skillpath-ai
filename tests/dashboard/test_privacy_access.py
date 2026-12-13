@@ -1,4 +1,4 @@
-"""Dashboard checks for role-based navigation and the Privacy & Access page."""
+"""Dashboard checks for sign-in, role-based navigation and the Privacy & Access page."""
 
 import json
 import os
@@ -9,6 +9,7 @@ from streamlit.testing.v1 import AppTest
 
 from dashboard.services.runtime_context import load_runtime_context
 from dashboard.views.privacy_access import TAB_NAMES, load_sanitized_documents
+from src.governance.access_policy import load_policy, read_audit
 
 
 APP_PATH = Path(__file__).resolve().parents[2] / "dashboard" / "app.py"
@@ -31,7 +32,8 @@ def context():
 def start(viewer=None, context=None):
     app = AppTest.from_file(str(APP_PATH), default_timeout=120)
     if viewer:
-        app.session_state["viewer_id"] = viewer
+        # Same as having signed in through the form.
+        app.session_state["auth_user"] = viewer
     if context is not None:
         app.session_state["active_context"] = context
         app.session_state["active_report"] = json.loads(
@@ -48,6 +50,72 @@ def open_privacy_page(app):
     next(r for r in app.radio if r.label == "Navigation") \
         .set_value("Privacy & Access").run()
     return app
+
+
+@pytest.fixture
+def no_upstream_user(monkeypatch):
+    monkeypatch.delenv("SKILLPATH_AUTH_USER", raising=False)
+
+
+def sign_in_form(app, user_id, password):
+    fields = {field.label: field for field in app.text_input}
+    fields["User ID"].input(user_id)
+    fields["Password"].input(password)
+    next(b for b in app.button if b.label == "Sign in").click()
+    return app.run()
+
+
+def test_nothing_renders_before_sign_in(no_upstream_user):
+    app = AppTest.from_file(str(APP_PATH), default_timeout=120).run()
+    assert not app.exception
+    assert [field.label for field in app.text_input] == ["User ID", "Password"]
+    assert not [r for r in app.radio if r.label == "Navigation"]
+
+
+def test_wrong_password_is_refused(no_upstream_user):
+    app = AppTest.from_file(str(APP_PATH), default_timeout=120).run()
+    app = sign_in_form(app, "emp001", "not-the-password")
+    assert any("Invalid user ID or password" in e.value for e in app.error)
+    assert not [r for r in app.radio if r.label == "Navigation"]
+    assert read_audit()[0]["action"] == "sign_in"
+    assert read_audit()[0]["allowed"] is False
+
+
+def test_sign_in_and_out(no_upstream_user):
+    password = load_policy()["auth"]["demo_password"]
+    app = AppTest.from_file(str(APP_PATH), default_timeout=120).run()
+    app = sign_in_form(app, "emp001", password)
+    assert not app.exception
+    assert nav_options(app) == [
+        "Employee Learning Planner",
+        "Learning Schedule",
+        "Privacy & Access",
+    ]
+    # Employees can't preview anyone else.
+    assert not [s for s in app.selectbox if s.label == "Viewing as"]
+
+    next(b for b in app.button if b.label == "Sign out").click().run()
+    assert [field.label for field in app.text_input] == ["User ID", "Password"]
+    actions = [entry["action"] for entry in read_audit()]
+    assert actions[:2] == ["sign_out", "sign_in"]
+
+
+def test_viewing_as_narrows_access_and_is_logged():
+    app = start("lnd_partner")
+    picker = next(s for s in app.selectbox if s.label == "Viewing as")
+    assert sorted(picker.options) == sorted([
+        "Myself",
+        "Hiring / reporting manager - supply planning team",
+        "PoC manager - AI delivery team",
+        "SME assessor",
+    ])
+
+    picker.set_value("sme_assessor").run()
+    assert nav_options(app) == ["Assessment & Governance", "Privacy & Access"]
+    entry = read_audit()[0]
+    assert entry["action"] == "view_as"
+    assert entry["user_id"] == "lnd_partner"
+    assert entry["target"] == "sme_assessor"
 
 
 def test_default_viewer_sees_every_page():

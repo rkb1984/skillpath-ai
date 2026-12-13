@@ -33,6 +33,31 @@ Anything unknown is denied: a role not in the file, a document type with no
 category, a journey we can't map to an employee. Adding a new document type
 without classifying it means nobody sees it until someone decides who should.
 
+### Sign-in and "Viewing as"
+
+Nothing renders until someone signs in. Accounts live in a small SQLite
+file (`~/skillpath-demo-runs/governance/identity.sqlite`, or
+`SKILLPATH_IDENTITY_DB`) next to the access log. They are stored as salted
+PBKDF2-SHA256 hashes, so there are no plain-text passwords and no new
+dependencies (`src/governance/identity.py`, standard library only).
+
+* Every user in the policy file gets an account on first use, with the demo
+  password `auth.demo_password` (or `SKILLPATH_DEMO_PASSWORD`). Change one
+  with `python -m src.governance.identity set-password <user_id>`.
+* Five wrong passwords lock the account for 15 minutes. The form shows the
+  same message for a wrong user id and a wrong password.
+* Every sign-in, failed sign-in and sign-out goes to the access log. An
+  unknown user id is logged as "unrecognised", never echoed, because people
+  sometimes type a password into that field.
+* **Viewing as** only works downwards. You can preview someone whose data
+  categories *and* employee scope are a subset of yours, e.g. the L&D partner
+  previewing a manager or the SME assessor. You can't preview an employee
+  (calendar details), the committee (promotion inputs) or the privacy officer
+  (access log). Each switch is logged, and every line written during a
+  preview carries `preview_by`.
+* `SKILLPATH_AUTH_USER` marks a user as already verified upstream (an SSO
+  proxy, or the headless test runs). Never set it on a shared deployment.
+
 ## 2. Access matrix
 
 | Category | Employee (self) | Manager (team) | L&D partner | SME assessor | Promotion committee | Privacy officer |
@@ -98,9 +123,10 @@ the register sets `ACCESS_AUDIT` retention to 365 days.
 
 ## 5. What this is not
 
-* **Not real authentication.** "Viewing as" is a demo selector. In
-  production the identity comes from SSO / the HR directory and the same
-  `can_view` checks sit in the API, not just the UI.
+* **Not enterprise identity.** Local accounts with one shared demo password
+  are enough to show role separation, but production would use SSO / the HR
+  directory (with MFA), and the same `can_view` checks would sit in the API,
+  not just the UI.
 * **The audit log is a local JSONL file** (outside the repo, under
   `~/skillpath-demo-runs/governance/`). Production would use an
   append-only store.

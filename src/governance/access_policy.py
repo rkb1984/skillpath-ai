@@ -5,13 +5,13 @@ this module reads them and answers one question - "can this person see
 this piece of data?" If anything is unknown (role, category, employee),
 the answer is no.
 
-Identities are demo stand-ins. In a real deployment the viewer would come
-from SSO / the HR directory, and the same checks would sit in the API layer
-instead of the dashboard.
+People sign in through src/governance/identity.py. In a real deployment the
+viewer would come from SSO / the HR directory, and the same checks would sit
+in the API layer instead of the dashboard.
 """
 import json
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
@@ -31,6 +31,8 @@ class Viewer:
     role: str
     # None means "every employee"; otherwise only these ids.
     employees: frozenset | None
+    # Set while someone is previewing this person's view ("Viewing as").
+    preview_by: str | None = None
 
     def covers(self, employee_id):
         return self.employees is None or employee_id in self.employees
@@ -76,6 +78,35 @@ def get_viewer(user_id, policy=None):
 def role_categories(role, policy=None):
     policy = policy or load_policy()
     return frozenset(policy["roles"].get(role, {}).get("categories", ()))
+
+
+def can_preview_as(actor, target, policy=None):
+    """"Viewing as" only works downwards.
+
+    The target must see a subset of what the actor sees, in both data
+    categories and employees. So a preview never shows the actor anything
+    they couldn't already open themselves.
+    """
+    if actor.user_id == target.user_id:
+        return True
+    policy = policy or load_policy()
+    if not role_categories(target.role, policy) <= role_categories(actor.role, policy):
+        return False
+    if actor.employees is None:
+        return True
+    return target.employees is not None and target.employees <= actor.employees
+
+
+def preview_options(actor, policy=None):
+    return [
+        viewer for viewer in list_viewers(policy)
+        if viewer.user_id != actor.user_id
+        and can_preview_as(actor, viewer, policy)
+    ]
+
+
+def as_preview(actor, target):
+    return replace(target, preview_by=actor.user_id)
 
 
 def allowed_pages(viewer, page_names, policy=None):
@@ -186,6 +217,8 @@ def record_access(viewer, action, target, decision, employee_id=None,
         "allowed": decision.allowed,
         "reason": decision.reason,
     }
+    if viewer and viewer.preview_by:
+        entry["preview_by"] = viewer.preview_by
     if note:
         entry["note"] = note
     path = audit_path()

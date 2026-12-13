@@ -82,9 +82,16 @@ def render_my_access(viewer, policy):
         len(policy["roles"][viewer.role]["categories"]),
     )
 
+    if viewer.preview_by:
+        st.info(
+            f"{viewer.preview_by} is previewing this view as "
+            f"{viewer.label}. The access log records both names."
+        )
+
     st.caption(
-        "Demo identity only - in production this comes from SSO / "
-        "the HR directory, and the same checks run in the API layer."
+        "Signed in with a local account (salted PBKDF2 hash in SQLite). "
+        "In production the identity would come from SSO / the HR "
+        "directory, and the same checks would run in the API layer."
     )
 
     st.subheader("Role x data category matrix")

@@ -50,8 +50,18 @@ roles:
     categories: [ACCESS_AUDIT]
     pages: [Pipeline Control Center, Data Quality, Privacy & Access]
 
+# Sign-in (src/governance/identity.py). Every user below gets an account in a
+# local SQLite file the first time anyone signs in, using this demo password.
+# It's synthetic data, so a shared demo password is fine here; set
+# SKILLPATH_DEMO_PASSWORD to use another one, or change a single account with
+# `python -m src.governance.identity set-password <user_id>`.
+auth:
+  demo_password: SkillPath-Demo-2026
+  max_failed_attempts: 5
+  lockout_minutes: 15
+
 # Demo identities. "employees" is the data scope: a list of employee ids,
-# or "*" for everyone. The first entry is the default viewer.
+# or "*" for everyone.
 users:
   lnd_partner:
     label: L&D partner (all journeys)
