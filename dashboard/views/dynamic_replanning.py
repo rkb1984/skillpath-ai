@@ -7,6 +7,12 @@ import streamlit as st
 
 from dashboard.services.session_manager import (
     get_active_context,
+    get_viewer,
+)
+
+from src.governance.access_policy import (
+    journey_in_scope,
+    mask_fields,
 )
 
 from dashboard.services.replanning_service import (
@@ -131,9 +137,14 @@ def render_event_explorer(cases, case):
         "Operational Event Inventory"
     )
 
-    events = build_event_records(
-        cases
-    )
+    # Hours are fine to show; the reason (leave, shift, etc.) is calendar
+    # detail and only the employee themselves gets to see it.
+    viewer = get_viewer()
+
+    events = [
+        mask_fields(event, viewer)
+        for event in build_event_records(cases)
+    ]
 
     render_table(events)
 
@@ -1490,9 +1501,13 @@ def render():
 
     try:
 
-        cases = load_replanning_cases(
-            context
-        )
+        viewer = get_viewer()
+
+        # Scope first, so every table below only ever sees allowed journeys.
+        cases = [
+            case for case in load_replanning_cases(context)
+            if journey_in_scope(viewer, case["journey_id"])
+        ]
 
         if not cases:
 

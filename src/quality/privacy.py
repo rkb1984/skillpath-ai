@@ -30,11 +30,34 @@ PHONE_PATTERN = re.compile(
 )
 
 
+# Aadhaar: 12 digits, first one 2-9, usually written 4-4-4. We don't run
+# the Verhoeff checksum - for masking, a false positive is the cheap mistake.
+AADHAAR_PATTERN = re.compile(
+
+    r"(?<!\d)"
+    r"[2-9]\d{3}[\s-]?\d{4}[\s-]?\d{4}"
+    r"(?!\d)"
+
+)
+
+
+# PAN: 5 letters, 4 digits, 1 letter; the 4th letter is the holder type.
+PAN_PATTERN = re.compile(
+
+    r"\b[A-Z]{3}[ABCFGHJLPT][A-Z]\d{4}[A-Z]\b"
+
+)
+
+
 PATTERNS = {
 
     "EMAIL": EMAIL_PATTERN,
 
     "PHONE": PHONE_PATTERN,
+
+    "AADHAAR": AADHAAR_PATTERN,
+
+    "PAN": PAN_PATTERN,
 
 }
 

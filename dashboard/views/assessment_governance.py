@@ -7,6 +7,11 @@ import streamlit as st
 
 from dashboard.services.session_manager import (
     get_active_context,
+    get_viewer,
+)
+
+from src.governance.access_policy import (
+    journey_in_scope,
 )
 
 from dashboard.services.assessment_service import (
@@ -1392,11 +1397,24 @@ def render():
 
             return
 
+        viewer = get_viewer()
+
         journeys = sorted({
             row["journey_id"]
 
             for row in inventory
+
+            if journey_in_scope(viewer, row["journey_id"])
         })
+
+        if not journeys:
+
+            st.info(
+                "No assessment journeys are in "
+                "your access scope."
+            )
+
+            return
 
         journey = st.selectbox(
             "Employee Journey",

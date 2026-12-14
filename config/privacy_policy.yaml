@@ -1,0 +1,161 @@
+# Who can see what, and why we hold it at all.
+#
+# This file is the single place to change access rules. The code in
+# src/governance/access_policy.py only reads it, and anything not listed
+# here is denied. Identities below are demo stand-ins for a real HR
+# directory / SSO group lookup - there is no login in the prototype.
+
+version: 1.0.0
+
+# Sensitive data categories. Every source document type has to land in
+# one of these, otherwise the document is treated as unclassified and
+# nobody gets to read it.
+source_type_categories:
+  RESUME: PROFILE
+  PROJECT_HISTORY: PROFILE
+  INTERVIEW_FEEDBACK: INTERVIEW_NOTES
+  WEEK1_NOTES: WORK_CONTEXT
+  POC_BRIEF: WORK_CONTEXT
+  KT_DOCUMENT: WORK_CONTEXT
+  APPRAISAL: PROMOTION_INPUTS
+  FEEDBACK_360: PROMOTION_INPUTS
+  BASELINE_ASSESSMENT: ASSESSMENT_RESULTS
+  POST_TRAINING_ASSESSMENT: ASSESSMENT_RESULTS
+
+# Individual fields that carry a sensitive category even though the
+# record around them is fine to show (e.g. a manager can see that study
+# hours dropped, but not that it was leave).
+field_categories:
+  reason_category: CALENDAR_DETAILS
+
+# Role -> data categories it may read. Scope (self / team / everyone)
+# comes from the user entry further down, not from the role.
+roles:
+  EMPLOYEE:
+    categories: [PROFILE, WORK_CONTEXT, ASSESSMENT_RESULTS, CALENDAR_DETAILS, CAPACITY, LEARNING_PLAN]
+    pages: [Employee Learning Planner, Learning Schedule, Privacy & Access]
+  MANAGER:
+    categories: [PROFILE, INTERVIEW_NOTES, WORK_CONTEXT, ASSESSMENT_RESULTS, CAPACITY, LEARNING_PLAN]
+    pages: [Employee Learning Planner, Learning Schedule, Dynamic Replanning, Assessment & Governance, Privacy & Access]
+  L_AND_D:
+    categories: [PROFILE, INTERVIEW_NOTES, WORK_CONTEXT, ASSESSMENT_RESULTS, CAPACITY, LEARNING_PLAN]
+    pages: ["*"]
+  SME_ASSESSOR:
+    categories: [WORK_CONTEXT, ASSESSMENT_RESULTS, LEARNING_PLAN]
+    pages: [Assessment & Governance, Privacy & Access]
+  HR_COMMITTEE:
+    categories: [PROFILE, PROMOTION_INPUTS, ASSESSMENT_RESULTS, LEARNING_PLAN]
+    pages: [Executive Overview, Employee Learning Planner, Assessment & Governance, Privacy & Access]
+  PRIVACY_OFFICER:
+    categories: [ACCESS_AUDIT]
+    pages: [Pipeline Control Center, Data Quality, Privacy & Access]
+
+# Sign-in (src/governance/identity.py). Every user below gets an account in a
+# local SQLite file the first time anyone signs in, using this demo password.
+# It's synthetic data, so a shared demo password is fine here; set
+# SKILLPATH_DEMO_PASSWORD to use another one, or change a single account with
+# `python -m src.governance.identity set-password <user_id>`.
+auth:
+  demo_password: SkillPath-Demo-2026
+  max_failed_attempts: 5
+  lockout_minutes: 15
+
+# Demo identities. "employees" is the data scope: a list of employee ids,
+# or "*" for everyone.
+users:
+  lnd_partner:
+    label: L&D partner (all journeys)
+    role: L_AND_D
+    employees: "*"
+  emp001:
+    label: EMP001 - new hire (self)
+    role: EMPLOYEE
+    employees: [EMP001]
+  emp002:
+    label: EMP002 - promotion candidate (self)
+    role: EMPLOYEE
+    employees: [EMP002]
+  emp003:
+    label: EMP003 - PoC assignee (self)
+    role: EMPLOYEE
+    employees: [EMP003]
+  mgr_supply:
+    label: Hiring / reporting manager - supply planning team
+    role: MANAGER
+    employees: [EMP001, EMP002, EMP004]
+  mgr_poc:
+    label: PoC manager - AI delivery team
+    role: MANAGER
+    employees: [EMP003]
+  sme_assessor:
+    label: SME assessor
+    role: SME_ASSESSOR
+    employees: "*"
+  hr_committee:
+    label: Promotion committee (HR)
+    role: HR_COMMITTEE
+    employees: "*"
+  privacy_officer:
+    label: Privacy / grievance officer
+    role: PRIVACY_OFFICER
+    employees: "*"
+
+# Journey -> employee, so journey pickers can be filtered by scope.
+# In production this comes from the journey table, not config.
+journey_owners:
+  J001: EMP001
+  J002: EMP002
+  J003: EMP003
+  J004: EMP004
+
+# DPDP Act 2023 processing register (record of what we process and why).
+# We rely on s.7(i) "legitimate use - employment" rather than consent:
+# consent from an employee to their employer is rarely "free" (s.6), and
+# s.7(i) explicitly covers employment purposes and benefits the employee
+# asks for (e.g. a promotion nomination).
+dpdp_register:
+  PROFILE:
+    holds: Resume, project and work history
+    purpose: Skill-gap and fitment features for the learning plan
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 730
+  INTERVIEW_NOTES:
+    holds: Interview positives and improvement areas
+    purpose: Onboarding gap analysis for new joiners only
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 365
+  WORK_CONTEXT:
+    holds: Week-1 unsaid expectations, PoC briefs, KT notes
+    purpose: Reconcile real duties with the JD / assignment
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 365
+  PROMOTION_INPUTS:
+    holds: Appraisals and 360 / mentor feedback
+    purpose: Promotion readiness gap - committee use only, never auto-decided
+    lawful_basis: s.7(i) benefit sought by employee (promotion nomination)
+    retention_days: 1095
+  ASSESSMENT_RESULTS:
+    holds: Baseline and post-training assessment scores
+    purpose: Module sign-off and skill-lift measurement
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 1095
+  CALENDAR_DETAILS:
+    holds: Reason behind leave / shift / workload changes
+    purpose: Not needed for planning - only the hours are used
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 180
+  CAPACITY:
+    holds: Weekly learning hours available
+    purpose: Schedule and replanning
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 365
+  LEARNING_PLAN:
+    holds: Generated plans, timelines and diffs
+    purpose: Deliver and track the plan
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 1095
+  ACCESS_AUDIT:
+    holds: Who looked at which record, when, and the decision
+    purpose: Security safeguard and breach investigation (s.8(5), s.8(6))
+    lawful_basis: s.7(i) legitimate use - employment
+    retention_days: 365

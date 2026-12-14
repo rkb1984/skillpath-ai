@@ -32,6 +32,7 @@ from dashboard.views import (
     learning_schedule,
     dynamic_replanning,
     assessment_governance,
+    privacy_access,
 )
 
 
@@ -49,6 +50,7 @@ EXPECTED_PAGES = [
     "Learning Schedule",
     "Dynamic Replanning",
     "Assessment & Governance",
+    "Privacy & Access",
 ]
 
 
@@ -61,6 +63,7 @@ EXPECTED_RENDERERS = [
     learning_schedule.render,
     dynamic_replanning.render,
     assessment_governance.render,
+    privacy_access.render,
 ]
 
 
@@ -93,11 +96,11 @@ def navigate(app, page_name):
 
 def test_registry_page_inventory():
 
-    assert len(PAGE_REGISTRY) == 8
+    assert len(PAGE_REGISTRY) == 9
 
     assert get_page_names() == EXPECTED_PAGES
 
-    assert len(set(get_page_names())) == 8
+    assert len(set(get_page_names())) == 9
 
 
 @pytest.mark.parametrize(
