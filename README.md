@@ -312,3 +312,25 @@ masks Aadhaar and PAN alongside email and phone.
     python -m pytest tests/test_access_policy.py tests/test_identity.py tests/dashboard/test_privacy_access.py -q
 
 Details: [docs/architecture/privacy_rbac_dpdp.md](docs/architecture/privacy_rbac_dpdp.md)
+
+## Fairness parity and drift triggers
+
+The **Fairness & Drift** page (L&D partner and privacy officer) shows the
+fairness and drift checks, and the same evidence is written by a script:
+
+- **Fairness:** shift type and leave reasons never reach the recommender.
+  Re-running it with leave weeks zeroed or a 1.5 h/week rotation gives an
+  identical decision (6/6 checks on the demo run). Cohort parity for DAY vs
+  ROTATIONAL and leave vs no leave uses the four-fifths band. Raw allocation
+  gaps caused by fewer available hours are flagged to the manager, not
+  scored against the employee.
+- **Drift:** continual-learning triggers for feature-release drift (the
+  existing `compare_releases`), evolving JDs, promotion-bar changes, new
+  tech stacks in PoC briefs or JDs, recurring schedule slippage and stale
+  evidence. `data/scenarios/drift_scenario.json` is a what-if overlay that
+  shows the JD and new-stack triggers without touching the four cases.
+
+    python -m scripts.run_fairness_drift_report --run "$DEMO_RUN" --output fairness_drift.json
+    python -m pytest tests/test_fairness_drift.py -q
+
+Details: [docs/architecture/fairness_and_drift.md](docs/architecture/fairness_and_drift.md)

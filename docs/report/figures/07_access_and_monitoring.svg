@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#527384"/>
+    </marker>
+    <style>
+      .box { fill: #EEF4F8; stroke: #55758A; stroke-width: 1.2; }
+      .warm { fill: #FDF0D7; }
+      .ok { fill: #DDF0E7; }
+      .alert { fill: #FDE8E6; }
+      .blue { fill: #D8EAF5; }
+      .title { font-size: 13px; font-weight: bold; fill: #15344B; }
+      .text { font-size: 11px; fill: #15344B; }
+      .head { font-size: 14px; font-weight: bold; fill: #344B5A; }
+      .edge { stroke: #527384; stroke-width: 1.3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 5 4; }
+    </style>
+  </defs>
+
+  <text x="20" y="24" class="head">A. Access path (every page, record and field)</text>
+  <rect x="20" y="40" width="190" height="70" rx="10" class="box blue"/>
+  <text x="32" y="62" class="title">Sign-in</text>
+  <text x="32" y="80" class="text">SQLite accounts, salted</text>
+  <text x="32" y="95" class="text">PBKDF2, lockout after 5</text>
+
+  <rect x="240" y="40" width="190" height="70" rx="10" class="box"/>
+  <text x="252" y="62" class="title">Role + scope</text>
+  <text x="252" y="80" class="text">privacy_policy.yaml:</text>
+  <text x="252" y="95" class="text">categories, employees</text>
+
+  <rect x="460" y="40" width="200" height="70" rx="10" class="box warm"/>
+  <text x="472" y="62" class="title">Deny-by-default checks</text>
+  <text x="472" y="80" class="text">page, journey scope, record</text>
+  <text x="472" y="95" class="text">category, field masking</text>
+
+  <rect x="690" y="40" width="190" height="70" rx="10" class="box ok"/>
+  <text x="702" y="62" class="title">Access log</text>
+  <text x="702" y="80" class="text">who, what, allowed, why;</text>
+  <text x="702" y="95" class="text">never the content</text>
+
+  <path d="M210,75 L238,75" class="edge"/>
+  <path d="M430,75 L458,75" class="edge"/>
+  <path d="M660,75 L688,75" class="edge"/>
+
+  <rect x="240" y="128" width="420" height="44" rx="10" class="box"/>
+  <text x="252" y="148" class="title">"Viewing as" preview</text>
+  <text x="252" y="163" class="text">only someone with a subset of your categories and employees; logged</text>
+  <path d="M335,128 L335,112" class="edge dash"/>
+
+  <text x="20" y="214" class="head">B. Monitoring loop (after every pipeline run)</text>
+  <rect x="20" y="232" width="190" height="74" rx="10" class="box blue"/>
+  <text x="32" y="254" class="title">Pipeline run</text>
+  <text x="32" y="272" class="text">versioned release, plans,</text>
+  <text x="32" y="287" class="text">replans, Silver tables</text>
+
+  <rect x="250" y="226" width="250" height="84" rx="10" class="box ok"/>
+  <text x="262" y="248" class="title">Fairness checks</text>
+  <text x="262" y="266" class="text">protected fields out of input;</text>
+  <text x="262" y="281" class="text">leave / rotation counterfactuals;</text>
+  <text x="262" y="296" class="text">cohort parity, 0.8 - 1.25 band</text>
+
+  <rect x="250" y="322" width="250" height="96" rx="10" class="box alert"/>
+  <text x="262" y="344" class="title">Drift triggers</text>
+  <text x="262" y="362" class="text">feature release diff, JD evolved,</text>
+  <text x="262" y="377" class="text">promotion bar, new tech stack,</text>
+  <text x="262" y="392" class="text">schedule slippage, stale evidence</text>
+
+  <rect x="540" y="270" width="160" height="84" rx="10" class="box warm"/>
+  <text x="552" y="292" class="title">Owner review</text>
+  <text x="552" y="310" class="text">L&amp;D, SME, manager,</text>
+  <text x="552" y="325" class="text">committee, steward</text>
+  <text x="552" y="340" class="text">(no auto-change)</text>
+
+  <rect x="730" y="270" width="150" height="84" rx="10" class="box blue"/>
+  <text x="742" y="292" class="title">New release</text>
+  <text x="742" y="310" class="text">approve, activate,</text>
+  <text x="742" y="325" class="text">replay cases,</text>
+  <text x="742" y="340" class="text">replan drafts</text>
+
+  <path d="M210,262 L248,262" class="edge"/>
+  <path d="M210,285 C228,300 228,360 248,368" class="edge"/>
+  <path d="M500,268 L538,296" class="edge"/>
+  <path d="M500,368 L538,330" class="edge"/>
+  <path d="M700,312 L728,312" class="edge"/>
+  <path d="M805,354 L805,410 L115,410 L115,308" class="edge dash"/>
+  <text x="560" y="404" class="text">next run re-checks fairness and drift</text>
+</svg>

@@ -12,6 +12,7 @@ from dashboard.views import (
     dynamic_replanning,
     assessment_governance,
     privacy_access,
+    fairness_drift,
 )
 
 
@@ -42,6 +43,9 @@ PAGE_REGISTRY = MappingProxyType({
 
     "Privacy & Access":
         privacy_access.render,
+
+    "Fairness & Drift":
+        fairness_drift.render,
 })
 
 

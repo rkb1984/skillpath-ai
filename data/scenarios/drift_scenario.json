@@ -1,0 +1,119 @@
+{
+  "description": "What-if inputs for the drift monitor. Nothing here is loaded by the pipeline: the four assignment cases in data/source stay untouched. The dashboard's Fairness & Drift page and scripts/run_fairness_drift_report.py can overlay these on a run to show the JD, promotion-bar and new-stack triggers.",
+  "job_descriptions": [
+    {
+      "jd_id": "JD_ROLE_PM",
+      "role_id": "ROLE_PM",
+      "role_name": "Digital Product Manager",
+      "jd_version": "1.1",
+      "status": "APPROVED",
+      "effective_from": "2026-12-10",
+      "available_at": "2026-12-10T09:00:00Z",
+      "requirements": [
+        {
+          "skill_id": "SK013",
+          "skill_name": "Supply Planning",
+          "target_level": 4,
+          "weight": 2
+        },
+        {
+          "skill_id": "SK014",
+          "skill_name": "Demand Planning",
+          "target_level": 3,
+          "weight": 1
+        },
+        {
+          "skill_id": "SK017",
+          "skill_name": "Product Strategy",
+          "target_level": 4,
+          "weight": 3
+        },
+        {
+          "skill_id": "SK018",
+          "skill_name": "Stakeholder Management",
+          "target_level": 4,
+          "weight": 3
+        },
+        {
+          "skill_id": "SK019",
+          "skill_name": "AI System Architecture",
+          "target_level": 4,
+          "weight": 3
+        },
+        {
+          "skill_id": "SK020",
+          "skill_name": "AI Governance",
+          "target_level": 4,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "jd_id": "JD_ROLE_AI_POC",
+      "role_id": "ROLE_AI_POC",
+      "role_name": "Agentic AI PoC Engineer",
+      "jd_version": "1.1",
+      "status": "APPROVED",
+      "effective_from": "2026-12-10",
+      "available_at": "2026-12-10T09:00:00Z",
+      "requirements": [
+        {
+          "skill_id": "SK001",
+          "skill_name": "Python",
+          "target_level": 4,
+          "weight": 2
+        },
+        {
+          "skill_id": "SK003",
+          "skill_name": "REST API Development",
+          "target_level": 3,
+          "weight": 2
+        },
+        {
+          "skill_id": "SK008",
+          "skill_name": "LLM Fundamentals",
+          "target_level": 3,
+          "weight": 2
+        },
+        {
+          "skill_id": "SK009",
+          "skill_name": "RAG Engineering",
+          "target_level": 3,
+          "weight": 3
+        },
+        {
+          "skill_id": "SK010",
+          "skill_name": "LangGraph Workflows",
+          "target_level": 3,
+          "weight": 3
+        },
+        {
+          "skill_id": "SK011",
+          "skill_name": "MCP Integration",
+          "target_level": 3,
+          "weight": 3
+        },
+        {
+          "skill_id": "SK012",
+          "skill_name": "AI Evaluation",
+          "target_level": 3,
+          "weight": 3
+        },
+        {
+          "skill_id": "SK021",
+          "skill_name": "Kubernetes Deployment",
+          "target_level": 3,
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "source_id": "SCN001",
+      "employee_id": "EMP003",
+      "source_type": "POC_BRIEF",
+      "text": "Phase 2 of the agent PoC moves the service to Kubernetes, streams tool events through Kafka and provisions the environment with Terraform. LangGraph and MCP stay as they are."
+    }
+  ]
+}

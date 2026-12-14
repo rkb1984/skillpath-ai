@@ -1,0 +1,77 @@
+@page {
+  size: A4;
+  margin: 16mm 15mm 16mm 15mm;
+  @bottom-right {
+    content: "SkillPath AI - Assignment I | " counter(page);
+    font: 8pt "Segoe UI", Arial, sans-serif;
+    color: #6a7c88;
+  }
+}
+
+html { font-size: 9.6pt; }
+body {
+  font-family: "Segoe UI", "DejaVu Sans", Arial, sans-serif;
+  color: #1d2b36;
+  line-height: 1.42;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+header#title-block-header { display: none; }
+
+h1, h2, h3 { color: #15344B; line-height: 1.2; }
+h1 {
+  font-size: 17pt;
+  border-bottom: 2px solid #2f6f8f;
+  padding-bottom: 4px;
+  margin: 0 0 8px;
+  break-before: page;
+}
+h1 .tag { font-size: 9pt; color: #2f6f8f; letter-spacing: 0.06em; display: block; font-weight: 600; }
+h2 { font-size: 12.5pt; margin: 14px 0 6px; }
+h3 { font-size: 10.5pt; margin: 10px 0 4px; }
+p { margin: 4px 0 7px; }
+ul, ol { margin: 4px 0 8px; padding-left: 18px; }
+li { margin: 1px 0; }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 6px 0 10px;
+  font-size: 8.6pt;
+  break-inside: auto;
+}
+th, td { border: 1px solid #c9d6de; padding: 3px 5px; vertical-align: top; text-align: left; }
+th { background: #e6eef3; color: #15344B; }
+tr { break-inside: avoid; }
+code { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 8.4pt; background: #f1f5f8; padding: 0 2px; }
+pre { background: #f1f5f8; padding: 6px 8px; font-size: 8.2pt; white-space: pre-wrap; border-left: 3px solid #2f6f8f; }
+pre code { background: none; }
+
+figure { margin: 8px 0 10px; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 118mm; }
+/* pandoc inlines SVG figures as <svg>, so size those too */
+figure svg { width: 100%; height: auto; max-height: 112mm; }
+figcaption { font-size: 8.4pt; color: #4b5d69; margin-top: 3px; }
+
+.evidence { font-size: 8.2pt; color: #4b5d69; border-top: 1px dotted #c9d6de; padding-top: 3px; margin-top: 8px; }
+.note { background: #f6f9fb; border-left: 3px solid #2f6f8f; padding: 5px 8px; font-size: 8.8pt; margin: 6px 0 8px; }
+.new { background: #fff7e6; border-left: 3px solid #d39b2a; padding: 5px 8px; font-size: 8.8pt; margin: 6px 0 8px; }
+
+/* Cover */
+.cover { height: 250mm; display: flex; flex-direction: column; }
+.cover .org { font-size: 9pt; letter-spacing: 0.08em; color: #2f6f8f; font-weight: 600; }
+.cover .course { font-size: 9pt; color: #4b5d69; margin-bottom: 40mm; }
+.cover .name { font-size: 34pt; color: #15344B; font-weight: 700; margin: 0; }
+.cover .subtitle { font-size: 13pt; color: #2f4f63; margin: 6px 0 4px; }
+.cover .kind { font-size: 11pt; color: #2f6f8f; margin-bottom: 18mm; }
+.kpis { display: flex; gap: 8px; margin: 6mm 0; }
+.kpi { flex: 1; border: 1px solid #c9d6de; border-top: 3px solid #2f6f8f; padding: 7px 8px; }
+.kpi b { display: block; font-size: 17pt; color: #15344B; }
+.kpi span { font-size: 8.2pt; color: #4b5d69; }
+.cover .abstract { font-size: 9.4pt; margin-top: 6mm; }
+.cover .meta { margin-top: auto; font-size: 8.6pt; color: #4b5d69; }
+
+.two { display: flex; gap: 12px; }
+.two > div { flex: 1; }
