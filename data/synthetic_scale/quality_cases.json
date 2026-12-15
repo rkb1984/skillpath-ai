@@ -1,0 +1,506 @@
+[
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000001",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000002",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000003",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000004",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000005",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000006",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000007",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000008",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000014",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000015",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000016",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000019",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000020",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000023",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00043",
+    "issue_code": "SHIFT_TAXONOMY_VARIANT",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "journey",
+    "record_id": "SJ00047",
+    "issue_code": "JD_VERSION_NOT_IN_CATALOG",
+    "expected_action": "REVIEW_VERSION"
+  },
+  {
+    "record_type": "schedule_event",
+    "record_id": "SCHEDULE00050",
+    "issue_code": "INVERTED_EVENT_WINDOW",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0000559",
+    "issue_code": "DUPLICATE_EVIDENCE_ID",
+    "expected_action": "DEDUPLICATE_OR_QUARANTINE"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00086",
+    "issue_code": "SHIFT_TAXONOMY_VARIANT",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "journey",
+    "record_id": "SJ00089",
+    "issue_code": "MISSING_JD_VERSION",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "journey",
+    "record_id": "SJ00094",
+    "issue_code": "JD_VERSION_NOT_IN_CATALOG",
+    "expected_action": "REVIEW_VERSION"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00097",
+    "issue_code": "MISSING_ROLE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "schedule_event",
+    "record_id": "SCHEDULE00100",
+    "issue_code": "INVERTED_EVENT_WINDOW",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "document",
+    "record_id": "SD001131",
+    "issue_code": "SYNTHETIC_PII_AND_CONFLICT",
+    "expected_action": "REDACT_AND_REVIEW"
+  },
+  {
+    "record_type": "availability",
+    "record_id": "SYN00127:3",
+    "issue_code": "NEGATIVE_CAPACITY",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00129",
+    "issue_code": "SHIFT_TAXONOMY_VARIANT",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00130",
+    "issue_code": "DUPLICATE_EMPLOYEE_ID",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "availability",
+    "record_id": "SYN00139:5",
+    "issue_code": "MISSING_CAPACITY",
+    "expected_action": "FALLBACK_OR_QUARANTINE"
+  },
+  {
+    "record_type": "journey",
+    "record_id": "SJ00141",
+    "issue_code": "JD_VERSION_NOT_IN_CATALOG",
+    "expected_action": "REVIEW_VERSION"
+  },
+  {
+    "record_type": "document",
+    "record_id": "SD001491",
+    "issue_code": "MISSING_AVAILABLE_AT",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "schedule_event",
+    "record_id": "SCHEDULE00150",
+    "issue_code": "INVERTED_EVENT_WINDOW",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001111",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001119",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001120",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001120",
+    "issue_code": "DUPLICATE_EVIDENCE_ID",
+    "expected_action": "DEDUPLICATE_OR_QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001133",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001134",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001135",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001140",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001141",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001142",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001146",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001147",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001148",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001149",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001150",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001153",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001154",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001155",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001156",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00172",
+    "issue_code": "SHIFT_TAXONOMY_VARIANT",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001158",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001159",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001160",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001161",
+    "issue_code": "LEVEL_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001162",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001163",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001164",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001165",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001166",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001167",
+    "issue_code": "CONFIDENCE_OUT_OF_RANGE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001168",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001169",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001170",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001171",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001174",
+    "issue_code": "UNKNOWN_SKILL",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001175",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001176",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001177",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001178",
+    "issue_code": "SKILL_LABEL_MISMATCH",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001179",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001180",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001186",
+    "issue_code": "MISSING_PROFICIENCY",
+    "expected_action": "REVIEW"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001187",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "journey",
+    "record_id": "SJ00178",
+    "issue_code": "MISSING_JD_VERSION",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001192",
+    "issue_code": "LATE_ARRIVING_FUTURE_EVIDENCE",
+    "expected_action": "EXCLUDE_FROM_AS_OF_FEATURES"
+  },
+  {
+    "record_type": "journey",
+    "record_id": "SJ00188",
+    "issue_code": "JD_VERSION_NOT_IN_CATALOG",
+    "expected_action": "REVIEW_VERSION"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00194",
+    "issue_code": "MISSING_ROLE",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "schedule_event",
+    "record_id": "SCHEDULE00200",
+    "issue_code": "INVERTED_EVENT_WINDOW",
+    "expected_action": "QUARANTINE"
+  },
+  {
+    "record_type": "employee",
+    "record_id": "SYN00215",
+    "issue_code": "SHIFT_TAXONOMY_VARIANT",
+    "expected_action": "NORMALIZE_OR_REVIEW"
+  },
+  {
+    "record_type": "document",
+    "record_id": "SD002261",
+    "issue_code": "SYNTHETIC_PII_AND_CONFLICT",
+    "expected_action": "REDACT_AND_REVIEW"
+  },
+  {
+    "record_type": "journey",
+    "record_id": "SJ00235",
+    "issue_code": "JD_VERSION_NOT_IN_CATALOG",
+    "expected_action": "REVIEW_VERSION"
+  },
+  {
+    "record_type": "evidence",
+    "record_id": "SE0001652",
+    "issue_code": "DUPLICATE_EVIDENCE_ID",
+    "expected_action": "DEDUPLICATE_OR_QUARANTINE"
+  },
+  {
+    "record_type": "schedule_event",
+    "record_id": "SCHEDULE00250",
+    "issue_code": "INVERTED_EVENT_WINDOW",
+    "expected_action": "QUARANTINE"
+  }
+]

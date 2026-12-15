@@ -1,0 +1,42 @@
+{
+  "dataset_name": "SkillPath AI scalable synthetic stress dataset",
+  "dataset_version": "stress-1.0",
+  "synthetic_only": true,
+  "seed": 42,
+  "employee_count_requested": 250,
+  "journey_type_counts": {
+    "ONBOARDING": 84,
+    "PROMOTION": 83,
+    "POC": 83
+  },
+  "record_counts": {
+    "employees": 250,
+    "journeys": 250,
+    "source_documents": 750,
+    "skill_evidence": 1661,
+    "availability": 3000,
+    "schedule_events": 50,
+    "quality_cases": 84
+  },
+  "quality_issue_counts": {
+    "CONFIDENCE_OUT_OF_RANGE": 9,
+    "DUPLICATE_EMPLOYEE_ID": 1,
+    "DUPLICATE_EVIDENCE_ID": 3,
+    "INVERTED_EVENT_WINDOW": 5,
+    "JD_VERSION_NOT_IN_CATALOG": 5,
+    "LATE_ARRIVING_FUTURE_EVIDENCE": 10,
+    "LEVEL_OUT_OF_RANGE": 8,
+    "MISSING_AVAILABLE_AT": 1,
+    "MISSING_CAPACITY": 1,
+    "MISSING_JD_VERSION": 2,
+    "MISSING_PROFICIENCY": 10,
+    "MISSING_ROLE": 2,
+    "NEGATIVE_CAPACITY": 1,
+    "SHIFT_TAXONOMY_VARIANT": 5,
+    "SKILL_LABEL_MISMATCH": 9,
+    "SYNTHETIC_PII_AND_CONFLICT": 2,
+    "UNKNOWN_SKILL": 10
+  },
+  "generated_at": "2026-12-07T09:00:00+05:30",
+  "notes": "Quality defects are synthetic and listed in quality_cases.json; do not treat as employee facts."
+}
